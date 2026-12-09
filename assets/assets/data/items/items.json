@@ -1,0 +1,2715 @@
+{
+  "items": [
+    {
+      "id": "item_necklace_common_1",
+      "name": "낡은 맹공의 목걸이",
+      "slot": "necklace",
+      "grade": "common",
+      "abilityId": "ability_necklace_common_1",
+      "price": 24,
+      "level": 3
+    },
+    {
+      "id": "item_necklace_common_2",
+      "name": "낡은 수호의 목걸이",
+      "slot": "necklace",
+      "grade": "common",
+      "abilityId": "ability_necklace_common_2",
+      "price": 24,
+      "level": 3
+    },
+    {
+      "id": "item_necklace_common_3",
+      "name": "낡은 재생의 목걸이",
+      "slot": "necklace",
+      "grade": "common",
+      "abilityId": "ability_necklace_common_3",
+      "price": 24,
+      "level": 3
+    },
+    {
+      "id": "item_necklace_common_4",
+      "name": "낡은 명상의 목걸이",
+      "slot": "necklace",
+      "grade": "common",
+      "abilityId": "ability_necklace_common_4",
+      "price": 24,
+      "level": 3
+    },
+    {
+      "id": "item_necklace_common_5",
+      "name": "낡은 순환의 목걸이",
+      "slot": "necklace",
+      "grade": "common",
+      "abilityId": "ability_necklace_common_5",
+      "price": 24,
+      "level": 3
+    },
+    {
+      "id": "item_necklace_common_6",
+      "name": "낡은 흡혈의 목걸이",
+      "slot": "necklace",
+      "grade": "common",
+      "abilityId": "ability_necklace_common_6",
+      "price": 24,
+      "level": 3
+    },
+    {
+      "id": "item_necklace_common_7",
+      "name": "낡은 질풍의 목걸이",
+      "slot": "necklace",
+      "grade": "common",
+      "abilityId": "ability_necklace_common_7",
+      "price": 24,
+      "level": 3
+    },
+    {
+      "id": "item_necklace_common_8",
+      "name": "낡은 불사의 목걸이",
+      "slot": "necklace",
+      "grade": "common",
+      "abilityId": "ability_necklace_common_8",
+      "price": 24,
+      "level": 3
+    },
+    {
+      "id": "item_necklace_common_9",
+      "name": "낡은 저주의 목걸이",
+      "slot": "necklace",
+      "grade": "common",
+      "abilityId": "ability_necklace_common_9",
+      "price": 24,
+      "level": 3
+    },
+    {
+      "id": "item_necklace_uncommon_1",
+      "name": "단단한 맹공의 목걸이",
+      "slot": "necklace",
+      "grade": "uncommon",
+      "abilityId": "ability_necklace_uncommon_1",
+      "price": 90,
+      "level": 18
+    },
+    {
+      "id": "item_necklace_uncommon_2",
+      "name": "단단한 수호의 목걸이",
+      "slot": "necklace",
+      "grade": "uncommon",
+      "abilityId": "ability_necklace_uncommon_2",
+      "price": 90,
+      "level": 18
+    },
+    {
+      "id": "item_necklace_uncommon_3",
+      "name": "단단한 재생의 목걸이",
+      "slot": "necklace",
+      "grade": "uncommon",
+      "abilityId": "ability_necklace_uncommon_3",
+      "price": 90,
+      "level": 18
+    },
+    {
+      "id": "item_necklace_uncommon_4",
+      "name": "단단한 명상의 목걸이",
+      "slot": "necklace",
+      "grade": "uncommon",
+      "abilityId": "ability_necklace_uncommon_4",
+      "price": 90,
+      "level": 18
+    },
+    {
+      "id": "item_necklace_uncommon_5",
+      "name": "단단한 순환의 목걸이",
+      "slot": "necklace",
+      "grade": "uncommon",
+      "abilityId": "ability_necklace_uncommon_5",
+      "price": 90,
+      "level": 18
+    },
+    {
+      "id": "item_necklace_uncommon_6",
+      "name": "단단한 흡혈의 목걸이",
+      "slot": "necklace",
+      "grade": "uncommon",
+      "abilityId": "ability_necklace_uncommon_6",
+      "price": 90,
+      "level": 18
+    },
+    {
+      "id": "item_necklace_uncommon_7",
+      "name": "단단한 질풍의 목걸이",
+      "slot": "necklace",
+      "grade": "uncommon",
+      "abilityId": "ability_necklace_uncommon_7",
+      "price": 90,
+      "level": 18
+    },
+    {
+      "id": "item_necklace_uncommon_8",
+      "name": "단단한 불사의 목걸이",
+      "slot": "necklace",
+      "grade": "uncommon",
+      "abilityId": "ability_necklace_uncommon_8",
+      "price": 90,
+      "level": 18
+    },
+    {
+      "id": "item_necklace_uncommon_9",
+      "name": "단단한 저주의 목걸이",
+      "slot": "necklace",
+      "grade": "uncommon",
+      "abilityId": "ability_necklace_uncommon_9",
+      "price": 90,
+      "level": 18
+    },
+    {
+      "id": "item_necklace_rare_1",
+      "name": "빛나는 맹공의 목걸이",
+      "slot": "necklace",
+      "grade": "rare",
+      "abilityId": "ability_necklace_rare_1",
+      "price": 260,
+      "level": 33
+    },
+    {
+      "id": "item_necklace_rare_2",
+      "name": "빛나는 수호의 목걸이",
+      "slot": "necklace",
+      "grade": "rare",
+      "abilityId": "ability_necklace_rare_2",
+      "price": 260,
+      "level": 33
+    },
+    {
+      "id": "item_necklace_rare_3",
+      "name": "빛나는 재생의 목걸이",
+      "slot": "necklace",
+      "grade": "rare",
+      "abilityId": "ability_necklace_rare_3",
+      "price": 260,
+      "level": 33
+    },
+    {
+      "id": "item_necklace_rare_4",
+      "name": "빛나는 명상의 목걸이",
+      "slot": "necklace",
+      "grade": "rare",
+      "abilityId": "ability_necklace_rare_4",
+      "price": 260,
+      "level": 33
+    },
+    {
+      "id": "item_necklace_rare_5",
+      "name": "빛나는 순환의 목걸이",
+      "slot": "necklace",
+      "grade": "rare",
+      "abilityId": "ability_necklace_rare_5",
+      "price": 260,
+      "level": 33
+    },
+    {
+      "id": "item_necklace_rare_6",
+      "name": "빛나는 흡혈의 목걸이",
+      "slot": "necklace",
+      "grade": "rare",
+      "abilityId": "ability_necklace_rare_6",
+      "price": 260,
+      "level": 33
+    },
+    {
+      "id": "item_necklace_rare_7",
+      "name": "빛나는 질풍의 목걸이",
+      "slot": "necklace",
+      "grade": "rare",
+      "abilityId": "ability_necklace_rare_7",
+      "price": 260,
+      "level": 33
+    },
+    {
+      "id": "item_necklace_rare_8",
+      "name": "빛나는 불사의 목걸이",
+      "slot": "necklace",
+      "grade": "rare",
+      "abilityId": "ability_necklace_rare_8",
+      "price": 260,
+      "level": 33
+    },
+    {
+      "id": "item_necklace_rare_9",
+      "name": "빛나는 저주의 목걸이",
+      "slot": "necklace",
+      "grade": "rare",
+      "abilityId": "ability_necklace_rare_9",
+      "price": 260,
+      "level": 33
+    },
+    {
+      "id": "item_necklace_epic_1",
+      "name": "고귀한 맹공의 목걸이",
+      "slot": "necklace",
+      "grade": "epic",
+      "abilityId": "ability_necklace_epic_1",
+      "price": 700,
+      "level": 48
+    },
+    {
+      "id": "item_necklace_epic_2",
+      "name": "고귀한 수호의 목걸이",
+      "slot": "necklace",
+      "grade": "epic",
+      "abilityId": "ability_necklace_epic_2",
+      "price": 700,
+      "level": 48
+    },
+    {
+      "id": "item_necklace_epic_3",
+      "name": "고귀한 재생의 목걸이",
+      "slot": "necklace",
+      "grade": "epic",
+      "abilityId": "ability_necklace_epic_3",
+      "price": 700,
+      "level": 48
+    },
+    {
+      "id": "item_necklace_epic_4",
+      "name": "고귀한 명상의 목걸이",
+      "slot": "necklace",
+      "grade": "epic",
+      "abilityId": "ability_necklace_epic_4",
+      "price": 700,
+      "level": 48
+    },
+    {
+      "id": "item_necklace_epic_5",
+      "name": "고귀한 순환의 목걸이",
+      "slot": "necklace",
+      "grade": "epic",
+      "abilityId": "ability_necklace_epic_5",
+      "price": 700,
+      "level": 48
+    },
+    {
+      "id": "item_necklace_epic_6",
+      "name": "고귀한 흡혈의 목걸이",
+      "slot": "necklace",
+      "grade": "epic",
+      "abilityId": "ability_necklace_epic_6",
+      "price": 700,
+      "level": 48
+    },
+    {
+      "id": "item_necklace_epic_7",
+      "name": "고귀한 질풍의 목걸이",
+      "slot": "necklace",
+      "grade": "epic",
+      "abilityId": "ability_necklace_epic_7",
+      "price": 700,
+      "level": 48
+    },
+    {
+      "id": "item_necklace_epic_8",
+      "name": "고귀한 불사의 목걸이",
+      "slot": "necklace",
+      "grade": "epic",
+      "abilityId": "ability_necklace_epic_8",
+      "price": 700,
+      "level": 48
+    },
+    {
+      "id": "item_necklace_epic_9",
+      "name": "고귀한 저주의 목걸이",
+      "slot": "necklace",
+      "grade": "epic",
+      "abilityId": "ability_necklace_epic_9",
+      "price": 700,
+      "level": 48
+    },
+    {
+      "id": "item_necklace_legendary_1",
+      "name": "찬란한 맹공의 목걸이",
+      "slot": "necklace",
+      "grade": "legendary",
+      "abilityId": "ability_necklace_legendary_1",
+      "price": 1800,
+      "level": 63
+    },
+    {
+      "id": "item_necklace_legendary_2",
+      "name": "찬란한 수호의 목걸이",
+      "slot": "necklace",
+      "grade": "legendary",
+      "abilityId": "ability_necklace_legendary_2",
+      "price": 1800,
+      "level": 63
+    },
+    {
+      "id": "item_necklace_legendary_3",
+      "name": "찬란한 재생의 목걸이",
+      "slot": "necklace",
+      "grade": "legendary",
+      "abilityId": "ability_necklace_legendary_3",
+      "price": 1800,
+      "level": 63
+    },
+    {
+      "id": "item_necklace_legendary_4",
+      "name": "찬란한 명상의 목걸이",
+      "slot": "necklace",
+      "grade": "legendary",
+      "abilityId": "ability_necklace_legendary_4",
+      "price": 1800,
+      "level": 63
+    },
+    {
+      "id": "item_necklace_legendary_5",
+      "name": "찬란한 순환의 목걸이",
+      "slot": "necklace",
+      "grade": "legendary",
+      "abilityId": "ability_necklace_legendary_5",
+      "price": 1800,
+      "level": 63
+    },
+    {
+      "id": "item_necklace_legendary_6",
+      "name": "찬란한 흡혈의 목걸이",
+      "slot": "necklace",
+      "grade": "legendary",
+      "abilityId": "ability_necklace_legendary_6",
+      "price": 1800,
+      "level": 63
+    },
+    {
+      "id": "item_necklace_legendary_7",
+      "name": "찬란한 질풍의 목걸이",
+      "slot": "necklace",
+      "grade": "legendary",
+      "abilityId": "ability_necklace_legendary_7",
+      "price": 1800,
+      "level": 63
+    },
+    {
+      "id": "item_necklace_legendary_8",
+      "name": "찬란한 불사의 목걸이",
+      "slot": "necklace",
+      "grade": "legendary",
+      "abilityId": "ability_necklace_legendary_8",
+      "price": 1800,
+      "level": 63
+    },
+    {
+      "id": "item_necklace_legendary_9",
+      "name": "찬란한 저주의 목걸이",
+      "slot": "necklace",
+      "grade": "legendary",
+      "abilityId": "ability_necklace_legendary_9",
+      "price": 1800,
+      "level": 63
+    },
+    {
+      "id": "item_necklace_mythic_1",
+      "name": "신성한 맹공의 목걸이",
+      "slot": "necklace",
+      "grade": "mythic",
+      "abilityId": "ability_necklace_mythic_1",
+      "price": 4200,
+      "level": 78
+    },
+    {
+      "id": "item_necklace_mythic_2",
+      "name": "신성한 수호의 목걸이",
+      "slot": "necklace",
+      "grade": "mythic",
+      "abilityId": "ability_necklace_mythic_2",
+      "price": 4200,
+      "level": 78
+    },
+    {
+      "id": "item_necklace_mythic_3",
+      "name": "신성한 재생의 목걸이",
+      "slot": "necklace",
+      "grade": "mythic",
+      "abilityId": "ability_necklace_mythic_3",
+      "price": 4200,
+      "level": 78
+    },
+    {
+      "id": "item_necklace_mythic_4",
+      "name": "신성한 명상의 목걸이",
+      "slot": "necklace",
+      "grade": "mythic",
+      "abilityId": "ability_necklace_mythic_4",
+      "price": 4200,
+      "level": 78
+    },
+    {
+      "id": "item_necklace_mythic_5",
+      "name": "신성한 순환의 목걸이",
+      "slot": "necklace",
+      "grade": "mythic",
+      "abilityId": "ability_necklace_mythic_5",
+      "price": 4200,
+      "level": 78
+    },
+    {
+      "id": "item_necklace_mythic_6",
+      "name": "신성한 흡혈의 목걸이",
+      "slot": "necklace",
+      "grade": "mythic",
+      "abilityId": "ability_necklace_mythic_6",
+      "price": 4200,
+      "level": 78
+    },
+    {
+      "id": "item_necklace_mythic_7",
+      "name": "신성한 질풍의 목걸이",
+      "slot": "necklace",
+      "grade": "mythic",
+      "abilityId": "ability_necklace_mythic_7",
+      "price": 4200,
+      "level": 78
+    },
+    {
+      "id": "item_necklace_mythic_8",
+      "name": "신성한 불사의 목걸이",
+      "slot": "necklace",
+      "grade": "mythic",
+      "abilityId": "ability_necklace_mythic_8",
+      "price": 4200,
+      "level": 78
+    },
+    {
+      "id": "item_necklace_mythic_9",
+      "name": "신성한 저주의 목걸이",
+      "slot": "necklace",
+      "grade": "mythic",
+      "abilityId": "ability_necklace_mythic_9",
+      "price": 4200,
+      "level": 78
+    },
+    {
+      "id": "item_ring_common_1",
+      "name": "낡은 예리의 반지",
+      "slot": "ring",
+      "grade": "common",
+      "abilityId": "ability_ring_common_1",
+      "price": 24,
+      "level": 3
+    },
+    {
+      "id": "item_ring_common_2",
+      "name": "낡은 강타의 반지",
+      "slot": "ring",
+      "grade": "common",
+      "abilityId": "ability_ring_common_2",
+      "price": 24,
+      "level": 3
+    },
+    {
+      "id": "item_ring_common_3",
+      "name": "낡은 연타의 반지",
+      "slot": "ring",
+      "grade": "common",
+      "abilityId": "ability_ring_common_3",
+      "price": 24,
+      "level": 3
+    },
+    {
+      "id": "item_ring_common_4",
+      "name": "낡은 은신의 반지",
+      "slot": "ring",
+      "grade": "common",
+      "abilityId": "ability_ring_common_4",
+      "price": 24,
+      "level": 3
+    },
+    {
+      "id": "item_ring_common_5",
+      "name": "낡은 연발의 반지",
+      "slot": "ring",
+      "grade": "common",
+      "abilityId": "ability_ring_common_5",
+      "price": 24,
+      "level": 3
+    },
+    {
+      "id": "item_ring_common_6",
+      "name": "낡은 관통의 반지",
+      "slot": "ring",
+      "grade": "common",
+      "abilityId": "ability_ring_common_6",
+      "price": 24,
+      "level": 3
+    },
+    {
+      "id": "item_ring_common_7",
+      "name": "낡은 화염의 반지",
+      "slot": "ring",
+      "grade": "common",
+      "abilityId": "ability_ring_common_7",
+      "price": 24,
+      "level": 3
+    },
+    {
+      "id": "item_ring_common_8",
+      "name": "낡은 강령의 반지",
+      "slot": "ring",
+      "grade": "common",
+      "abilityId": "ability_ring_common_8",
+      "price": 24,
+      "level": 3
+    },
+    {
+      "id": "item_ring_common_9",
+      "name": "낡은 즉살의 반지",
+      "slot": "ring",
+      "grade": "common",
+      "abilityId": "ability_ring_common_9",
+      "price": 24,
+      "level": 3
+    },
+    {
+      "id": "item_ring_uncommon_1",
+      "name": "단단한 예리의 반지",
+      "slot": "ring",
+      "grade": "uncommon",
+      "abilityId": "ability_ring_uncommon_1",
+      "price": 90,
+      "level": 18
+    },
+    {
+      "id": "item_ring_uncommon_2",
+      "name": "단단한 강타의 반지",
+      "slot": "ring",
+      "grade": "uncommon",
+      "abilityId": "ability_ring_uncommon_2",
+      "price": 90,
+      "level": 18
+    },
+    {
+      "id": "item_ring_uncommon_3",
+      "name": "단단한 연타의 반지",
+      "slot": "ring",
+      "grade": "uncommon",
+      "abilityId": "ability_ring_uncommon_3",
+      "price": 90,
+      "level": 18
+    },
+    {
+      "id": "item_ring_uncommon_4",
+      "name": "단단한 은신의 반지",
+      "slot": "ring",
+      "grade": "uncommon",
+      "abilityId": "ability_ring_uncommon_4",
+      "price": 90,
+      "level": 18
+    },
+    {
+      "id": "item_ring_uncommon_5",
+      "name": "단단한 연발의 반지",
+      "slot": "ring",
+      "grade": "uncommon",
+      "abilityId": "ability_ring_uncommon_5",
+      "price": 90,
+      "level": 18
+    },
+    {
+      "id": "item_ring_uncommon_6",
+      "name": "단단한 관통의 반지",
+      "slot": "ring",
+      "grade": "uncommon",
+      "abilityId": "ability_ring_uncommon_6",
+      "price": 90,
+      "level": 18
+    },
+    {
+      "id": "item_ring_uncommon_7",
+      "name": "단단한 화염의 반지",
+      "slot": "ring",
+      "grade": "uncommon",
+      "abilityId": "ability_ring_uncommon_7",
+      "price": 90,
+      "level": 18
+    },
+    {
+      "id": "item_ring_uncommon_8",
+      "name": "단단한 강령의 반지",
+      "slot": "ring",
+      "grade": "uncommon",
+      "abilityId": "ability_ring_uncommon_8",
+      "price": 90,
+      "level": 18
+    },
+    {
+      "id": "item_ring_uncommon_9",
+      "name": "단단한 즉살의 반지",
+      "slot": "ring",
+      "grade": "uncommon",
+      "abilityId": "ability_ring_uncommon_9",
+      "price": 90,
+      "level": 18
+    },
+    {
+      "id": "item_ring_rare_1",
+      "name": "빛나는 예리의 반지",
+      "slot": "ring",
+      "grade": "rare",
+      "abilityId": "ability_ring_rare_1",
+      "price": 260,
+      "level": 33
+    },
+    {
+      "id": "item_ring_rare_2",
+      "name": "빛나는 강타의 반지",
+      "slot": "ring",
+      "grade": "rare",
+      "abilityId": "ability_ring_rare_2",
+      "price": 260,
+      "level": 33
+    },
+    {
+      "id": "item_ring_rare_3",
+      "name": "빛나는 연타의 반지",
+      "slot": "ring",
+      "grade": "rare",
+      "abilityId": "ability_ring_rare_3",
+      "price": 260,
+      "level": 33
+    },
+    {
+      "id": "item_ring_rare_4",
+      "name": "빛나는 은신의 반지",
+      "slot": "ring",
+      "grade": "rare",
+      "abilityId": "ability_ring_rare_4",
+      "price": 260,
+      "level": 33
+    },
+    {
+      "id": "item_ring_rare_5",
+      "name": "빛나는 연발의 반지",
+      "slot": "ring",
+      "grade": "rare",
+      "abilityId": "ability_ring_rare_5",
+      "price": 260,
+      "level": 33
+    },
+    {
+      "id": "item_ring_rare_6",
+      "name": "빛나는 관통의 반지",
+      "slot": "ring",
+      "grade": "rare",
+      "abilityId": "ability_ring_rare_6",
+      "price": 260,
+      "level": 33
+    },
+    {
+      "id": "item_ring_rare_7",
+      "name": "빛나는 화염의 반지",
+      "slot": "ring",
+      "grade": "rare",
+      "abilityId": "ability_ring_rare_7",
+      "price": 260,
+      "level": 33
+    },
+    {
+      "id": "item_ring_rare_8",
+      "name": "빛나는 강령의 반지",
+      "slot": "ring",
+      "grade": "rare",
+      "abilityId": "ability_ring_rare_8",
+      "price": 260,
+      "level": 33
+    },
+    {
+      "id": "item_ring_rare_9",
+      "name": "빛나는 즉살의 반지",
+      "slot": "ring",
+      "grade": "rare",
+      "abilityId": "ability_ring_rare_9",
+      "price": 260,
+      "level": 33
+    },
+    {
+      "id": "item_ring_epic_1",
+      "name": "고귀한 예리의 반지",
+      "slot": "ring",
+      "grade": "epic",
+      "abilityId": "ability_ring_epic_1",
+      "price": 700,
+      "level": 48
+    },
+    {
+      "id": "item_ring_epic_2",
+      "name": "고귀한 강타의 반지",
+      "slot": "ring",
+      "grade": "epic",
+      "abilityId": "ability_ring_epic_2",
+      "price": 700,
+      "level": 48
+    },
+    {
+      "id": "item_ring_epic_3",
+      "name": "고귀한 연타의 반지",
+      "slot": "ring",
+      "grade": "epic",
+      "abilityId": "ability_ring_epic_3",
+      "price": 700,
+      "level": 48
+    },
+    {
+      "id": "item_ring_epic_4",
+      "name": "고귀한 은신의 반지",
+      "slot": "ring",
+      "grade": "epic",
+      "abilityId": "ability_ring_epic_4",
+      "price": 700,
+      "level": 48
+    },
+    {
+      "id": "item_ring_epic_5",
+      "name": "고귀한 연발의 반지",
+      "slot": "ring",
+      "grade": "epic",
+      "abilityId": "ability_ring_epic_5",
+      "price": 700,
+      "level": 48
+    },
+    {
+      "id": "item_ring_epic_6",
+      "name": "고귀한 관통의 반지",
+      "slot": "ring",
+      "grade": "epic",
+      "abilityId": "ability_ring_epic_6",
+      "price": 700,
+      "level": 48
+    },
+    {
+      "id": "item_ring_epic_7",
+      "name": "고귀한 화염의 반지",
+      "slot": "ring",
+      "grade": "epic",
+      "abilityId": "ability_ring_epic_7",
+      "price": 700,
+      "level": 48
+    },
+    {
+      "id": "item_ring_epic_8",
+      "name": "고귀한 강령의 반지",
+      "slot": "ring",
+      "grade": "epic",
+      "abilityId": "ability_ring_epic_8",
+      "price": 700,
+      "level": 48
+    },
+    {
+      "id": "item_ring_epic_9",
+      "name": "고귀한 즉살의 반지",
+      "slot": "ring",
+      "grade": "epic",
+      "abilityId": "ability_ring_epic_9",
+      "price": 700,
+      "level": 48
+    },
+    {
+      "id": "item_ring_legendary_1",
+      "name": "찬란한 예리의 반지",
+      "slot": "ring",
+      "grade": "legendary",
+      "abilityId": "ability_ring_legendary_1",
+      "price": 1800,
+      "level": 63
+    },
+    {
+      "id": "item_ring_legendary_2",
+      "name": "찬란한 강타의 반지",
+      "slot": "ring",
+      "grade": "legendary",
+      "abilityId": "ability_ring_legendary_2",
+      "price": 1800,
+      "level": 63
+    },
+    {
+      "id": "item_ring_legendary_3",
+      "name": "찬란한 연타의 반지",
+      "slot": "ring",
+      "grade": "legendary",
+      "abilityId": "ability_ring_legendary_3",
+      "price": 1800,
+      "level": 63
+    },
+    {
+      "id": "item_ring_legendary_4",
+      "name": "찬란한 은신의 반지",
+      "slot": "ring",
+      "grade": "legendary",
+      "abilityId": "ability_ring_legendary_4",
+      "price": 1800,
+      "level": 63
+    },
+    {
+      "id": "item_ring_legendary_5",
+      "name": "찬란한 연발의 반지",
+      "slot": "ring",
+      "grade": "legendary",
+      "abilityId": "ability_ring_legendary_5",
+      "price": 1800,
+      "level": 63
+    },
+    {
+      "id": "item_ring_legendary_6",
+      "name": "찬란한 관통의 반지",
+      "slot": "ring",
+      "grade": "legendary",
+      "abilityId": "ability_ring_legendary_6",
+      "price": 1800,
+      "level": 63
+    },
+    {
+      "id": "item_ring_legendary_7",
+      "name": "찬란한 화염의 반지",
+      "slot": "ring",
+      "grade": "legendary",
+      "abilityId": "ability_ring_legendary_7",
+      "price": 1800,
+      "level": 63
+    },
+    {
+      "id": "item_ring_legendary_8",
+      "name": "찬란한 강령의 반지",
+      "slot": "ring",
+      "grade": "legendary",
+      "abilityId": "ability_ring_legendary_8",
+      "price": 1800,
+      "level": 63
+    },
+    {
+      "id": "item_ring_legendary_9",
+      "name": "찬란한 즉살의 반지",
+      "slot": "ring",
+      "grade": "legendary",
+      "abilityId": "ability_ring_legendary_9",
+      "price": 1800,
+      "level": 63
+    },
+    {
+      "id": "item_ring_mythic_1",
+      "name": "신성한 예리의 반지",
+      "slot": "ring",
+      "grade": "mythic",
+      "abilityId": "ability_ring_mythic_1",
+      "price": 4200,
+      "level": 78
+    },
+    {
+      "id": "item_ring_mythic_2",
+      "name": "신성한 강타의 반지",
+      "slot": "ring",
+      "grade": "mythic",
+      "abilityId": "ability_ring_mythic_2",
+      "price": 4200,
+      "level": 78
+    },
+    {
+      "id": "item_ring_mythic_3",
+      "name": "신성한 연타의 반지",
+      "slot": "ring",
+      "grade": "mythic",
+      "abilityId": "ability_ring_mythic_3",
+      "price": 4200,
+      "level": 78
+    },
+    {
+      "id": "item_ring_mythic_4",
+      "name": "신성한 은신의 반지",
+      "slot": "ring",
+      "grade": "mythic",
+      "abilityId": "ability_ring_mythic_4",
+      "price": 4200,
+      "level": 78
+    },
+    {
+      "id": "item_ring_mythic_5",
+      "name": "신성한 연발의 반지",
+      "slot": "ring",
+      "grade": "mythic",
+      "abilityId": "ability_ring_mythic_5",
+      "price": 4200,
+      "level": 78
+    },
+    {
+      "id": "item_ring_mythic_6",
+      "name": "신성한 관통의 반지",
+      "slot": "ring",
+      "grade": "mythic",
+      "abilityId": "ability_ring_mythic_6",
+      "price": 4200,
+      "level": 78
+    },
+    {
+      "id": "item_ring_mythic_7",
+      "name": "신성한 화염의 반지",
+      "slot": "ring",
+      "grade": "mythic",
+      "abilityId": "ability_ring_mythic_7",
+      "price": 4200,
+      "level": 78
+    },
+    {
+      "id": "item_ring_mythic_8",
+      "name": "신성한 강령의 반지",
+      "slot": "ring",
+      "grade": "mythic",
+      "abilityId": "ability_ring_mythic_8",
+      "price": 4200,
+      "level": 78
+    },
+    {
+      "id": "item_ring_mythic_9",
+      "name": "신성한 즉살의 반지",
+      "slot": "ring",
+      "grade": "mythic",
+      "abilityId": "ability_ring_mythic_9",
+      "price": 4200,
+      "level": 78
+    },
+    {
+      "id": "item_stone_enhance",
+      "name": "강화석",
+      "slot": "consumable",
+      "grade": "rare",
+      "price": 0,
+      "description": "대장간에서 장비를 두드릴 때 쓴다. 던전 몹만 떨군다. 상점에서는 못 산다."
+    },
+    {
+      "id": "item_potion_small",
+      "name": "소형 치료 물약",
+      "slot": "consumable",
+      "grade": "common",
+      "price": 20,
+      "description": "체력을 20 회복한다.",
+      "consumeHeal": 20
+    },
+    {
+      "id": "item_potion_greater",
+      "name": "중형 치료 물약",
+      "slot": "consumable",
+      "grade": "uncommon",
+      "price": 90,
+      "description": "체력을 60 회복한다.",
+      "consumeHeal": 60
+    },
+    {
+      "id": "item_potion_large",
+      "name": "대형 치료 물약",
+      "slot": "consumable",
+      "grade": "rare",
+      "price": 320,
+      "description": "체력을 160 회복한다.",
+      "consumeHeal": 160
+    },
+    {
+      "id": "item_potion_mana_small",
+      "name": "소형 마나 물약",
+      "slot": "consumable",
+      "grade": "common",
+      "price": 20,
+      "consumeMana": 8,
+      "description": "마력을 8 채운다."
+    },
+    {
+      "id": "item_potion_mana_greater",
+      "name": "중형 마나 물약",
+      "slot": "consumable",
+      "grade": "uncommon",
+      "price": 90,
+      "consumeMana": 25,
+      "description": "마력을 25 채운다."
+    },
+    {
+      "id": "item_potion_mana_large",
+      "name": "대형 마나 물약",
+      "slot": "consumable",
+      "grade": "rare",
+      "price": 320,
+      "consumeMana": 60,
+      "description": "마력을 60 채운다."
+    },
+    {
+      "id": "item_elixir_vitality",
+      "name": "생명의 영약",
+      "slot": "consumable",
+      "grade": "rare",
+      "price": 400,
+      "description": "최대 체력이 영구히 8 늘어난다.",
+      "consumeMaxHpBonus": 8
+    },
+    {
+      "id": "item_food_bread",
+      "name": "호밀빵",
+      "slot": "consumable",
+      "grade": "common",
+      "price": 12,
+      "description": "거칠지만 든든하다. 체력을 15, 마력을 6 채운다.",
+      "consumeHeal": 15,
+      "consumeMana": 6
+    },
+    {
+      "id": "item_food_jerky",
+      "name": "육포",
+      "slot": "consumable",
+      "grade": "common",
+      "price": 28,
+      "description": "오래 두고 먹는 말린 고기. 체력을 28, 마력을 11 채운다.",
+      "consumeHeal": 28,
+      "consumeMana": 11
+    },
+    {
+      "id": "item_food_stew",
+      "name": "따뜻한 스튜",
+      "slot": "consumable",
+      "grade": "uncommon",
+      "price": 55,
+      "description": "김이 오르는 한 그릇. 체력을 42, 마력을 17 채운다.",
+      "consumeHeal": 42,
+      "consumeMana": 17
+    },
+    {
+      "id": "item_sword_common",
+      "name": "무딘 장검",
+      "slot": "weapon",
+      "grade": "common",
+      "weaponType": "sword",
+      "stats": {
+        "attack": 10
+      },
+      "price": 30,
+      "description": "일반 등급 무딘 장검. 공격력 10."
+    },
+    {
+      "id": "item_sword_uncommon",
+      "name": "강철 장검",
+      "slot": "weapon",
+      "grade": "uncommon",
+      "weaponType": "sword",
+      "stats": {
+        "attack": 19
+      },
+      "price": 340,
+      "description": "고급 등급 강철 장검. 공격력 19."
+    },
+    {
+      "id": "item_sword_rare",
+      "name": "서릿날 장검",
+      "slot": "weapon",
+      "grade": "rare",
+      "weaponType": "sword",
+      "stats": {
+        "attack": 26
+      },
+      "price": 1800,
+      "description": "레어 등급 서릿날 장검. 공격력 26."
+    },
+    {
+      "id": "item_sword_epic",
+      "name": "용사의 장검",
+      "slot": "weapon",
+      "grade": "epic",
+      "weaponType": "sword",
+      "stats": {
+        "attack": 33
+      },
+      "price": 8400,
+      "description": "에픽 등급 용사의 장검. 공격력 33."
+    },
+    {
+      "id": "item_sword_legendary",
+      "name": "여명의 장검",
+      "slot": "weapon",
+      "grade": "legendary",
+      "weaponType": "sword",
+      "stats": {
+        "attack": 42
+      },
+      "price": 36000,
+      "description": "전설 등급 여명의 장검. 공격력 42."
+    },
+    {
+      "id": "item_sword_mythic",
+      "name": "신멸의 장검",
+      "slot": "weapon",
+      "grade": "mythic",
+      "weaponType": "sword",
+      "stats": {
+        "attack": 55
+      },
+      "price": 150000,
+      "description": "신화 등급 신멸의 장검. 공격력 55."
+    },
+    {
+      "id": "item_axe_common",
+      "name": "이 빠진 도끼",
+      "slot": "weapon",
+      "grade": "common",
+      "weaponType": "axe",
+      "stats": {
+        "attack": 10
+      },
+      "price": 30,
+      "description": "일반 등급 이 빠진 도끼. 공격력 10."
+    },
+    {
+      "id": "item_axe_uncommon",
+      "name": "강철 전투도끼",
+      "slot": "weapon",
+      "grade": "uncommon",
+      "weaponType": "axe",
+      "stats": {
+        "attack": 19
+      },
+      "price": 340,
+      "description": "고급 등급 강철 전투도끼. 공격력 19."
+    },
+    {
+      "id": "item_axe_rare",
+      "name": "서리 전투도끼",
+      "slot": "weapon",
+      "grade": "rare",
+      "weaponType": "axe",
+      "stats": {
+        "attack": 26
+      },
+      "price": 1800,
+      "description": "레어 등급 서리 전투도끼. 공격력 26."
+    },
+    {
+      "id": "item_axe_epic",
+      "name": "파쇄의 도끼",
+      "slot": "weapon",
+      "grade": "epic",
+      "weaponType": "axe",
+      "stats": {
+        "attack": 33
+      },
+      "price": 8400,
+      "description": "에픽 등급 파쇄의 도끼. 공격력 33."
+    },
+    {
+      "id": "item_axe_legendary",
+      "name": "산을 가르는 도끼",
+      "slot": "weapon",
+      "grade": "legendary",
+      "weaponType": "axe",
+      "stats": {
+        "attack": 42
+      },
+      "price": 36000,
+      "description": "전설 등급 산을 가르는 도끼. 공격력 42."
+    },
+    {
+      "id": "item_axe_mythic",
+      "name": "종말의 도끼",
+      "slot": "weapon",
+      "grade": "mythic",
+      "weaponType": "axe",
+      "stats": {
+        "attack": 55
+      },
+      "price": 150000,
+      "description": "신화 등급 종말의 도끼. 공격력 55."
+    },
+    {
+      "id": "item_gauntlet_common",
+      "name": "해진 권갑",
+      "slot": "weapon",
+      "grade": "common",
+      "weaponType": "gauntlet",
+      "stats": {
+        "attack": 10
+      },
+      "price": 30,
+      "description": "일반 등급 해진 권갑. 공격력 10."
+    },
+    {
+      "id": "item_gauntlet_uncommon",
+      "name": "강철 권갑",
+      "slot": "weapon",
+      "grade": "uncommon",
+      "weaponType": "gauntlet",
+      "stats": {
+        "attack": 19
+      },
+      "price": 340,
+      "description": "고급 등급 강철 권갑. 공격력 19."
+    },
+    {
+      "id": "item_gauntlet_rare",
+      "name": "서리 권갑",
+      "slot": "weapon",
+      "grade": "rare",
+      "weaponType": "gauntlet",
+      "stats": {
+        "attack": 26
+      },
+      "price": 1800,
+      "description": "레어 등급 서리 권갑. 공격력 26."
+    },
+    {
+      "id": "item_gauntlet_epic",
+      "name": "맹호의 권갑",
+      "slot": "weapon",
+      "grade": "epic",
+      "weaponType": "gauntlet",
+      "stats": {
+        "attack": 33
+      },
+      "price": 8400,
+      "description": "에픽 등급 맹호의 권갑. 공격력 33."
+    },
+    {
+      "id": "item_gauntlet_legendary",
+      "name": "벼락을 쥔 권갑",
+      "slot": "weapon",
+      "grade": "legendary",
+      "weaponType": "gauntlet",
+      "stats": {
+        "attack": 42
+      },
+      "price": 36000,
+      "description": "전설 등급 벼락을 쥔 권갑. 공격력 42."
+    },
+    {
+      "id": "item_gauntlet_mythic",
+      "name": "신위의 권갑",
+      "slot": "weapon",
+      "grade": "mythic",
+      "weaponType": "gauntlet",
+      "stats": {
+        "attack": 55
+      },
+      "price": 150000,
+      "description": "신화 등급 신위의 권갑. 공격력 55."
+    },
+    {
+      "id": "item_dagger_common",
+      "name": "이 나간 단검",
+      "slot": "weapon",
+      "grade": "common",
+      "weaponType": "dagger",
+      "stats": {
+        "attack": 10
+      },
+      "price": 30,
+      "description": "일반 등급 이 나간 단검. 공격력 10."
+    },
+    {
+      "id": "item_dagger_uncommon",
+      "name": "강철 단검",
+      "slot": "weapon",
+      "grade": "uncommon",
+      "weaponType": "dagger",
+      "stats": {
+        "attack": 19
+      },
+      "price": 340,
+      "description": "고급 등급 강철 단검. 공격력 19."
+    },
+    {
+      "id": "item_dagger_rare",
+      "name": "서리 단검",
+      "slot": "weapon",
+      "grade": "rare",
+      "weaponType": "dagger",
+      "stats": {
+        "attack": 26
+      },
+      "price": 1800,
+      "description": "레어 등급 서리 단검. 공격력 26."
+    },
+    {
+      "id": "item_dagger_epic",
+      "name": "그림자 단검",
+      "slot": "weapon",
+      "grade": "epic",
+      "weaponType": "dagger",
+      "stats": {
+        "attack": 33
+      },
+      "price": 8400,
+      "description": "에픽 등급 그림자 단검. 공격력 33."
+    },
+    {
+      "id": "item_dagger_legendary",
+      "name": "심장을 찾는 단검",
+      "slot": "weapon",
+      "grade": "legendary",
+      "weaponType": "dagger",
+      "stats": {
+        "attack": 42
+      },
+      "price": 36000,
+      "description": "전설 등급 심장을 찾는 단검. 공격력 42."
+    },
+    {
+      "id": "item_dagger_mythic",
+      "name": "절명의 단검",
+      "slot": "weapon",
+      "grade": "mythic",
+      "weaponType": "dagger",
+      "stats": {
+        "attack": 55
+      },
+      "price": 150000,
+      "description": "신화 등급 절명의 단검. 공격력 55."
+    },
+    {
+      "id": "item_shuriken_common",
+      "name": "녹슨 표창",
+      "slot": "weapon",
+      "grade": "common",
+      "weaponType": "shuriken",
+      "stats": {
+        "attack": 10
+      },
+      "price": 30,
+      "description": "일반 등급 녹슨 표창. 공격력 10."
+    },
+    {
+      "id": "item_shuriken_uncommon",
+      "name": "강철 표창",
+      "slot": "weapon",
+      "grade": "uncommon",
+      "weaponType": "shuriken",
+      "stats": {
+        "attack": 19
+      },
+      "price": 340,
+      "description": "고급 등급 강철 표창. 공격력 19."
+    },
+    {
+      "id": "item_shuriken_rare",
+      "name": "서리 표창",
+      "slot": "weapon",
+      "grade": "rare",
+      "weaponType": "shuriken",
+      "stats": {
+        "attack": 26
+      },
+      "price": 1800,
+      "description": "레어 등급 서리 표창. 공격력 26."
+    },
+    {
+      "id": "item_shuriken_epic",
+      "name": "질풍의 표창",
+      "slot": "weapon",
+      "grade": "epic",
+      "weaponType": "shuriken",
+      "stats": {
+        "attack": 33
+      },
+      "price": 8400,
+      "description": "에픽 등급 질풍의 표창. 공격력 33."
+    },
+    {
+      "id": "item_shuriken_legendary",
+      "name": "천 개의 표창",
+      "slot": "weapon",
+      "grade": "legendary",
+      "weaponType": "shuriken",
+      "stats": {
+        "attack": 42
+      },
+      "price": 36000,
+      "description": "전설 등급 천 개의 표창. 공격력 42."
+    },
+    {
+      "id": "item_shuriken_mythic",
+      "name": "허공을 가르는 표창",
+      "slot": "weapon",
+      "grade": "mythic",
+      "weaponType": "shuriken",
+      "stats": {
+        "attack": 55
+      },
+      "price": 150000,
+      "description": "신화 등급 허공을 가르는 표창. 공격력 55."
+    },
+    {
+      "id": "item_bow_common",
+      "name": "낡은 단궁",
+      "slot": "weapon",
+      "grade": "common",
+      "weaponType": "bow",
+      "stats": {
+        "attack": 10
+      },
+      "price": 30,
+      "description": "일반 등급 낡은 단궁. 공격력 10."
+    },
+    {
+      "id": "item_bow_uncommon",
+      "name": "강철 장궁",
+      "slot": "weapon",
+      "grade": "uncommon",
+      "weaponType": "bow",
+      "stats": {
+        "attack": 19
+      },
+      "price": 340,
+      "description": "고급 등급 강철 장궁. 공격력 19."
+    },
+    {
+      "id": "item_bow_rare",
+      "name": "서리 장궁",
+      "slot": "weapon",
+      "grade": "rare",
+      "weaponType": "bow",
+      "stats": {
+        "attack": 26
+      },
+      "price": 1800,
+      "description": "레어 등급 서리 장궁. 공격력 26."
+    },
+    {
+      "id": "item_bow_epic",
+      "name": "매의 눈 장궁",
+      "slot": "weapon",
+      "grade": "epic",
+      "weaponType": "bow",
+      "stats": {
+        "attack": 33
+      },
+      "price": 8400,
+      "description": "에픽 등급 매의 눈 장궁. 공격력 33."
+    },
+    {
+      "id": "item_bow_legendary",
+      "name": "폭풍을 쏘는 장궁",
+      "slot": "weapon",
+      "grade": "legendary",
+      "weaponType": "bow",
+      "stats": {
+        "attack": 42
+      },
+      "price": 36000,
+      "description": "전설 등급 폭풍을 쏘는 장궁. 공격력 42."
+    },
+    {
+      "id": "item_bow_mythic",
+      "name": "별을 꿰는 장궁",
+      "slot": "weapon",
+      "grade": "mythic",
+      "weaponType": "bow",
+      "stats": {
+        "attack": 55
+      },
+      "price": 150000,
+      "description": "신화 등급 별을 꿰는 장궁. 공격력 55."
+    },
+    {
+      "id": "item_staff_common",
+      "name": "옹이진 지팡이",
+      "slot": "weapon",
+      "grade": "common",
+      "weaponType": "staff",
+      "stats": {
+        "attack": 10
+      },
+      "price": 30,
+      "description": "일반 등급 옹이진 지팡이. 공격력 10."
+    },
+    {
+      "id": "item_staff_uncommon",
+      "name": "강철 지팡이",
+      "slot": "weapon",
+      "grade": "uncommon",
+      "weaponType": "staff",
+      "stats": {
+        "attack": 19
+      },
+      "price": 340,
+      "description": "고급 등급 강철 지팡이. 공격력 19."
+    },
+    {
+      "id": "item_staff_rare",
+      "name": "서리 지팡이",
+      "slot": "weapon",
+      "grade": "rare",
+      "weaponType": "staff",
+      "stats": {
+        "attack": 26
+      },
+      "price": 1800,
+      "description": "레어 등급 서리 지팡이. 공격력 26."
+    },
+    {
+      "id": "item_staff_epic",
+      "name": "현자의 지팡이",
+      "slot": "weapon",
+      "grade": "epic",
+      "weaponType": "staff",
+      "stats": {
+        "attack": 33
+      },
+      "price": 8400,
+      "description": "에픽 등급 현자의 지팡이. 공격력 33."
+    },
+    {
+      "id": "item_staff_legendary",
+      "name": "세계수의 지팡이",
+      "slot": "weapon",
+      "grade": "legendary",
+      "weaponType": "staff",
+      "stats": {
+        "attack": 42
+      },
+      "price": 36000,
+      "description": "전설 등급 세계수의 지팡이. 공격력 42."
+    },
+    {
+      "id": "item_staff_mythic",
+      "name": "창세의 지팡이",
+      "slot": "weapon",
+      "grade": "mythic",
+      "weaponType": "staff",
+      "stats": {
+        "attack": 55
+      },
+      "price": 150000,
+      "description": "신화 등급 창세의 지팡이. 공격력 55."
+    },
+    {
+      "id": "item_orb_common",
+      "name": "흐린 오브",
+      "slot": "weapon",
+      "grade": "common",
+      "weaponType": "orb",
+      "stats": {
+        "attack": 10
+      },
+      "price": 30,
+      "description": "일반 등급 흐린 오브. 공격력 10."
+    },
+    {
+      "id": "item_orb_uncommon",
+      "name": "수정 오브",
+      "slot": "weapon",
+      "grade": "uncommon",
+      "weaponType": "orb",
+      "stats": {
+        "attack": 19
+      },
+      "price": 340,
+      "description": "고급 등급 수정 오브. 공격력 19."
+    },
+    {
+      "id": "item_orb_rare",
+      "name": "서리 오브",
+      "slot": "weapon",
+      "grade": "rare",
+      "weaponType": "orb",
+      "stats": {
+        "attack": 26
+      },
+      "price": 1800,
+      "description": "레어 등급 서리 오브. 공격력 26."
+    },
+    {
+      "id": "item_orb_epic",
+      "name": "예언자의 오브",
+      "slot": "weapon",
+      "grade": "epic",
+      "weaponType": "orb",
+      "stats": {
+        "attack": 33
+      },
+      "price": 8400,
+      "description": "에픽 등급 예언자의 오브. 공격력 33."
+    },
+    {
+      "id": "item_orb_legendary",
+      "name": "심연을 담은 오브",
+      "slot": "weapon",
+      "grade": "legendary",
+      "weaponType": "orb",
+      "stats": {
+        "attack": 42
+      },
+      "price": 36000,
+      "description": "전설 등급 심연을 담은 오브. 공격력 42."
+    },
+    {
+      "id": "item_orb_mythic",
+      "name": "만물의 오브",
+      "slot": "weapon",
+      "grade": "mythic",
+      "weaponType": "orb",
+      "stats": {
+        "attack": 55
+      },
+      "price": 150000,
+      "description": "신화 등급 만물의 오브. 공격력 55."
+    },
+    {
+      "id": "item_spellbook_common",
+      "name": "닳은 마법서",
+      "slot": "weapon",
+      "grade": "common",
+      "weaponType": "spellbook",
+      "stats": {
+        "attack": 10
+      },
+      "price": 30,
+      "description": "일반 등급 닳은 마법서. 공격력 10."
+    },
+    {
+      "id": "item_spellbook_uncommon",
+      "name": "가죽 장정 마법서",
+      "slot": "weapon",
+      "grade": "uncommon",
+      "weaponType": "spellbook",
+      "stats": {
+        "attack": 19
+      },
+      "price": 340,
+      "description": "고급 등급 가죽 장정 마법서. 공격력 19."
+    },
+    {
+      "id": "item_spellbook_rare",
+      "name": "서리 마법서",
+      "slot": "weapon",
+      "grade": "rare",
+      "weaponType": "spellbook",
+      "stats": {
+        "attack": 26
+      },
+      "price": 1800,
+      "description": "레어 등급 서리 마법서. 공격력 26."
+    },
+    {
+      "id": "item_spellbook_epic",
+      "name": "대마법사의 마법서",
+      "slot": "weapon",
+      "grade": "epic",
+      "weaponType": "spellbook",
+      "stats": {
+        "attack": 33
+      },
+      "price": 8400,
+      "description": "에픽 등급 대마법사의 마법서. 공격력 33."
+    },
+    {
+      "id": "item_spellbook_legendary",
+      "name": "금서(禁書)",
+      "slot": "weapon",
+      "grade": "legendary",
+      "weaponType": "spellbook",
+      "stats": {
+        "attack": 42
+      },
+      "price": 36000,
+      "description": "전설 등급 금서(禁書). 공격력 42."
+    },
+    {
+      "id": "item_spellbook_mythic",
+      "name": "창조의 마법서",
+      "slot": "weapon",
+      "grade": "mythic",
+      "weaponType": "spellbook",
+      "stats": {
+        "attack": 55
+      },
+      "price": 150000,
+      "description": "신화 등급 창조의 마법서. 공격력 55."
+    },
+    {
+      "id": "item_chain_armor_common",
+      "name": "녹슨 갑옷",
+      "slot": "armor",
+      "grade": "common",
+      "stats": {
+        "defense": 12
+      },
+      "price": 9,
+      "description": "일반 등급 체인 세트(검·도끼·장갑 착용)의 상의. 방어력 12."
+    },
+    {
+      "id": "item_chain_shield_common",
+      "name": "녹슨 방패",
+      "slot": "shield",
+      "grade": "common",
+      "stats": {
+        "defense": 9
+      },
+      "price": 7,
+      "description": "일반 등급 체인 세트(검·도끼·장갑 착용)의 방패. 방어력 9."
+    },
+    {
+      "id": "item_chain_helmet_common",
+      "name": "녹슨 투구",
+      "slot": "helmet",
+      "grade": "common",
+      "stats": {
+        "defense": 8
+      },
+      "price": 6,
+      "description": "일반 등급 체인 세트(검·도끼·장갑 착용)의 투구. 방어력 8."
+    },
+    {
+      "id": "item_chain_pants_common",
+      "name": "녹슨 각반",
+      "slot": "pants",
+      "grade": "common",
+      "stats": {
+        "defense": 6
+      },
+      "price": 5,
+      "description": "일반 등급 체인 세트(검·도끼·장갑 착용)의 하의. 방어력 6."
+    },
+    {
+      "id": "item_chain_shoes_common",
+      "name": "녹슨 군화",
+      "slot": "shoes",
+      "grade": "common",
+      "stats": {
+        "defense": 4
+      },
+      "price": 3,
+      "description": "일반 등급 체인 세트(검·도끼·장갑 착용)의 신발. 방어력 4."
+    },
+    {
+      "id": "item_chain_armor_uncommon",
+      "name": "강철 갑옷",
+      "slot": "armor",
+      "grade": "uncommon",
+      "stats": {
+        "defense": 29
+      },
+      "price": 51,
+      "description": "고급 등급 체인 세트(검·도끼·장갑 착용)의 상의. 방어력 29."
+    },
+    {
+      "id": "item_chain_shield_uncommon",
+      "name": "강철 방패",
+      "slot": "shield",
+      "grade": "uncommon",
+      "stats": {
+        "defense": 23
+      },
+      "price": 40,
+      "description": "고급 등급 체인 세트(검·도끼·장갑 착용)의 방패. 방어력 23."
+    },
+    {
+      "id": "item_chain_helmet_uncommon",
+      "name": "강철 투구",
+      "slot": "helmet",
+      "grade": "uncommon",
+      "stats": {
+        "defense": 19
+      },
+      "price": 33,
+      "description": "고급 등급 체인 세트(검·도끼·장갑 착용)의 투구. 방어력 19."
+    },
+    {
+      "id": "item_chain_pants_uncommon",
+      "name": "강철 각반",
+      "slot": "pants",
+      "grade": "uncommon",
+      "stats": {
+        "defense": 16
+      },
+      "price": 28,
+      "description": "고급 등급 체인 세트(검·도끼·장갑 착용)의 하의. 방어력 16."
+    },
+    {
+      "id": "item_chain_shoes_uncommon",
+      "name": "강철 군화",
+      "slot": "shoes",
+      "grade": "uncommon",
+      "stats": {
+        "defense": 10
+      },
+      "price": 18,
+      "description": "고급 등급 체인 세트(검·도끼·장갑 착용)의 신발. 방어력 10."
+    },
+    {
+      "id": "item_chain_armor_rare",
+      "name": "한랭 갑옷",
+      "slot": "armor",
+      "grade": "rare",
+      "stats": {
+        "defense": 42
+      },
+      "price": 268,
+      "description": "레어 등급 체인 세트(검·도끼·장갑 착용)의 상의. 방어력 42."
+    },
+    {
+      "id": "item_chain_shield_rare",
+      "name": "한랭 방패",
+      "slot": "shield",
+      "grade": "rare",
+      "stats": {
+        "defense": 34
+      },
+      "price": 217,
+      "description": "레어 등급 체인 세트(검·도끼·장갑 착용)의 방패. 방어력 34."
+    },
+    {
+      "id": "item_chain_helmet_rare",
+      "name": "한랭 투구",
+      "slot": "helmet",
+      "grade": "rare",
+      "stats": {
+        "defense": 28
+      },
+      "price": 179,
+      "description": "레어 등급 체인 세트(검·도끼·장갑 착용)의 투구. 방어력 28."
+    },
+    {
+      "id": "item_chain_pants_rare",
+      "name": "한랭 각반",
+      "slot": "pants",
+      "grade": "rare",
+      "stats": {
+        "defense": 23
+      },
+      "price": 147,
+      "description": "레어 등급 체인 세트(검·도끼·장갑 착용)의 하의. 방어력 23."
+    },
+    {
+      "id": "item_chain_shoes_rare",
+      "name": "한랭 군화",
+      "slot": "shoes",
+      "grade": "rare",
+      "stats": {
+        "defense": 14
+      },
+      "price": 89,
+      "description": "레어 등급 체인 세트(검·도끼·장갑 착용)의 신발. 방어력 14."
+    },
+    {
+      "id": "item_chain_armor_epic",
+      "name": "용사의 갑옷",
+      "slot": "armor",
+      "grade": "epic",
+      "stats": {
+        "defense": 57
+      },
+      "price": 1260,
+      "description": "에픽 등급 체인 세트(검·도끼·장갑 착용)의 상의. 방어력 57."
+    },
+    {
+      "id": "item_chain_shield_epic",
+      "name": "용사의 방패",
+      "slot": "shield",
+      "grade": "epic",
+      "stats": {
+        "defense": 46
+      },
+      "price": 1017,
+      "description": "에픽 등급 체인 세트(검·도끼·장갑 착용)의 방패. 방어력 46."
+    },
+    {
+      "id": "item_chain_helmet_epic",
+      "name": "용사의 투구",
+      "slot": "helmet",
+      "grade": "epic",
+      "stats": {
+        "defense": 38
+      },
+      "price": 840,
+      "description": "에픽 등급 체인 세트(검·도끼·장갑 착용)의 투구. 방어력 38."
+    },
+    {
+      "id": "item_chain_pants_epic",
+      "name": "용사의 각반",
+      "slot": "pants",
+      "grade": "epic",
+      "stats": {
+        "defense": 30
+      },
+      "price": 663,
+      "description": "에픽 등급 체인 세트(검·도끼·장갑 착용)의 하의. 방어력 30."
+    },
+    {
+      "id": "item_chain_shoes_epic",
+      "name": "용사의 군화",
+      "slot": "shoes",
+      "grade": "epic",
+      "stats": {
+        "defense": 19
+      },
+      "price": 420,
+      "description": "에픽 등급 체인 세트(검·도끼·장갑 착용)의 신발. 방어력 19."
+    },
+    {
+      "id": "item_chain_armor_legendary",
+      "name": "여명의 갑옷",
+      "slot": "armor",
+      "grade": "legendary",
+      "stats": {
+        "defense": 71
+      },
+      "price": 5392,
+      "description": "전설 등급 체인 세트(검·도끼·장갑 착용)의 상의. 방어력 71."
+    },
+    {
+      "id": "item_chain_shield_legendary",
+      "name": "여명의 방패",
+      "slot": "shield",
+      "grade": "legendary",
+      "stats": {
+        "defense": 57
+      },
+      "price": 4329,
+      "description": "전설 등급 체인 세트(검·도끼·장갑 착용)의 방패. 방어력 57."
+    },
+    {
+      "id": "item_chain_helmet_legendary",
+      "name": "여명의 투구",
+      "slot": "helmet",
+      "grade": "legendary",
+      "stats": {
+        "defense": 47
+      },
+      "price": 3570,
+      "description": "전설 등급 체인 세트(검·도끼·장갑 착용)의 투구. 방어력 47."
+    },
+    {
+      "id": "item_chain_pants_legendary",
+      "name": "여명의 각반",
+      "slot": "pants",
+      "grade": "legendary",
+      "stats": {
+        "defense": 38
+      },
+      "price": 2886,
+      "description": "전설 등급 체인 세트(검·도끼·장갑 착용)의 하의. 방어력 38."
+    },
+    {
+      "id": "item_chain_shoes_legendary",
+      "name": "여명의 군화",
+      "slot": "shoes",
+      "grade": "legendary",
+      "stats": {
+        "defense": 24
+      },
+      "price": 1823,
+      "description": "전설 등급 체인 세트(검·도끼·장갑 착용)의 신발. 방어력 24."
+    },
+    {
+      "id": "item_chain_armor_mythic",
+      "name": "신멸의 갑옷",
+      "slot": "armor",
+      "grade": "mythic",
+      "stats": {
+        "defense": 90
+      },
+      "price": 22425,
+      "description": "신화 등급 체인 세트(검·도끼·장갑 착용)의 상의. 방어력 90."
+    },
+    {
+      "id": "item_chain_shield_mythic",
+      "name": "신멸의 방패",
+      "slot": "shield",
+      "grade": "mythic",
+      "stats": {
+        "defense": 72
+      },
+      "price": 17940,
+      "description": "신화 등급 체인 세트(검·도끼·장갑 착용)의 방패. 방어력 72."
+    },
+    {
+      "id": "item_chain_helmet_mythic",
+      "name": "신멸의 투구",
+      "slot": "helmet",
+      "grade": "mythic",
+      "stats": {
+        "defense": 60
+      },
+      "price": 14950,
+      "description": "신화 등급 체인 세트(검·도끼·장갑 착용)의 투구. 방어력 60."
+    },
+    {
+      "id": "item_chain_pants_mythic",
+      "name": "신멸의 각반",
+      "slot": "pants",
+      "grade": "mythic",
+      "stats": {
+        "defense": 48
+      },
+      "price": 11960,
+      "description": "신화 등급 체인 세트(검·도끼·장갑 착용)의 하의. 방어력 48."
+    },
+    {
+      "id": "item_chain_shoes_mythic",
+      "name": "신멸의 군화",
+      "slot": "shoes",
+      "grade": "mythic",
+      "stats": {
+        "defense": 31
+      },
+      "price": 7724,
+      "description": "신화 등급 체인 세트(검·도끼·장갑 착용)의 신발. 방어력 31."
+    },
+    {
+      "id": "item_leather_armor_common",
+      "name": "해진 흉갑",
+      "slot": "armor",
+      "grade": "common",
+      "stats": {
+        "defense": 12
+      },
+      "price": 9,
+      "description": "일반 등급 가죽 세트(단검·표창·활 착용)의 상의. 방어력 12."
+    },
+    {
+      "id": "item_leather_shield_common",
+      "name": "해진 소형 방패",
+      "slot": "shield",
+      "grade": "common",
+      "stats": {
+        "defense": 9
+      },
+      "price": 7,
+      "description": "일반 등급 가죽 세트(단검·표창·활 착용)의 방패. 방어력 9."
+    },
+    {
+      "id": "item_leather_helmet_common",
+      "name": "해진 두건",
+      "slot": "helmet",
+      "grade": "common",
+      "stats": {
+        "defense": 8
+      },
+      "price": 6,
+      "description": "일반 등급 가죽 세트(단검·표창·활 착용)의 투구. 방어력 8."
+    },
+    {
+      "id": "item_leather_pants_common",
+      "name": "해진 바지",
+      "slot": "pants",
+      "grade": "common",
+      "stats": {
+        "defense": 6
+      },
+      "price": 5,
+      "description": "일반 등급 가죽 세트(단검·표창·활 착용)의 하의. 방어력 6."
+    },
+    {
+      "id": "item_leather_shoes_common",
+      "name": "해진 부츠",
+      "slot": "shoes",
+      "grade": "common",
+      "stats": {
+        "defense": 4
+      },
+      "price": 3,
+      "description": "일반 등급 가죽 세트(단검·표창·활 착용)의 신발. 방어력 4."
+    },
+    {
+      "id": "item_leather_armor_uncommon",
+      "name": "무두질한 흉갑",
+      "slot": "armor",
+      "grade": "uncommon",
+      "stats": {
+        "defense": 29
+      },
+      "price": 51,
+      "description": "고급 등급 가죽 세트(단검·표창·활 착용)의 상의. 방어력 29."
+    },
+    {
+      "id": "item_leather_shield_uncommon",
+      "name": "무두질한 소형 방패",
+      "slot": "shield",
+      "grade": "uncommon",
+      "stats": {
+        "defense": 23
+      },
+      "price": 40,
+      "description": "고급 등급 가죽 세트(단검·표창·활 착용)의 방패. 방어력 23."
+    },
+    {
+      "id": "item_leather_helmet_uncommon",
+      "name": "무두질한 두건",
+      "slot": "helmet",
+      "grade": "uncommon",
+      "stats": {
+        "defense": 19
+      },
+      "price": 33,
+      "description": "고급 등급 가죽 세트(단검·표창·활 착용)의 투구. 방어력 19."
+    },
+    {
+      "id": "item_leather_pants_uncommon",
+      "name": "무두질한 바지",
+      "slot": "pants",
+      "grade": "uncommon",
+      "stats": {
+        "defense": 16
+      },
+      "price": 28,
+      "description": "고급 등급 가죽 세트(단검·표창·활 착용)의 하의. 방어력 16."
+    },
+    {
+      "id": "item_leather_shoes_uncommon",
+      "name": "무두질한 부츠",
+      "slot": "shoes",
+      "grade": "uncommon",
+      "stats": {
+        "defense": 10
+      },
+      "price": 18,
+      "description": "고급 등급 가죽 세트(단검·표창·활 착용)의 신발. 방어력 10."
+    },
+    {
+      "id": "item_leather_armor_rare",
+      "name": "서리 흉갑",
+      "slot": "armor",
+      "grade": "rare",
+      "stats": {
+        "defense": 42
+      },
+      "price": 268,
+      "description": "레어 등급 가죽 세트(단검·표창·활 착용)의 상의. 방어력 42."
+    },
+    {
+      "id": "item_leather_shield_rare",
+      "name": "서리 소형 방패",
+      "slot": "shield",
+      "grade": "rare",
+      "stats": {
+        "defense": 34
+      },
+      "price": 217,
+      "description": "레어 등급 가죽 세트(단검·표창·활 착용)의 방패. 방어력 34."
+    },
+    {
+      "id": "item_leather_helmet_rare",
+      "name": "서리 두건",
+      "slot": "helmet",
+      "grade": "rare",
+      "stats": {
+        "defense": 28
+      },
+      "price": 179,
+      "description": "레어 등급 가죽 세트(단검·표창·활 착용)의 투구. 방어력 28."
+    },
+    {
+      "id": "item_leather_pants_rare",
+      "name": "서리 바지",
+      "slot": "pants",
+      "grade": "rare",
+      "stats": {
+        "defense": 23
+      },
+      "price": 147,
+      "description": "레어 등급 가죽 세트(단검·표창·활 착용)의 하의. 방어력 23."
+    },
+    {
+      "id": "item_leather_shoes_rare",
+      "name": "서리 부츠",
+      "slot": "shoes",
+      "grade": "rare",
+      "stats": {
+        "defense": 14
+      },
+      "price": 89,
+      "description": "레어 등급 가죽 세트(단검·표창·활 착용)의 신발. 방어력 14."
+    },
+    {
+      "id": "item_leather_armor_epic",
+      "name": "그림자 흉갑",
+      "slot": "armor",
+      "grade": "epic",
+      "stats": {
+        "defense": 57
+      },
+      "price": 1260,
+      "description": "에픽 등급 가죽 세트(단검·표창·활 착용)의 상의. 방어력 57."
+    },
+    {
+      "id": "item_leather_shield_epic",
+      "name": "그림자 소형 방패",
+      "slot": "shield",
+      "grade": "epic",
+      "stats": {
+        "defense": 46
+      },
+      "price": 1017,
+      "description": "에픽 등급 가죽 세트(단검·표창·활 착용)의 방패. 방어력 46."
+    },
+    {
+      "id": "item_leather_helmet_epic",
+      "name": "그림자 두건",
+      "slot": "helmet",
+      "grade": "epic",
+      "stats": {
+        "defense": 38
+      },
+      "price": 840,
+      "description": "에픽 등급 가죽 세트(단검·표창·활 착용)의 투구. 방어력 38."
+    },
+    {
+      "id": "item_leather_pants_epic",
+      "name": "그림자 바지",
+      "slot": "pants",
+      "grade": "epic",
+      "stats": {
+        "defense": 30
+      },
+      "price": 663,
+      "description": "에픽 등급 가죽 세트(단검·표창·활 착용)의 하의. 방어력 30."
+    },
+    {
+      "id": "item_leather_shoes_epic",
+      "name": "그림자 부츠",
+      "slot": "shoes",
+      "grade": "epic",
+      "stats": {
+        "defense": 19
+      },
+      "price": 420,
+      "description": "에픽 등급 가죽 세트(단검·표창·활 착용)의 신발. 방어력 19."
+    },
+    {
+      "id": "item_leather_armor_legendary",
+      "name": "폭풍의 흉갑",
+      "slot": "armor",
+      "grade": "legendary",
+      "stats": {
+        "defense": 71
+      },
+      "price": 5392,
+      "description": "전설 등급 가죽 세트(단검·표창·활 착용)의 상의. 방어력 71."
+    },
+    {
+      "id": "item_leather_shield_legendary",
+      "name": "폭풍의 소형 방패",
+      "slot": "shield",
+      "grade": "legendary",
+      "stats": {
+        "defense": 57
+      },
+      "price": 4329,
+      "description": "전설 등급 가죽 세트(단검·표창·활 착용)의 방패. 방어력 57."
+    },
+    {
+      "id": "item_leather_helmet_legendary",
+      "name": "폭풍의 두건",
+      "slot": "helmet",
+      "grade": "legendary",
+      "stats": {
+        "defense": 47
+      },
+      "price": 3570,
+      "description": "전설 등급 가죽 세트(단검·표창·활 착용)의 투구. 방어력 47."
+    },
+    {
+      "id": "item_leather_pants_legendary",
+      "name": "폭풍의 바지",
+      "slot": "pants",
+      "grade": "legendary",
+      "stats": {
+        "defense": 38
+      },
+      "price": 2886,
+      "description": "전설 등급 가죽 세트(단검·표창·활 착용)의 하의. 방어력 38."
+    },
+    {
+      "id": "item_leather_shoes_legendary",
+      "name": "폭풍의 부츠",
+      "slot": "shoes",
+      "grade": "legendary",
+      "stats": {
+        "defense": 24
+      },
+      "price": 1823,
+      "description": "전설 등급 가죽 세트(단검·표창·활 착용)의 신발. 방어력 24."
+    },
+    {
+      "id": "item_leather_armor_mythic",
+      "name": "절명의 흉갑",
+      "slot": "armor",
+      "grade": "mythic",
+      "stats": {
+        "defense": 90
+      },
+      "price": 22425,
+      "description": "신화 등급 가죽 세트(단검·표창·활 착용)의 상의. 방어력 90."
+    },
+    {
+      "id": "item_leather_shield_mythic",
+      "name": "절명의 소형 방패",
+      "slot": "shield",
+      "grade": "mythic",
+      "stats": {
+        "defense": 72
+      },
+      "price": 17940,
+      "description": "신화 등급 가죽 세트(단검·표창·활 착용)의 방패. 방어력 72."
+    },
+    {
+      "id": "item_leather_helmet_mythic",
+      "name": "절명의 두건",
+      "slot": "helmet",
+      "grade": "mythic",
+      "stats": {
+        "defense": 60
+      },
+      "price": 14950,
+      "description": "신화 등급 가죽 세트(단검·표창·활 착용)의 투구. 방어력 60."
+    },
+    {
+      "id": "item_leather_pants_mythic",
+      "name": "절명의 바지",
+      "slot": "pants",
+      "grade": "mythic",
+      "stats": {
+        "defense": 48
+      },
+      "price": 11960,
+      "description": "신화 등급 가죽 세트(단검·표창·활 착용)의 하의. 방어력 48."
+    },
+    {
+      "id": "item_leather_shoes_mythic",
+      "name": "절명의 부츠",
+      "slot": "shoes",
+      "grade": "mythic",
+      "stats": {
+        "defense": 31
+      },
+      "price": 7724,
+      "description": "신화 등급 가죽 세트(단검·표창·활 착용)의 신발. 방어력 31."
+    },
+    {
+      "id": "item_robe_armor_common",
+      "name": "빛바랜 로브",
+      "slot": "armor",
+      "grade": "common",
+      "stats": {
+        "defense": 12
+      },
+      "price": 9,
+      "description": "일반 등급 로브 세트(지팡이·오브·마법서 착용)의 상의. 방어력 12."
+    },
+    {
+      "id": "item_robe_shield_common",
+      "name": "빛바랜 보호부적",
+      "slot": "shield",
+      "grade": "common",
+      "stats": {
+        "defense": 9
+      },
+      "price": 7,
+      "description": "일반 등급 로브 세트(지팡이·오브·마법서 착용)의 방패. 방어력 9."
+    },
+    {
+      "id": "item_robe_helmet_common",
+      "name": "빛바랜 후드",
+      "slot": "helmet",
+      "grade": "common",
+      "stats": {
+        "defense": 8
+      },
+      "price": 6,
+      "description": "일반 등급 로브 세트(지팡이·오브·마법서 착용)의 투구. 방어력 8."
+    },
+    {
+      "id": "item_robe_pants_common",
+      "name": "빛바랜 치마",
+      "slot": "pants",
+      "grade": "common",
+      "stats": {
+        "defense": 6
+      },
+      "price": 5,
+      "description": "일반 등급 로브 세트(지팡이·오브·마법서 착용)의 하의. 방어력 6."
+    },
+    {
+      "id": "item_robe_shoes_common",
+      "name": "빛바랜 신",
+      "slot": "shoes",
+      "grade": "common",
+      "stats": {
+        "defense": 4
+      },
+      "price": 3,
+      "description": "일반 등급 로브 세트(지팡이·오브·마법서 착용)의 신발. 방어력 4."
+    },
+    {
+      "id": "item_robe_armor_uncommon",
+      "name": "정련된 로브",
+      "slot": "armor",
+      "grade": "uncommon",
+      "stats": {
+        "defense": 29
+      },
+      "price": 51,
+      "description": "고급 등급 로브 세트(지팡이·오브·마법서 착용)의 상의. 방어력 29."
+    },
+    {
+      "id": "item_robe_shield_uncommon",
+      "name": "정련된 보호부적",
+      "slot": "shield",
+      "grade": "uncommon",
+      "stats": {
+        "defense": 23
+      },
+      "price": 40,
+      "description": "고급 등급 로브 세트(지팡이·오브·마법서 착용)의 방패. 방어력 23."
+    },
+    {
+      "id": "item_robe_helmet_uncommon",
+      "name": "정련된 후드",
+      "slot": "helmet",
+      "grade": "uncommon",
+      "stats": {
+        "defense": 19
+      },
+      "price": 33,
+      "description": "고급 등급 로브 세트(지팡이·오브·마법서 착용)의 투구. 방어력 19."
+    },
+    {
+      "id": "item_robe_pants_uncommon",
+      "name": "정련된 치마",
+      "slot": "pants",
+      "grade": "uncommon",
+      "stats": {
+        "defense": 16
+      },
+      "price": 28,
+      "description": "고급 등급 로브 세트(지팡이·오브·마법서 착용)의 하의. 방어력 16."
+    },
+    {
+      "id": "item_robe_shoes_uncommon",
+      "name": "정련된 신",
+      "slot": "shoes",
+      "grade": "uncommon",
+      "stats": {
+        "defense": 10
+      },
+      "price": 18,
+      "description": "고급 등급 로브 세트(지팡이·오브·마법서 착용)의 신발. 방어력 10."
+    },
+    {
+      "id": "item_robe_armor_rare",
+      "name": "서리 로브",
+      "slot": "armor",
+      "grade": "rare",
+      "stats": {
+        "defense": 42
+      },
+      "price": 268,
+      "description": "레어 등급 로브 세트(지팡이·오브·마법서 착용)의 상의. 방어력 42."
+    },
+    {
+      "id": "item_robe_shield_rare",
+      "name": "서리 보호부적",
+      "slot": "shield",
+      "grade": "rare",
+      "stats": {
+        "defense": 34
+      },
+      "price": 217,
+      "description": "레어 등급 로브 세트(지팡이·오브·마법서 착용)의 방패. 방어력 34."
+    },
+    {
+      "id": "item_robe_helmet_rare",
+      "name": "서리 후드",
+      "slot": "helmet",
+      "grade": "rare",
+      "stats": {
+        "defense": 28
+      },
+      "price": 179,
+      "description": "레어 등급 로브 세트(지팡이·오브·마법서 착용)의 투구. 방어력 28."
+    },
+    {
+      "id": "item_robe_pants_rare",
+      "name": "서리 치마",
+      "slot": "pants",
+      "grade": "rare",
+      "stats": {
+        "defense": 23
+      },
+      "price": 147,
+      "description": "레어 등급 로브 세트(지팡이·오브·마법서 착용)의 하의. 방어력 23."
+    },
+    {
+      "id": "item_robe_shoes_rare",
+      "name": "서리 신",
+      "slot": "shoes",
+      "grade": "rare",
+      "stats": {
+        "defense": 14
+      },
+      "price": 89,
+      "description": "레어 등급 로브 세트(지팡이·오브·마법서 착용)의 신발. 방어력 14."
+    },
+    {
+      "id": "item_robe_armor_epic",
+      "name": "현자의 로브",
+      "slot": "armor",
+      "grade": "epic",
+      "stats": {
+        "defense": 57
+      },
+      "price": 1260,
+      "description": "에픽 등급 로브 세트(지팡이·오브·마법서 착용)의 상의. 방어력 57."
+    },
+    {
+      "id": "item_robe_shield_epic",
+      "name": "현자의 보호부적",
+      "slot": "shield",
+      "grade": "epic",
+      "stats": {
+        "defense": 46
+      },
+      "price": 1017,
+      "description": "에픽 등급 로브 세트(지팡이·오브·마법서 착용)의 방패. 방어력 46."
+    },
+    {
+      "id": "item_robe_helmet_epic",
+      "name": "현자의 후드",
+      "slot": "helmet",
+      "grade": "epic",
+      "stats": {
+        "defense": 38
+      },
+      "price": 840,
+      "description": "에픽 등급 로브 세트(지팡이·오브·마법서 착용)의 투구. 방어력 38."
+    },
+    {
+      "id": "item_robe_pants_epic",
+      "name": "현자의 치마",
+      "slot": "pants",
+      "grade": "epic",
+      "stats": {
+        "defense": 30
+      },
+      "price": 663,
+      "description": "에픽 등급 로브 세트(지팡이·오브·마법서 착용)의 하의. 방어력 30."
+    },
+    {
+      "id": "item_robe_shoes_epic",
+      "name": "현자의 신",
+      "slot": "shoes",
+      "grade": "epic",
+      "stats": {
+        "defense": 19
+      },
+      "price": 420,
+      "description": "에픽 등급 로브 세트(지팡이·오브·마법서 착용)의 신발. 방어력 19."
+    },
+    {
+      "id": "item_robe_armor_legendary",
+      "name": "세계수의 로브",
+      "slot": "armor",
+      "grade": "legendary",
+      "stats": {
+        "defense": 71
+      },
+      "price": 5392,
+      "description": "전설 등급 로브 세트(지팡이·오브·마법서 착용)의 상의. 방어력 71."
+    },
+    {
+      "id": "item_robe_shield_legendary",
+      "name": "세계수의 보호부적",
+      "slot": "shield",
+      "grade": "legendary",
+      "stats": {
+        "defense": 57
+      },
+      "price": 4329,
+      "description": "전설 등급 로브 세트(지팡이·오브·마법서 착용)의 방패. 방어력 57."
+    },
+    {
+      "id": "item_robe_helmet_legendary",
+      "name": "세계수의 후드",
+      "slot": "helmet",
+      "grade": "legendary",
+      "stats": {
+        "defense": 47
+      },
+      "price": 3570,
+      "description": "전설 등급 로브 세트(지팡이·오브·마법서 착용)의 투구. 방어력 47."
+    },
+    {
+      "id": "item_robe_pants_legendary",
+      "name": "세계수의 치마",
+      "slot": "pants",
+      "grade": "legendary",
+      "stats": {
+        "defense": 38
+      },
+      "price": 2886,
+      "description": "전설 등급 로브 세트(지팡이·오브·마법서 착용)의 하의. 방어력 38."
+    },
+    {
+      "id": "item_robe_shoes_legendary",
+      "name": "세계수의 신",
+      "slot": "shoes",
+      "grade": "legendary",
+      "stats": {
+        "defense": 24
+      },
+      "price": 1823,
+      "description": "전설 등급 로브 세트(지팡이·오브·마법서 착용)의 신발. 방어력 24."
+    },
+    {
+      "id": "item_robe_armor_mythic",
+      "name": "창세의 로브",
+      "slot": "armor",
+      "grade": "mythic",
+      "stats": {
+        "defense": 90
+      },
+      "price": 22425,
+      "description": "신화 등급 로브 세트(지팡이·오브·마법서 착용)의 상의. 방어력 90."
+    },
+    {
+      "id": "item_robe_shield_mythic",
+      "name": "창세의 보호부적",
+      "slot": "shield",
+      "grade": "mythic",
+      "stats": {
+        "defense": 72
+      },
+      "price": 17940,
+      "description": "신화 등급 로브 세트(지팡이·오브·마법서 착용)의 방패. 방어력 72."
+    },
+    {
+      "id": "item_robe_helmet_mythic",
+      "name": "창세의 후드",
+      "slot": "helmet",
+      "grade": "mythic",
+      "stats": {
+        "defense": 60
+      },
+      "price": 14950,
+      "description": "신화 등급 로브 세트(지팡이·오브·마법서 착용)의 투구. 방어력 60."
+    },
+    {
+      "id": "item_robe_pants_mythic",
+      "name": "창세의 치마",
+      "slot": "pants",
+      "grade": "mythic",
+      "stats": {
+        "defense": 48
+      },
+      "price": 11960,
+      "description": "신화 등급 로브 세트(지팡이·오브·마법서 착용)의 하의. 방어력 48."
+    },
+    {
+      "id": "item_robe_shoes_mythic",
+      "name": "창세의 신",
+      "slot": "shoes",
+      "grade": "mythic",
+      "stats": {
+        "defense": 31
+      },
+      "price": 7724,
+      "description": "신화 등급 로브 세트(지팡이·오브·마법서 착용)의 신발. 방어력 31."
+    }
+  ]
+}

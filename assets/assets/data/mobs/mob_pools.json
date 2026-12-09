@@ -1,0 +1,80 @@
+{
+  "encounterChanceByDangerLevel": {
+    "1": 0.12,
+    "2": 0.18,
+    "3": 0.26
+  },
+  "pools": {
+    "haiden_plains_1": [
+      { "mobId": "mob_feral_chicken", "chance": 0.5 },
+      { "mobId": "mob_feral_pig", "chance": 0.5 }
+    ],
+    "karn_plains_1": [
+      { "mobId": "mob_stray_dog", "chance": 0.5 },
+      { "mobId": "mob_wild_goat", "chance": 0.5 }
+    ],
+    "plains_1": [
+      { "mobId": "mob_field_mouse", "chance": 0.35 },
+      { "mobId": "mob_slime", "chance": 0.35 },
+      { "mobId": "mob_meadow_rabbit", "chance": 0.3 }
+    ],
+    "plains_2": [
+      { "mobId": "mob_gray_wolf", "chance": 0.4 },
+      { "mobId": "mob_wild_boar_cub", "chance": 0.25 },
+      { "mobId": "mob_forest_bandit", "chance": 0.15 },
+      { "mobId": "mob_horse_bandit", "chance": 0.2 }
+    ],
+    "plains_3": [
+      { "mobId": "mob_orc_warrior", "chance": 0.4 },
+      { "mobId": "mob_dark_ranger", "chance": 0.3 },
+      { "mobId": "mob_battle_mage", "chance": 0.3 }
+    ],
+    "forest_1": [
+      { "mobId": "mob_slime", "chance": 0.3 },
+      { "mobId": "mob_field_mouse", "chance": 0.25 },
+      { "mobId": "mob_wild_boar_cub", "chance": 0.25 },
+      { "mobId": "mob_forest_sprite", "chance": 0.2 }
+    ],
+    "forest_2": [
+      { "mobId": "mob_gray_wolf", "chance": 0.25 },
+      { "mobId": "mob_forest_bandit", "chance": 0.25 },
+      { "mobId": "mob_giant_spider", "chance": 0.25 },
+      { "mobId": "mob_thorn_treant", "chance": 0.25 }
+    ],
+    "forest_3": [
+      { "mobId": "mob_orc_warrior", "chance": 0.25 },
+      { "mobId": "mob_troll", "chance": 0.2 },
+      { "mobId": "mob_dark_ranger", "chance": 0.25 },
+      { "mobId": "mob_shadow_panther", "chance": 0.3 }
+    ],
+    "mountain_1": [
+      { "mobId": "mob_mountain_hare", "chance": 0.6 },
+      { "mobId": "mob_cave_bat", "chance": 0.4 }
+    ],
+    "mountain_2": [
+      { "mobId": "mob_rock_golem", "chance": 0.35 },
+      { "mobId": "mob_mountain_goat_beast", "chance": 0.35 },
+      { "mobId": "mob_harpy", "chance": 0.3 }
+    ],
+    "mountain_3": [
+      { "mobId": "mob_frost_wolf", "chance": 0.4 },
+      { "mobId": "mob_rock_golem", "chance": 0.2 },
+      { "mobId": "mob_troll", "chance": 0.15 },
+      { "mobId": "mob_stone_wyvern", "chance": 0.25 }
+    ],
+    "coast_1": [
+      { "mobId": "mob_crab_warrior", "chance": 0.5 },
+      { "mobId": "mob_hermit_crab", "chance": 0.25 },
+      { "mobId": "mob_seagull_swarm", "chance": 0.25 }
+    ],
+    "coast_2": [
+      { "mobId": "mob_crab_warrior", "chance": 0.3 },
+      { "mobId": "mob_tide_serpent", "chance": 0.4 },
+      { "mobId": "mob_pirate_ghost", "chance": 0.3 }
+    ],
+    "coast_3": [
+      { "mobId": "mob_tide_serpent", "chance": 0.3 },
+      { "mobId": "mob_kraken_spawn", "chance": 0.7 }
+    ]
+  }
+}

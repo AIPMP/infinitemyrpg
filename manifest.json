@@ -1,0 +1,17 @@
+{
+    "name": "Infinite My RPG",
+    "short_name": "My RPG",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#14161F",
+    "theme_color": "#14161F",
+    "description": "끝없는 섬을 돌아다니며 몹을 잡고 장비를 모으는 세로형 RPG",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        { "src": "icons/Icon-192.png", "sizes": "192x192", "type": "image/png" },
+        { "src": "icons/Icon-512.png", "sizes": "512x512", "type": "image/png" },
+        { "src": "icons/Icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+        { "src": "icons/Icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    ]
+}

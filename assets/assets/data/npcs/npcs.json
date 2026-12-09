@@ -1,0 +1,52 @@
+{
+  "npcs": [
+    {
+      "id": "npc_weapon_merchant",
+      "name": "무기 상인",
+      "kind": "shop_weapon",
+      "greeting": "어서 오게, 여행자. 쓸만한 무기 몇 자루 보여줄까?"
+    },
+    {
+      "id": "npc_armor_merchant",
+      "name": "방어구 상인",
+      "kind": "shop_armor",
+      "greeting": "튼튼한 갑옷이 목숨을 지켜줄 걸세. 한번 보겠나?"
+    },
+    {
+      "id": "npc_blacksmith",
+      "name": "대장장이",
+      "kind": "smith",
+      "greeting": "나는 물건을 팔지 않네. 언젠가 자네 무기를 벼려줄 날이 오겠지."
+    },
+    {
+      "id": "npc_accessory_merchant",
+      "name": "장신구 상인",
+      "kind": "shop_accessory",
+      "greeting": "목걸이와 반지라면 내 눈을 믿어도 좋아. 어떤 힘이 필요한가?"
+    },
+    {
+      "id": "npc_healer",
+      "name": "간호사",
+      "kind": "hospital",
+      "greeting": "다친 데는 없나? 여기서 좀 쉬었다 가게."
+    },
+    {
+      "id": "npc_general_store",
+      "name": "잡화상인",
+      "kind": "general_store",
+      "greeting": "이것저것 다 팔아요. 급하면 여기서 대충 갖추고 가시구려."
+    },
+    {
+      "id": "npc_food_vendor",
+      "name": "먹거리 상인",
+      "kind": "food_vendor",
+      "greeting": "따끈한 먹을거리 좀 사가요! 길 떠나기 전엔 배를 채워야지."
+    },
+    {
+      "id": "npc_village_chief",
+      "name": "마을 이장",
+      "kind": "village_chief",
+      "greeting": "어서 오게. 이 마을엔 별일 없나 둘러보고 있었네."
+    }
+  ]
+}

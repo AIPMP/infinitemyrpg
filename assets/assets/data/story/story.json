@@ -1,0 +1,94 @@
+{
+  "stories": [
+    {
+      "id": "opening",
+      "trigger": "start",
+      "displayMode": "scene",
+      "once": true,
+      "pages": [
+        "회사와 집, 집과 회사.\n반복되는 하루 속에서 당신은 점점 무뎌지고 있었다.",
+        "퇴근길엔 편의점 도시락, 집에 오면 침대에 누워 휴대폰을 들여다보는 것이 하루의 전부였다.\n만나는 사람도, 특별한 일도 없는 나날이 이어졌다.",
+        "그래도 한 가지는 거른 적이 없었다 — 매달 부모님께 거는 안부 전화.\n완전히 등지지는 못하는 삶이라고, 스스로도 그렇게 생각했다.",
+        "그날도 여느 때처럼 늦은 퇴근길이었다.\n집으로 가는 지름길, 좁은 골목 어귀에서 있어서는 안 될 것이 눈에 들어왔다.",
+        "낡은 벽 틈새로 일렁이는 빛.\n마치 무언가로 통하는 문처럼.",
+        "피곤함 때문일까, 아니면 그저 이 지긋지긋한 하루하루에 지쳐 있었기 때문일까.\n당신은 홀린 듯 그 빛 속으로 발을 들였다...",
+        "정신을 차렸을 때, 당신은 낯선 숲 한가운데 쓰러져 있었다.\n이제, 여기서부터 다시 시작이다."
+      ]
+    },
+    {
+      "id": "ending_default",
+      "trigger": "ending",
+      "displayMode": "scene",
+      "once": true,
+      "pages": [
+        "엔딩은 아직 준비되지 않았다."
+      ]
+    },
+    {
+      "id": "arrival_sunset",
+      "trigger": "node",
+      "nodeId": "n_14_40",
+      "displayMode": "log",
+      "once": true,
+      "pages": [
+        "섬 서쪽 끝, 노을이 길게 드리운 해질녘마을이다.",
+        "이곳이 이 세계에서 처음 발붙일 곳이 될 듯하다. 마을 이장을 찾아가 보자."
+      ]
+    },
+    {
+      "id": "arrival_dadohae",
+      "trigger": "node",
+      "nodeId": "n_29_11",
+      "displayMode": "log",
+      "once": true,
+      "pages": [
+        "크고 작은 섬들이 점점이 뜬 바다를 마주한 다도해마을이다.",
+        "집들이 물가에 바짝 붙어 서 있고, 짠 바람에 그물이 마른다."
+      ]
+    },
+    {
+      "id": "arrival_meadow",
+      "trigger": "node",
+      "nodeId": "n_58_22",
+      "displayMode": "log",
+      "once": true,
+      "pages": [
+        "너른 들판 한가운데 자리 잡은 평온한 들녘마을이다.",
+        "곡식 냄새가 배어 있고, 어디선가 소 울음소리가 들린다."
+      ]
+    },
+    {
+      "id": "arrival_sunrise",
+      "trigger": "node",
+      "nodeId": "n_64_49",
+      "displayMode": "log",
+      "once": true,
+      "pages": [
+        "섬 동쪽, 아침 해를 가장 먼저 맞는 찬란한 해돋이마을이다.",
+        "지붕마다 아침빛이 부서진다."
+      ]
+    },
+    {
+      "id": "arrival_snowfield",
+      "trigger": "node",
+      "nodeId": "n_47_65",
+      "displayMode": "log",
+      "once": true,
+      "pages": [
+        "북쪽 산바람이 내려앉아 흰 서리가 덮인 설원마을이다.",
+        "숨을 쉴 때마다 입김이 하얗게 퍼진다."
+      ]
+    },
+    {
+      "id": "arrival_northland",
+      "trigger": "node",
+      "nodeId": "n_20_57",
+      "displayMode": "log",
+      "once": true,
+      "pages": [
+        "절벽을 등지고 선 강인한 북녘마을이다.",
+        "서쪽 해질녘마을과는 절벽으로 끊겨 있어, 여기까지 오려면 섬을 한 바퀴 돌아야 했다."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8004 @@
+{
+  "mobs": [
+    {
+      "id": "mob_l001_1",
+      "name": "들닭",
+      "level": 1,
+      "family": "beast",
+      "hp": 6,
+      "attack": 3,
+      "defense": 0,
+      "expReward": 4,
+      "goldReward": 2,
+      "aggressive": false,
+      "respawnSeconds": 20,
+      "description": "레벨 1의 들닭이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1005
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l001_2",
+      "name": "초원 토끼",
+      "level": 1,
+      "family": "beast",
+      "hp": 6,
+      "attack": 3,
+      "defense": 0,
+      "expReward": 4,
+      "goldReward": 2,
+      "aggressive": false,
+      "respawnSeconds": 20,
+      "description": "레벨 1의 초원 토끼이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1005
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l002_1",
+      "name": "들쥐",
+      "level": 2,
+      "family": "beast",
+      "hp": 15,
+      "attack": 13,
+      "defense": 1,
+      "expReward": 7,
+      "goldReward": 3,
+      "aggressive": false,
+      "respawnSeconds": 23,
+      "description": "레벨 2의 들쥐이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.101
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l002_2",
+      "name": "산토끼",
+      "level": 2,
+      "family": "beast",
+      "hp": 15,
+      "attack": 13,
+      "defense": 1,
+      "expReward": 7,
+      "goldReward": 3,
+      "aggressive": false,
+      "respawnSeconds": 23,
+      "description": "레벨 2의 산토끼이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.101
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l003_1",
+      "name": "염소",
+      "level": 3,
+      "family": "beast",
+      "hp": 25,
+      "attack": 24,
+      "defense": 2,
+      "expReward": 10,
+      "goldReward": 4,
+      "aggressive": false,
+      "respawnSeconds": 26,
+      "description": "레벨 3의 염소이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1015
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l003_2",
+      "name": "갈매기떼",
+      "level": 3,
+      "family": "marine",
+      "hp": 25,
+      "attack": 24,
+      "defense": 2,
+      "expReward": 10,
+      "goldReward": 4,
+      "aggressive": false,
+      "respawnSeconds": 26,
+      "description": "레벨 3의 갈매기떼이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1015
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l004_1",
+      "name": "동굴박쥐",
+      "level": 4,
+      "family": "beast",
+      "hp": 42,
+      "attack": 34,
+      "defense": 2,
+      "expReward": 12,
+      "goldReward": 5,
+      "aggressive": true,
+      "respawnSeconds": 29,
+      "description": "레벨 4의 동굴박쥐이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.102
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l004_2",
+      "name": "소라게",
+      "level": 4,
+      "family": "marine",
+      "hp": 42,
+      "attack": 34,
+      "defense": 2,
+      "expReward": 12,
+      "goldReward": 5,
+      "aggressive": false,
+      "respawnSeconds": 29,
+      "description": "레벨 4의 소라게이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.102
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l005_1",
+      "name": "들개",
+      "level": 5,
+      "family": "beast",
+      "hp": 53,
+      "attack": 45,
+      "defense": 3,
+      "expReward": 15,
+      "goldReward": 6,
+      "aggressive": true,
+      "respawnSeconds": 31,
+      "description": "레벨 5의 들개이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1025
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l005_2",
+      "name": "숲의 정령",
+      "level": 5,
+      "family": "spirit",
+      "hp": 53,
+      "attack": 45,
+      "defense": 3,
+      "expReward": 15,
+      "goldReward": 6,
+      "aggressive": false,
+      "respawnSeconds": 31,
+      "description": "레벨 5의 숲의 정령이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1025
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l006_1",
+      "name": "슬라임",
+      "level": 6,
+      "family": "beast",
+      "hp": 58,
+      "attack": 49,
+      "defense": 3,
+      "expReward": 18,
+      "goldReward": 7,
+      "aggressive": false,
+      "respawnSeconds": 34,
+      "description": "레벨 6의 슬라임이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.103
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l006_2",
+      "name": "들돼지",
+      "level": 6,
+      "family": "beast",
+      "hp": 58,
+      "attack": 49,
+      "defense": 3,
+      "expReward": 18,
+      "goldReward": 7,
+      "aggressive": false,
+      "respawnSeconds": 34,
+      "description": "레벨 6의 들돼지이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.103
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l007_1",
+      "name": "새끼 멧돼지",
+      "level": 7,
+      "family": "beast",
+      "hp": 64,
+      "attack": 54,
+      "defense": 3,
+      "expReward": 21,
+      "goldReward": 8,
+      "aggressive": false,
+      "respawnSeconds": 37,
+      "description": "레벨 7의 새끼 멧돼지이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1035
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l007_2",
+      "name": "집게게 전사",
+      "level": 7,
+      "family": "marine",
+      "hp": 64,
+      "attack": 54,
+      "defense": 3,
+      "expReward": 21,
+      "goldReward": 8,
+      "aggressive": true,
+      "respawnSeconds": 37,
+      "description": "레벨 7의 집게게 전사이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1035
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l008_1",
+      "name": "회색 늑대",
+      "level": 8,
+      "family": "beast",
+      "hp": 63,
+      "attack": 58,
+      "defense": 4,
+      "expReward": 24,
+      "goldReward": 9,
+      "aggressive": true,
+      "respawnSeconds": 40,
+      "description": "레벨 8의 회색 늑대이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.104
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l008_2",
+      "name": "독거미",
+      "level": 8,
+      "family": "insect",
+      "hp": 53,
+      "attack": 58,
+      "defense": 4,
+      "expReward": 24,
+      "goldReward": 9,
+      "aggressive": true,
+      "respawnSeconds": 40,
+      "description": "레벨 8의 독거미이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.104
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l009_1",
+      "name": "숲도적",
+      "level": 9,
+      "family": "human",
+      "hp": 68,
+      "attack": 63,
+      "defense": 4,
+      "expReward": 28,
+      "goldReward": 10,
+      "aggressive": true,
+      "respawnSeconds": 43,
+      "description": "레벨 9의 숲도적이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1045
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l009_2",
+      "name": "하피",
+      "level": 9,
+      "family": "spirit",
+      "hp": 68,
+      "attack": 63,
+      "defense": 4,
+      "expReward": 28,
+      "goldReward": 10,
+      "aggressive": true,
+      "respawnSeconds": 43,
+      "description": "레벨 9의 하피이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1045
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l010_1",
+      "name": "유령 해적",
+      "level": 10,
+      "family": "marine",
+      "hp": 74,
+      "attack": 67,
+      "defense": 4,
+      "expReward": 31,
+      "goldReward": 11,
+      "aggressive": true,
+      "respawnSeconds": 46,
+      "description": "레벨 10의 유령 해적이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.105
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l010_2",
+      "name": "말 탄 도적",
+      "level": 10,
+      "family": "human",
+      "hp": 74,
+      "attack": 67,
+      "defense": 4,
+      "expReward": 31,
+      "goldReward": 11,
+      "aggressive": true,
+      "respawnSeconds": 46,
+      "description": "레벨 10의 말 탄 도적이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.105
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l011_1",
+      "name": "조류뱀",
+      "level": 11,
+      "family": "marine",
+      "hp": 81,
+      "attack": 72,
+      "defense": 4,
+      "expReward": 34,
+      "goldReward": 12,
+      "aggressive": true,
+      "respawnSeconds": 49,
+      "description": "레벨 11의 조류뱀이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1055
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l011_2",
+      "name": "가시나무 정령",
+      "level": 11,
+      "family": "spirit",
+      "hp": 81,
+      "attack": 72,
+      "defense": 4,
+      "expReward": 34,
+      "goldReward": 12,
+      "aggressive": false,
+      "respawnSeconds": 49,
+      "description": "레벨 11의 가시나무 정령이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1055
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l012_1",
+      "name": "어둠의 궁수",
+      "level": 12,
+      "family": "human",
+      "hp": 88,
+      "attack": 77,
+      "defense": 4,
+      "expReward": 38,
+      "goldReward": 13,
+      "aggressive": true,
+      "respawnSeconds": 51,
+      "description": "레벨 12의 어둠의 궁수이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.106
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l012_2",
+      "name": "산양괴수",
+      "level": 12,
+      "family": "beast",
+      "hp": 88,
+      "attack": 77,
+      "defense": 4,
+      "expReward": 38,
+      "goldReward": 13,
+      "aggressive": false,
+      "respawnSeconds": 51,
+      "description": "레벨 12의 산양괴수이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.106
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l013_1",
+      "name": "오크 전사",
+      "level": 13,
+      "family": "human",
+      "hp": 88,
+      "attack": 81,
+      "defense": 5,
+      "expReward": 42,
+      "goldReward": 15,
+      "aggressive": true,
+      "respawnSeconds": 54,
+      "description": "레벨 13의 오크 전사이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1065
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l013_2",
+      "name": "전투 마법사",
+      "level": 13,
+      "family": "human",
+      "hp": 88,
+      "attack": 81,
+      "defense": 5,
+      "expReward": 42,
+      "goldReward": 15,
+      "aggressive": true,
+      "respawnSeconds": 54,
+      "description": "레벨 13의 전투 마법사이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1065
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l014_1",
+      "name": "크라켄의 새끼",
+      "level": 14,
+      "family": "marine",
+      "hp": 95,
+      "attack": 86,
+      "defense": 5,
+      "expReward": 45,
+      "goldReward": 16,
+      "aggressive": true,
+      "respawnSeconds": 57,
+      "description": "레벨 14의 크라켄의 새끼이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.107
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l014_2",
+      "name": "그림자 표범",
+      "level": 14,
+      "family": "beast",
+      "hp": 95,
+      "attack": 86,
+      "defense": 5,
+      "expReward": 45,
+      "goldReward": 16,
+      "aggressive": true,
+      "respawnSeconds": 57,
+      "description": "레벨 14의 그림자 표범이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.107
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l015_1",
+      "name": "바위 골렘",
+      "level": 15,
+      "family": "mineral",
+      "hp": 129,
+      "attack": 91,
+      "defense": 6,
+      "expReward": 49,
+      "goldReward": 17,
+      "aggressive": false,
+      "respawnSeconds": 60,
+      "description": "레벨 15의 바위 골렘이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1075
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l015_2",
+      "name": "서리늑대",
+      "level": 15,
+      "family": "beast",
+      "hp": 103,
+      "attack": 91,
+      "defense": 5,
+      "expReward": 49,
+      "goldReward": 17,
+      "aggressive": true,
+      "respawnSeconds": 60,
+      "description": "레벨 15의 서리늑대이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1075
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l016_1",
+      "name": "트롤",
+      "level": 16,
+      "family": "spirit",
+      "hp": 111,
+      "attack": 96,
+      "defense": 5,
+      "expReward": 53,
+      "goldReward": 18,
+      "aggressive": true,
+      "respawnSeconds": 63,
+      "description": "레벨 16의 트롤이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.108
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l016_2",
+      "name": "돌빛 와이번",
+      "level": 16,
+      "family": "dragon",
+      "hp": 139,
+      "attack": 96,
+      "defense": 5,
+      "expReward": 53,
+      "goldReward": 18,
+      "aggressive": true,
+      "respawnSeconds": 63,
+      "description": "레벨 16의 돌빛 와이번이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.108
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l017_1",
+      "name": "갈색곰",
+      "level": 17,
+      "family": "beast",
+      "hp": 111,
+      "attack": 101,
+      "defense": 6,
+      "expReward": 57,
+      "goldReward": 20,
+      "aggressive": true,
+      "respawnSeconds": 66,
+      "description": "레벨 17의 갈색곰이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1085
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l017_2",
+      "name": "늪지 슬라임",
+      "level": 17,
+      "family": "beast",
+      "hp": 111,
+      "attack": 101,
+      "defense": 6,
+      "expReward": 57,
+      "goldReward": 20,
+      "aggressive": true,
+      "respawnSeconds": 66,
+      "description": "레벨 17의 늪지 슬라임이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1085
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l018_1",
+      "name": "야생 멧돼지",
+      "level": 18,
+      "family": "beast",
+      "hp": 120,
+      "attack": 106,
+      "defense": 6,
+      "expReward": 61,
+      "goldReward": 21,
+      "aggressive": true,
+      "respawnSeconds": 69,
+      "description": "레벨 18의 야생 멧돼지이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.109
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l018_2",
+      "name": "도굴꾼",
+      "level": 18,
+      "family": "insect",
+      "hp": 102,
+      "attack": 106,
+      "defense": 6,
+      "expReward": 61,
+      "goldReward": 21,
+      "aggressive": true,
+      "respawnSeconds": 69,
+      "description": "레벨 18의 도굴꾼이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.109
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l019_1",
+      "name": "붉은 말벌",
+      "level": 19,
+      "family": "insect",
+      "hp": 110,
+      "attack": 111,
+      "defense": 6,
+      "expReward": 66,
+      "goldReward": 22,
+      "aggressive": true,
+      "respawnSeconds": 71,
+      "description": "레벨 19의 붉은 말벌이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1095
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l019_2",
+      "name": "강도적",
+      "level": 19,
+      "family": "human",
+      "hp": 129,
+      "attack": 110,
+      "defense": 6,
+      "expReward": 66,
+      "goldReward": 22,
+      "aggressive": true,
+      "respawnSeconds": 71,
+      "description": "레벨 19의 강도적이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1095
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l020_1",
+      "name": "습지 악어",
+      "level": 20,
+      "family": "undead",
+      "hp": 152,
+      "attack": 115,
+      "defense": 6,
+      "expReward": 70,
+      "goldReward": 24,
+      "aggressive": true,
+      "respawnSeconds": 74,
+      "description": "레벨 20의 습지 악어이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.11
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l020_2",
+      "name": "모래 전갈",
+      "level": 20,
+      "family": "insect",
+      "hp": 118,
+      "attack": 115,
+      "defense": 6,
+      "expReward": 70,
+      "goldReward": 24,
+      "aggressive": true,
+      "respawnSeconds": 74,
+      "description": "레벨 20의 모래 전갈이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.11
+        },
+        {
+          "kind": "gear",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "common",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l021_1",
+      "name": "숲 거미",
+      "level": 21,
+      "family": "insect",
+      "hp": 126,
+      "attack": 119,
+      "defense": 6,
+      "expReward": 74,
+      "goldReward": 25,
+      "aggressive": true,
+      "respawnSeconds": 77,
+      "description": "레벨 21의 숲 거미이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1105
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l021_2",
+      "name": "방랑 검객",
+      "level": 21,
+      "family": "spirit",
+      "hp": 148,
+      "attack": 119,
+      "defense": 6,
+      "expReward": 74,
+      "goldReward": 25,
+      "aggressive": true,
+      "respawnSeconds": 77,
+      "description": "레벨 21의 방랑 검객이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1105
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l022_1",
+      "name": "새끼 늑대인간",
+      "level": 22,
+      "family": "beast",
+      "hp": 148,
+      "attack": 123,
+      "defense": 7,
+      "expReward": 79,
+      "goldReward": 26,
+      "aggressive": true,
+      "respawnSeconds": 80,
+      "description": "레벨 22의 새끼 늑대인간이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.111
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l022_2",
+      "name": "해골 궁수",
+      "level": 22,
+      "family": "undead",
+      "hp": 163,
+      "attack": 123,
+      "defense": 7,
+      "expReward": 79,
+      "goldReward": 26,
+      "aggressive": true,
+      "respawnSeconds": 80,
+      "description": "레벨 22의 해골 궁수이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.111
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l023_1",
+      "name": "굶주린 좀비",
+      "level": 23,
+      "family": "undead",
+      "hp": 173,
+      "attack": 128,
+      "defense": 7,
+      "expReward": 84,
+      "goldReward": 28,
+      "aggressive": false,
+      "respawnSeconds": 83,
+      "description": "레벨 23의 굶주린 좀비이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1115
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l023_2",
+      "name": "초원 사마귀",
+      "level": 23,
+      "family": "insect",
+      "hp": 134,
+      "attack": 128,
+      "defense": 7,
+      "expReward": 84,
+      "goldReward": 28,
+      "aggressive": true,
+      "respawnSeconds": 83,
+      "description": "레벨 23의 초원 사마귀이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1115
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l024_1",
+      "name": "물귀신",
+      "level": 24,
+      "family": "marine",
+      "hp": 168,
+      "attack": 132,
+      "defense": 7,
+      "expReward": 88,
+      "goldReward": 29,
+      "aggressive": true,
+      "respawnSeconds": 86,
+      "description": "레벨 24의 물귀신이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.112
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l024_2",
+      "name": "산적 두목",
+      "level": 24,
+      "family": "human",
+      "hp": 168,
+      "attack": 132,
+      "defense": 7,
+      "expReward": 88,
+      "goldReward": 29,
+      "aggressive": true,
+      "respawnSeconds": 86,
+      "description": "레벨 24의 산적 두목이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.112
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l025_1",
+      "name": "흡혈 박쥐",
+      "level": 25,
+      "family": "beast",
+      "hp": 178,
+      "attack": 136,
+      "defense": 7,
+      "expReward": 93,
+      "goldReward": 31,
+      "aggressive": true,
+      "respawnSeconds": 89,
+      "description": "레벨 25의 흡혈 박쥐이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1125
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l025_2",
+      "name": "이끼 골렘",
+      "level": 25,
+      "family": "mineral",
+      "hp": 227,
+      "attack": 135,
+      "defense": 8,
+      "expReward": 93,
+      "goldReward": 31,
+      "aggressive": true,
+      "respawnSeconds": 89,
+      "description": "레벨 25의 이끼 골렘이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1125
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l026_1",
+      "name": "검치호",
+      "level": 26,
+      "family": "beast",
+      "hp": 179,
+      "attack": 140,
+      "defense": 8,
+      "expReward": 98,
+      "goldReward": 32,
+      "aggressive": true,
+      "respawnSeconds": 91,
+      "description": "레벨 26의 검치호이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.113
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l026_2",
+      "name": "화염 도마뱀",
+      "level": 26,
+      "family": "dragon",
+      "hp": 224,
+      "attack": 141,
+      "defense": 8,
+      "expReward": 98,
+      "goldReward": 32,
+      "aggressive": true,
+      "respawnSeconds": 91,
+      "description": "레벨 26의 화염 도마뱀이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.113
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l027_1",
+      "name": "독두꺼비",
+      "level": 27,
+      "family": "beast",
+      "hp": 190,
+      "attack": 144,
+      "defense": 8,
+      "expReward": 103,
+      "goldReward": 34,
+      "aggressive": true,
+      "respawnSeconds": 94,
+      "description": "레벨 27의 독두꺼비이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1135
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l027_2",
+      "name": "사막 전갈",
+      "level": 27,
+      "family": "insect",
+      "hp": 162,
+      "attack": 144,
+      "defense": 8,
+      "expReward": 103,
+      "goldReward": 34,
+      "aggressive": true,
+      "respawnSeconds": 94,
+      "description": "레벨 27의 사막 전갈이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1135
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l028_1",
+      "name": "유령 기사",
+      "level": 28,
+      "family": "undead",
+      "hp": 222,
+      "attack": 149,
+      "defense": 8,
+      "expReward": 108,
+      "goldReward": 35,
+      "aggressive": true,
+      "respawnSeconds": 97,
+      "description": "레벨 28의 유령 기사이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.114
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l028_2",
+      "name": "흑곰",
+      "level": 28,
+      "family": "beast",
+      "hp": 202,
+      "attack": 149,
+      "defense": 8,
+      "expReward": 108,
+      "goldReward": 35,
+      "aggressive": true,
+      "respawnSeconds": 97,
+      "description": "레벨 28의 흑곰이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.114
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l029_1",
+      "name": "광신도 사제",
+      "level": 29,
+      "family": "human",
+      "hp": 214,
+      "attack": 153,
+      "defense": 8,
+      "expReward": 114,
+      "goldReward": 37,
+      "aggressive": true,
+      "respawnSeconds": 100,
+      "description": "레벨 29의 광신도 사제이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1145
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l029_2",
+      "name": "바다 뱀",
+      "level": 29,
+      "family": "marine",
+      "hp": 214,
+      "attack": 153,
+      "defense": 8,
+      "expReward": 114,
+      "goldReward": 37,
+      "aggressive": true,
+      "respawnSeconds": 100,
+      "description": "레벨 29의 바다 뱀이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1145
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l030_1",
+      "name": "상어 인간",
+      "level": 30,
+      "family": "marine",
+      "hp": 226,
+      "attack": 157,
+      "defense": 8,
+      "expReward": 119,
+      "goldReward": 39,
+      "aggressive": true,
+      "respawnSeconds": 103,
+      "description": "레벨 30의 상어 인간이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.115
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l030_2",
+      "name": "폐허 망령",
+      "level": 30,
+      "family": "undead",
+      "hp": 249,
+      "attack": 157,
+      "defense": 8,
+      "expReward": 119,
+      "goldReward": 39,
+      "aggressive": true,
+      "respawnSeconds": 103,
+      "description": "레벨 30의 폐허 망령이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.115
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l031_1",
+      "name": "저주 인형",
+      "level": 31,
+      "family": "undead",
+      "hp": 250,
+      "attack": 161,
+      "defense": 9,
+      "expReward": 124,
+      "goldReward": 40,
+      "aggressive": true,
+      "respawnSeconds": 106,
+      "description": "레벨 31의 저주 인형이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1155
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l031_2",
+      "name": "가시 트렌트",
+      "level": 31,
+      "family": "human",
+      "hp": 227,
+      "attack": 161,
+      "defense": 9,
+      "expReward": 124,
+      "goldReward": 40,
+      "aggressive": true,
+      "respawnSeconds": 106,
+      "description": "레벨 31의 가시 트렌트이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1155
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l032_1",
+      "name": "늪 히드라",
+      "level": 32,
+      "family": "human",
+      "hp": 240,
+      "attack": 166,
+      "defense": 9,
+      "expReward": 130,
+      "goldReward": 42,
+      "aggressive": true,
+      "respawnSeconds": 109,
+      "description": "레벨 32의 늪 히드라이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.116
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l032_2",
+      "name": "화살 궁병",
+      "level": 32,
+      "family": "insect",
+      "hp": 204,
+      "attack": 166,
+      "defense": 9,
+      "expReward": 130,
+      "goldReward": 42,
+      "aggressive": true,
+      "respawnSeconds": 109,
+      "description": "레벨 32의 화살 궁병이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.116
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l033_1",
+      "name": "강철 골렘",
+      "level": 33,
+      "family": "mineral",
+      "hp": 326,
+      "attack": 170,
+      "defense": 10,
+      "expReward": 136,
+      "goldReward": 44,
+      "aggressive": true,
+      "respawnSeconds": 111,
+      "description": "레벨 33의 강철 골렘이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1165
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l033_2",
+      "name": "얼음 늑대",
+      "level": 33,
+      "family": "beast",
+      "hp": 254,
+      "attack": 170,
+      "defense": 9,
+      "expReward": 136,
+      "goldReward": 44,
+      "aggressive": true,
+      "respawnSeconds": 111,
+      "description": "레벨 33의 얼음 늑대이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1165
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l034_1",
+      "name": "그림자 암살자",
+      "level": 34,
+      "family": "human",
+      "hp": 268,
+      "attack": 175,
+      "defense": 9,
+      "expReward": 141,
+      "goldReward": 45,
+      "aggressive": true,
+      "respawnSeconds": 114,
+      "description": "레벨 34의 그림자 암살자이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.117
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l034_2",
+      "name": "해적 선장",
+      "level": 34,
+      "family": "marine",
+      "hp": 268,
+      "attack": 175,
+      "defense": 9,
+      "expReward": 141,
+      "goldReward": 45,
+      "aggressive": true,
+      "respawnSeconds": 114,
+      "description": "레벨 34의 해적 선장이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.117
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l035_1",
+      "name": "소금 정령",
+      "level": 35,
+      "family": "spirit",
+      "hp": 283,
+      "attack": 179,
+      "defense": 9,
+      "expReward": 147,
+      "goldReward": 47,
+      "aggressive": true,
+      "respawnSeconds": 117,
+      "description": "레벨 35의 소금 정령이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1175
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l035_2",
+      "name": "폭풍 까마귀",
+      "level": 35,
+      "family": "beast",
+      "hp": 283,
+      "attack": 179,
+      "defense": 9,
+      "expReward": 147,
+      "goldReward": 47,
+      "aggressive": true,
+      "respawnSeconds": 117,
+      "description": "레벨 35의 폭풍 까마귀이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1175
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l036_1",
+      "name": "철갑 멧돼지",
+      "level": 36,
+      "family": "beast",
+      "hp": 285,
+      "attack": 184,
+      "defense": 10,
+      "expReward": 153,
+      "goldReward": 49,
+      "aggressive": true,
+      "respawnSeconds": 120,
+      "description": "레벨 36의 철갑 멧돼지이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.118
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l036_2",
+      "name": "지옥 사냥개",
+      "level": 36,
+      "family": "beast",
+      "hp": 285,
+      "attack": 184,
+      "defense": 10,
+      "expReward": 153,
+      "goldReward": 49,
+      "aggressive": true,
+      "respawnSeconds": 120,
+      "description": "레벨 36의 지옥 사냥개이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.118
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l037_1",
+      "name": "미라 병사",
+      "level": 37,
+      "family": "undead",
+      "hp": 332,
+      "attack": 189,
+      "defense": 10,
+      "expReward": 159,
+      "goldReward": 51,
+      "aggressive": true,
+      "respawnSeconds": 123,
+      "description": "레벨 37의 미라 병사이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1185
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l037_2",
+      "name": "마녀",
+      "level": 37,
+      "family": "human",
+      "hp": 302,
+      "attack": 189,
+      "defense": 10,
+      "expReward": 159,
+      "goldReward": 51,
+      "aggressive": true,
+      "respawnSeconds": 123,
+      "description": "레벨 37의 마녀이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1185
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l038_1",
+      "name": "촉수 괴물",
+      "level": 38,
+      "family": "marine",
+      "hp": 319,
+      "attack": 194,
+      "defense": 10,
+      "expReward": 165,
+      "goldReward": 52,
+      "aggressive": true,
+      "respawnSeconds": 126,
+      "description": "레벨 38의 촉수 괴물이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.119
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l038_2",
+      "name": "흡혈귀 하수인",
+      "level": 38,
+      "family": "undead",
+      "hp": 350,
+      "attack": 194,
+      "defense": 10,
+      "expReward": 165,
+      "goldReward": 52,
+      "aggressive": true,
+      "respawnSeconds": 126,
+      "description": "레벨 38의 흡혈귀 하수인이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.119
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l039_1",
+      "name": "바위 두더지",
+      "level": 39,
+      "family": "beast",
+      "hp": 336,
+      "attack": 199,
+      "defense": 10,
+      "expReward": 172,
+      "goldReward": 54,
+      "aggressive": true,
+      "respawnSeconds": 129,
+      "description": "레벨 39의 바위 두더지이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1195
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l039_2",
+      "name": "번개 매",
+      "level": 39,
+      "family": "beast",
+      "hp": 336,
+      "attack": 199,
+      "defense": 10,
+      "expReward": 172,
+      "goldReward": 54,
+      "aggressive": true,
+      "respawnSeconds": 129,
+      "description": "레벨 39의 번개 매이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1195
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l040_1",
+      "name": "용암 슬라임",
+      "level": 40,
+      "family": "beast",
+      "hp": 339,
+      "attack": 204,
+      "defense": 11,
+      "expReward": 178,
+      "goldReward": 56,
+      "aggressive": true,
+      "respawnSeconds": 131,
+      "description": "레벨 40의 용암 슬라임이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.12
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l040_2",
+      "name": "유목 전사",
+      "level": 40,
+      "family": "human",
+      "hp": 339,
+      "attack": 204,
+      "defense": 11,
+      "expReward": 178,
+      "goldReward": 56,
+      "aggressive": true,
+      "respawnSeconds": 131,
+      "description": "레벨 40의 유목 전사이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.12
+        },
+        {
+          "kind": "gear",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "uncommon",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l041_1",
+      "name": "사슬 망령",
+      "level": 41,
+      "family": "undead",
+      "hp": 394,
+      "attack": 209,
+      "defense": 11,
+      "expReward": 184,
+      "goldReward": 58,
+      "aggressive": true,
+      "respawnSeconds": 134,
+      "description": "레벨 41의 사슬 망령이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1205
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l041_2",
+      "name": "독무 정령",
+      "level": 41,
+      "family": "spirit",
+      "hp": 358,
+      "attack": 209,
+      "defense": 11,
+      "expReward": 184,
+      "goldReward": 58,
+      "aggressive": true,
+      "respawnSeconds": 134,
+      "description": "레벨 41의 독무 정령이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1205
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l042_1",
+      "name": "붉은 사마귀",
+      "level": 42,
+      "family": "insect",
+      "hp": 321,
+      "attack": 215,
+      "defense": 11,
+      "expReward": 191,
+      "goldReward": 60,
+      "aggressive": true,
+      "respawnSeconds": 137,
+      "description": "레벨 42의 붉은 사마귀이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.121
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l042_2",
+      "name": "심해 게",
+      "level": 42,
+      "family": "marine",
+      "hp": 377,
+      "attack": 214,
+      "defense": 11,
+      "expReward": 191,
+      "goldReward": 60,
+      "aggressive": true,
+      "respawnSeconds": 137,
+      "description": "레벨 42의 심해 게이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.121
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l043_1",
+      "name": "무덤 도굴꾼",
+      "level": 43,
+      "family": "undead",
+      "hp": 437,
+      "attack": 220,
+      "defense": 11,
+      "expReward": 198,
+      "goldReward": 62,
+      "aggressive": true,
+      "respawnSeconds": 140,
+      "description": "레벨 43의 무덤 도굴꾼이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1215
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l043_2",
+      "name": "광부 유령",
+      "level": 43,
+      "family": "undead",
+      "hp": 437,
+      "attack": 220,
+      "defense": 11,
+      "expReward": 198,
+      "goldReward": 62,
+      "aggressive": true,
+      "respawnSeconds": 140,
+      "description": "레벨 43의 광부 유령이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1215
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l044_1",
+      "name": "서리 거미",
+      "level": 44,
+      "family": "insect",
+      "hp": 341,
+      "attack": 225,
+      "defense": 12,
+      "expReward": 204,
+      "goldReward": 64,
+      "aggressive": true,
+      "respawnSeconds": 143,
+      "description": "레벨 44의 서리 거미이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.122
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l044_2",
+      "name": "뿔 달린 오크",
+      "level": 44,
+      "family": "insect",
+      "hp": 341,
+      "attack": 225,
+      "defense": 12,
+      "expReward": 204,
+      "goldReward": 64,
+      "aggressive": true,
+      "respawnSeconds": 143,
+      "description": "레벨 44의 뿔 달린 오크이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.122
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l045_1",
+      "name": "재앙 까마귀",
+      "level": 45,
+      "family": "beast",
+      "hp": 422,
+      "attack": 230,
+      "defense": 12,
+      "expReward": 211,
+      "goldReward": 66,
+      "aggressive": true,
+      "respawnSeconds": 146,
+      "description": "레벨 45의 재앙 까마귀이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1225
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l045_2",
+      "name": "늪지 트롤",
+      "level": 45,
+      "family": "beast",
+      "hp": 422,
+      "attack": 230,
+      "defense": 12,
+      "expReward": 211,
+      "goldReward": 66,
+      "aggressive": true,
+      "respawnSeconds": 146,
+      "description": "레벨 45의 늪지 트롤이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1225
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l046_1",
+      "name": "설인",
+      "level": 46,
+      "family": "undead",
+      "hp": 487,
+      "attack": 235,
+      "defense": 12,
+      "expReward": 218,
+      "goldReward": 68,
+      "aggressive": true,
+      "respawnSeconds": 149,
+      "description": "레벨 46의 설인이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.123
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l046_2",
+      "name": "화염 정령",
+      "level": 46,
+      "family": "spirit",
+      "hp": 443,
+      "attack": 235,
+      "defense": 12,
+      "expReward": 218,
+      "goldReward": 68,
+      "aggressive": true,
+      "respawnSeconds": 149,
+      "description": "레벨 46의 화염 정령이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.123
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l047_1",
+      "name": "바실리스크",
+      "level": 47,
+      "family": "beast",
+      "hp": 465,
+      "attack": 241,
+      "defense": 12,
+      "expReward": 225,
+      "goldReward": 70,
+      "aggressive": true,
+      "respawnSeconds": 151,
+      "description": "레벨 47의 바실리스크이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1235
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l047_2",
+      "name": "그리핀",
+      "level": 47,
+      "family": "beast",
+      "hp": 465,
+      "attack": 241,
+      "defense": 12,
+      "expReward": 225,
+      "goldReward": 70,
+      "aggressive": true,
+      "respawnSeconds": 151,
+      "description": "레벨 47의 그리핀이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1235
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l048_1",
+      "name": "미노타우로스",
+      "level": 48,
+      "family": "beast",
+      "hp": 488,
+      "attack": 246,
+      "defense": 12,
+      "expReward": 232,
+      "goldReward": 72,
+      "aggressive": true,
+      "respawnSeconds": 154,
+      "description": "레벨 48의 미노타우로스이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.124
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l048_2",
+      "name": "켄타우로스",
+      "level": 48,
+      "family": "insect",
+      "hp": 415,
+      "attack": 246,
+      "defense": 12,
+      "expReward": 232,
+      "goldReward": 72,
+      "aggressive": true,
+      "respawnSeconds": 154,
+      "description": "레벨 48의 켄타우로스이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.124
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l049_1",
+      "name": "하피 여왕",
+      "level": 49,
+      "family": "human",
+      "hp": 493,
+      "attack": 251,
+      "defense": 13,
+      "expReward": 240,
+      "goldReward": 74,
+      "aggressive": true,
+      "respawnSeconds": 157,
+      "description": "레벨 49의 하피 여왕이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1245
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l049_2",
+      "name": "좀비 기사",
+      "level": 49,
+      "family": "undead",
+      "hp": 542,
+      "attack": 251,
+      "defense": 13,
+      "expReward": 240,
+      "goldReward": 74,
+      "aggressive": true,
+      "respawnSeconds": 157,
+      "description": "레벨 49의 좀비 기사이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1245
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l050_1",
+      "name": "견습 리치",
+      "level": 50,
+      "family": "human",
+      "hp": 517,
+      "attack": 257,
+      "defense": 13,
+      "expReward": 247,
+      "goldReward": 76,
+      "aggressive": true,
+      "respawnSeconds": 160,
+      "description": "레벨 50의 견습 리치이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.125
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l050_2",
+      "name": "해골 마법사",
+      "level": 50,
+      "family": "undead",
+      "hp": 568,
+      "attack": 257,
+      "defense": 13,
+      "expReward": 247,
+      "goldReward": 76,
+      "aggressive": true,
+      "respawnSeconds": 160,
+      "description": "레벨 50의 해골 마법사이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.125
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l051_1",
+      "name": "오크 대장",
+      "level": 51,
+      "family": "human",
+      "hp": 546,
+      "attack": 262,
+      "defense": 13,
+      "expReward": 254,
+      "goldReward": 78,
+      "aggressive": true,
+      "respawnSeconds": 163,
+      "description": "레벨 51의 오크 대장이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1255
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l051_2",
+      "name": "트롤 전사",
+      "level": 51,
+      "family": "human",
+      "hp": 546,
+      "attack": 262,
+      "defense": 13,
+      "expReward": 254,
+      "goldReward": 78,
+      "aggressive": true,
+      "respawnSeconds": 163,
+      "description": "레벨 51의 트롤 전사이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1255
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l052_1",
+      "name": "고블린 왕",
+      "level": 52,
+      "family": "human",
+      "hp": 576,
+      "attack": 267,
+      "defense": 13,
+      "expReward": 262,
+      "goldReward": 80,
+      "aggressive": true,
+      "respawnSeconds": 166,
+      "description": "레벨 52의 고블린 왕이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.126
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l052_2",
+      "name": "얼음 거인",
+      "level": 52,
+      "family": "mineral",
+      "hp": 725,
+      "attack": 266,
+      "defense": 15,
+      "expReward": 262,
+      "goldReward": 80,
+      "aggressive": true,
+      "respawnSeconds": 166,
+      "description": "레벨 52의 얼음 거인이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.126
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l053_1",
+      "name": "화염 거인",
+      "level": 53,
+      "family": "mineral",
+      "hp": 766,
+      "attack": 272,
+      "defense": 15,
+      "expReward": 270,
+      "goldReward": 82,
+      "aggressive": true,
+      "respawnSeconds": 169,
+      "description": "레벨 53의 화염 거인이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1265
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l053_2",
+      "name": "늑대인간",
+      "level": 53,
+      "family": "beast",
+      "hp": 587,
+      "attack": 273,
+      "defense": 14,
+      "expReward": 270,
+      "goldReward": 82,
+      "aggressive": true,
+      "respawnSeconds": 169,
+      "description": "레벨 53의 늑대인간이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1265
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l054_1",
+      "name": "뱀파이어",
+      "level": 54,
+      "family": "beast",
+      "hp": 619,
+      "attack": 278,
+      "defense": 14,
+      "expReward": 277,
+      "goldReward": 84,
+      "aggressive": true,
+      "respawnSeconds": 171,
+      "description": "레벨 54의 뱀파이어이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.127
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l054_2",
+      "name": "가고일",
+      "level": 54,
+      "family": "insect",
+      "hp": 526,
+      "attack": 279,
+      "defense": 14,
+      "expReward": 277,
+      "goldReward": 84,
+      "aggressive": true,
+      "respawnSeconds": 171,
+      "description": "레벨 54의 가고일이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.127
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l055_1",
+      "name": "키메라",
+      "level": 55,
+      "family": "beast",
+      "hp": 652,
+      "attack": 284,
+      "defense": 14,
+      "expReward": 285,
+      "goldReward": 87,
+      "aggressive": true,
+      "respawnSeconds": 174,
+      "description": "레벨 55의 키메라이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1275
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l055_2",
+      "name": "만티코어",
+      "level": 55,
+      "family": "beast",
+      "hp": 652,
+      "attack": 284,
+      "defense": 14,
+      "expReward": 285,
+      "goldReward": 87,
+      "aggressive": true,
+      "respawnSeconds": 174,
+      "description": "레벨 55의 만티코어이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1275
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l056_1",
+      "name": "와이번 전사",
+      "level": 56,
+      "family": "dragon",
+      "hp": 831,
+      "attack": 290,
+      "defense": 15,
+      "expReward": 293,
+      "goldReward": 89,
+      "aggressive": true,
+      "respawnSeconds": 177,
+      "description": "레벨 56의 와이번 전사이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.128
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l056_2",
+      "name": "드레이크",
+      "level": 56,
+      "family": "dragon",
+      "hp": 831,
+      "attack": 290,
+      "defense": 15,
+      "expReward": 293,
+      "goldReward": 89,
+      "aggressive": true,
+      "respawnSeconds": 177,
+      "description": "레벨 56의 드레이크이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.128
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l057_1",
+      "name": "지옥 기사",
+      "level": 57,
+      "family": "human",
+      "hp": 699,
+      "attack": 294,
+      "defense": 15,
+      "expReward": 301,
+      "goldReward": 91,
+      "aggressive": true,
+      "respawnSeconds": 180,
+      "description": "레벨 57의 지옥 기사이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1285
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l057_2",
+      "name": "사신",
+      "level": 57,
+      "family": "undead",
+      "hp": 769,
+      "attack": 294,
+      "defense": 15,
+      "expReward": 301,
+      "goldReward": 91,
+      "aggressive": true,
+      "respawnSeconds": 180,
+      "description": "레벨 57의 사신이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1285
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l058_1",
+      "name": "악령",
+      "level": 58,
+      "family": "undead",
+      "hp": 808,
+      "attack": 300,
+      "defense": 15,
+      "expReward": 309,
+      "goldReward": 93,
+      "aggressive": true,
+      "respawnSeconds": 183,
+      "description": "레벨 58의 악령이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.129
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l058_2",
+      "name": "저주받은 왕",
+      "level": 58,
+      "family": "human",
+      "hp": 735,
+      "attack": 300,
+      "defense": 15,
+      "expReward": 309,
+      "goldReward": 93,
+      "aggressive": true,
+      "respawnSeconds": 183,
+      "description": "레벨 58의 저주받은 왕이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.129
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l059_1",
+      "name": "심연 촉수",
+      "level": 59,
+      "family": "marine",
+      "hp": 772,
+      "attack": 306,
+      "defense": 15,
+      "expReward": 318,
+      "goldReward": 96,
+      "aggressive": true,
+      "respawnSeconds": 186,
+      "description": "레벨 59의 심연 촉수이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1295
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l059_2",
+      "name": "크라켄 병사",
+      "level": 59,
+      "family": "marine",
+      "hp": 772,
+      "attack": 306,
+      "defense": 15,
+      "expReward": 318,
+      "goldReward": 96,
+      "aggressive": true,
+      "respawnSeconds": 186,
+      "description": "레벨 59의 크라켄 병사이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1295
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l060_1",
+      "name": "심해 군주",
+      "level": 60,
+      "family": "marine",
+      "hp": 786,
+      "attack": 311,
+      "defense": 16,
+      "expReward": 326,
+      "goldReward": 98,
+      "aggressive": true,
+      "respawnSeconds": 189,
+      "description": "레벨 60의 심해 군주이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.13
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l060_2",
+      "name": "폭풍 정령",
+      "level": 60,
+      "family": "spirit",
+      "hp": 786,
+      "attack": 311,
+      "defense": 16,
+      "expReward": 326,
+      "goldReward": 98,
+      "aggressive": true,
+      "respawnSeconds": 189,
+      "description": "레벨 60의 폭풍 정령이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.13
+        },
+        {
+          "kind": "gear",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "rare",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l061_1",
+      "name": "대지 거인",
+      "level": 61,
+      "family": "mineral",
+      "hp": 1049,
+      "attack": 315,
+      "defense": 18,
+      "expReward": 334,
+      "goldReward": 100,
+      "aggressive": true,
+      "respawnSeconds": 191,
+      "description": "레벨 61의 대지 거인이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1305
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l061_2",
+      "name": "강철 거인",
+      "level": 61,
+      "family": "mineral",
+      "hp": 1049,
+      "attack": 315,
+      "defense": 18,
+      "expReward": 334,
+      "goldReward": 100,
+      "aggressive": true,
+      "respawnSeconds": 191,
+      "description": "레벨 61의 강철 거인이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1305
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l062_1",
+      "name": "흑요석 전사",
+      "level": 62,
+      "family": "human",
+      "hp": 865,
+      "attack": 322,
+      "defense": 16,
+      "expReward": 343,
+      "goldReward": 103,
+      "aggressive": true,
+      "respawnSeconds": 194,
+      "description": "레벨 62의 흑요석 전사이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.131
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l062_2",
+      "name": "마계 사냥꾼",
+      "level": 62,
+      "family": "human",
+      "hp": 865,
+      "attack": 322,
+      "defense": 16,
+      "expReward": 343,
+      "goldReward": 103,
+      "aggressive": true,
+      "respawnSeconds": 194,
+      "description": "레벨 62의 마계 사냥꾼이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.131
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l063_1",
+      "name": "어둠 사제",
+      "level": 63,
+      "family": "human",
+      "hp": 881,
+      "attack": 328,
+      "defense": 17,
+      "expReward": 352,
+      "goldReward": 105,
+      "aggressive": true,
+      "respawnSeconds": 197,
+      "description": "레벨 63의 어둠 사제이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1315
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l063_2",
+      "name": "피의 여왕",
+      "level": 63,
+      "family": "human",
+      "hp": 881,
+      "attack": 328,
+      "defense": 17,
+      "expReward": 352,
+      "goldReward": 105,
+      "aggressive": true,
+      "respawnSeconds": 197,
+      "description": "레벨 63의 피의 여왕이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1315
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l064_1",
+      "name": "뼈 용",
+      "level": 64,
+      "family": "undead",
+      "hp": 1015,
+      "attack": 334,
+      "defense": 17,
+      "expReward": 360,
+      "goldReward": 108,
+      "aggressive": true,
+      "respawnSeconds": 200,
+      "description": "레벨 64의 뼈 용이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.132
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l064_2",
+      "name": "유령 함대장",
+      "level": 64,
+      "family": "undead",
+      "hp": 1015,
+      "attack": 334,
+      "defense": 17,
+      "expReward": 360,
+      "goldReward": 108,
+      "aggressive": true,
+      "respawnSeconds": 200,
+      "description": "레벨 64의 유령 함대장이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.132
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l065_1",
+      "name": "저주 기사단장",
+      "level": 65,
+      "family": "human",
+      "hp": 966,
+      "attack": 340,
+      "defense": 17,
+      "expReward": 369,
+      "goldReward": 110,
+      "aggressive": true,
+      "respawnSeconds": 203,
+      "description": "레벨 65의 저주 기사단장이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1325
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l065_2",
+      "name": "마수 조련사",
+      "level": 65,
+      "family": "beast",
+      "hp": 966,
+      "attack": 340,
+      "defense": 17,
+      "expReward": 369,
+      "goldReward": 110,
+      "aggressive": true,
+      "respawnSeconds": 203,
+      "description": "레벨 65의 마수 조련사이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1325
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l066_1",
+      "name": "파멸의 궁수",
+      "level": 66,
+      "family": "human",
+      "hp": 995,
+      "attack": 347,
+      "defense": 18,
+      "expReward": 378,
+      "goldReward": 112,
+      "aggressive": true,
+      "respawnSeconds": 206,
+      "description": "레벨 66의 파멸의 궁수이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.133
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l066_2",
+      "name": "심판자",
+      "level": 66,
+      "family": "insect",
+      "hp": 846,
+      "attack": 348,
+      "defense": 18,
+      "expReward": 378,
+      "goldReward": 112,
+      "aggressive": true,
+      "respawnSeconds": 206,
+      "description": "레벨 66의 심판자이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.133
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l067_1",
+      "name": "흑마 기사",
+      "level": 67,
+      "family": "human",
+      "hp": 1052,
+      "attack": 355,
+      "defense": 18,
+      "expReward": 387,
+      "goldReward": 115,
+      "aggressive": true,
+      "respawnSeconds": 209,
+      "description": "레벨 67의 흑마 기사이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1335
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l067_2",
+      "name": "광기의 연금술사",
+      "level": 67,
+      "family": "spirit",
+      "hp": 1052,
+      "attack": 355,
+      "defense": 18,
+      "expReward": 387,
+      "goldReward": 115,
+      "aggressive": true,
+      "respawnSeconds": 209,
+      "description": "레벨 67의 광기의 연금술사이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1335
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l068_1",
+      "name": "늪의 군주",
+      "level": 68,
+      "family": "human",
+      "hp": 1111,
+      "attack": 363,
+      "defense": 18,
+      "expReward": 396,
+      "goldReward": 117,
+      "aggressive": true,
+      "respawnSeconds": 211,
+      "description": "레벨 68의 늪의 군주이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.134
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l068_2",
+      "name": "화산 도마뱀",
+      "level": 68,
+      "family": "dragon",
+      "hp": 1388,
+      "attack": 365,
+      "defense": 18,
+      "expReward": 396,
+      "goldReward": 117,
+      "aggressive": true,
+      "respawnSeconds": 211,
+      "description": "레벨 68의 화산 도마뱀이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.134
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l069_1",
+      "name": "서리 여왕",
+      "level": 69,
+      "family": "human",
+      "hp": 1143,
+      "attack": 370,
+      "defense": 19,
+      "expReward": 406,
+      "goldReward": 120,
+      "aggressive": true,
+      "respawnSeconds": 214,
+      "description": "레벨 69의 서리 여왕이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1345
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l069_2",
+      "name": "폭군 거미",
+      "level": 69,
+      "family": "insect",
+      "hp": 972,
+      "attack": 371,
+      "defense": 19,
+      "expReward": 406,
+      "goldReward": 120,
+      "aggressive": true,
+      "respawnSeconds": 214,
+      "description": "레벨 69의 폭군 거미이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1345
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l070_1",
+      "name": "재의 늑대",
+      "level": 70,
+      "family": "beast",
+      "hp": 1205,
+      "attack": 378,
+      "defense": 19,
+      "expReward": 415,
+      "goldReward": 123,
+      "aggressive": true,
+      "respawnSeconds": 217,
+      "description": "레벨 70의 재의 늑대이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.135
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l070_2",
+      "name": "심연 마법사",
+      "level": 70,
+      "family": "human",
+      "hp": 1205,
+      "attack": 378,
+      "defense": 19,
+      "expReward": 415,
+      "goldReward": 123,
+      "aggressive": true,
+      "respawnSeconds": 217,
+      "description": "레벨 70의 심연 마법사이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.135
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l071_1",
+      "name": "흑염 기사",
+      "level": 71,
+      "family": "human",
+      "hp": 1269,
+      "attack": 386,
+      "defense": 19,
+      "expReward": 424,
+      "goldReward": 125,
+      "aggressive": true,
+      "respawnSeconds": 220,
+      "description": "레벨 71의 흑염 기사이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1355
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l071_2",
+      "name": "서리 군주",
+      "level": 71,
+      "family": "human",
+      "hp": 1269,
+      "attack": 386,
+      "defense": 19,
+      "expReward": 424,
+      "goldReward": 125,
+      "aggressive": true,
+      "respawnSeconds": 220,
+      "description": "레벨 71의 서리 군주이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1355
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l072_1",
+      "name": "폭풍 군주",
+      "level": 72,
+      "family": "human",
+      "hp": 1305,
+      "attack": 394,
+      "defense": 20,
+      "expReward": 434,
+      "goldReward": 128,
+      "aggressive": true,
+      "respawnSeconds": 223,
+      "description": "레벨 72의 폭풍 군주이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.136
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l072_2",
+      "name": "대지 군주",
+      "level": 72,
+      "family": "human",
+      "hp": 1305,
+      "attack": 394,
+      "defense": 20,
+      "expReward": 434,
+      "goldReward": 128,
+      "aggressive": true,
+      "respawnSeconds": 223,
+      "description": "레벨 72의 대지 군주이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.136
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l073_1",
+      "name": "화염 군주",
+      "level": 73,
+      "family": "human",
+      "hp": 1373,
+      "attack": 402,
+      "defense": 20,
+      "expReward": 444,
+      "goldReward": 130,
+      "aggressive": true,
+      "respawnSeconds": 226,
+      "description": "레벨 73의 화염 군주이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1365
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l073_2",
+      "name": "심연 기사",
+      "level": 73,
+      "family": "human",
+      "hp": 1373,
+      "attack": 402,
+      "defense": 20,
+      "expReward": 444,
+      "goldReward": 130,
+      "aggressive": true,
+      "respawnSeconds": 226,
+      "description": "레벨 73의 심연 기사이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1365
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l074_1",
+      "name": "파멸의 사제",
+      "level": 74,
+      "family": "human",
+      "hp": 1443,
+      "attack": 410,
+      "defense": 20,
+      "expReward": 453,
+      "goldReward": 133,
+      "aggressive": true,
+      "respawnSeconds": 229,
+      "description": "레벨 74의 파멸의 사제이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.137
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l074_2",
+      "name": "죽음의 사자",
+      "level": 74,
+      "family": "beast",
+      "hp": 1443,
+      "attack": 410,
+      "defense": 20,
+      "expReward": 453,
+      "goldReward": 133,
+      "aggressive": true,
+      "respawnSeconds": 229,
+      "description": "레벨 74의 죽음의 사자이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.137
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l075_1",
+      "name": "뼈 군주",
+      "level": 75,
+      "family": "undead",
+      "hp": 1631,
+      "attack": 418,
+      "defense": 21,
+      "expReward": 463,
+      "goldReward": 136,
+      "aggressive": true,
+      "respawnSeconds": 231,
+      "description": "레벨 75의 뼈 군주이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1375
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l075_2",
+      "name": "흡혈 백작",
+      "level": 75,
+      "family": "undead",
+      "hp": 1631,
+      "attack": 418,
+      "defense": 21,
+      "expReward": 463,
+      "goldReward": 136,
+      "aggressive": true,
+      "respawnSeconds": 231,
+      "description": "레벨 75의 흡혈 백작이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1375
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l076_1",
+      "name": "리치",
+      "level": 76,
+      "family": "human",
+      "hp": 1556,
+      "attack": 426,
+      "defense": 21,
+      "expReward": 473,
+      "goldReward": 139,
+      "aggressive": true,
+      "respawnSeconds": 234,
+      "description": "레벨 76의 리치이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.138
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l076_2",
+      "name": "발키리",
+      "level": 76,
+      "family": "spirit",
+      "hp": 1556,
+      "attack": 426,
+      "defense": 21,
+      "expReward": 473,
+      "goldReward": 139,
+      "aggressive": true,
+      "respawnSeconds": 234,
+      "description": "레벨 76의 발키리이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.138
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l077_1",
+      "name": "세라핌",
+      "level": 77,
+      "family": "spirit",
+      "hp": 1599,
+      "attack": 434,
+      "defense": 22,
+      "expReward": 483,
+      "goldReward": 141,
+      "aggressive": true,
+      "respawnSeconds": 237,
+      "description": "레벨 77의 세라핌이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1385
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l077_2",
+      "name": "타이탄",
+      "level": 77,
+      "family": "mineral",
+      "hp": 2024,
+      "attack": 432,
+      "defense": 25,
+      "expReward": 483,
+      "goldReward": 141,
+      "aggressive": true,
+      "respawnSeconds": 237,
+      "description": "레벨 77의 타이탄이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1385
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l078_1",
+      "name": "골리앗",
+      "level": 78,
+      "family": "spirit",
+      "hp": 1676,
+      "attack": 443,
+      "defense": 22,
+      "expReward": 493,
+      "goldReward": 144,
+      "aggressive": true,
+      "respawnSeconds": 240,
+      "description": "레벨 78의 골리앗이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.139
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l078_2",
+      "name": "히드라",
+      "level": 78,
+      "family": "undead",
+      "hp": 1843,
+      "attack": 443,
+      "defense": 22,
+      "expReward": 493,
+      "goldReward": 144,
+      "aggressive": true,
+      "respawnSeconds": 240,
+      "description": "레벨 78의 히드라이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.139
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l079_1",
+      "name": "드래곤 나이트",
+      "level": 79,
+      "family": "dragon",
+      "hp": 2194,
+      "attack": 454,
+      "defense": 22,
+      "expReward": 504,
+      "goldReward": 147,
+      "aggressive": true,
+      "respawnSeconds": 243,
+      "description": "레벨 79의 드래곤 나이트이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1395
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l079_2",
+      "name": "고룡 수호병",
+      "level": 79,
+      "family": "dragon",
+      "hp": 2194,
+      "attack": 454,
+      "defense": 22,
+      "expReward": 504,
+      "goldReward": 147,
+      "aggressive": true,
+      "respawnSeconds": 243,
+      "description": "레벨 79의 고룡 수호병이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1395
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l080_1",
+      "name": "용암 거인",
+      "level": 80,
+      "family": "mineral",
+      "hp": 2291,
+      "attack": 456,
+      "defense": 26,
+      "expReward": 514,
+      "goldReward": 150,
+      "aggressive": true,
+      "respawnSeconds": 246,
+      "description": "레벨 80의 용암 거인이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.14
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l080_2",
+      "name": "얼음 드레이크",
+      "level": 80,
+      "family": "dragon",
+      "hp": 2252,
+      "attack": 462,
+      "defense": 23,
+      "expReward": 514,
+      "goldReward": 150,
+      "aggressive": true,
+      "respawnSeconds": 246,
+      "description": "레벨 80의 얼음 드레이크이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.14
+        },
+        {
+          "kind": "gear",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "epic",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l081_1",
+      "name": "폭풍 드래곤",
+      "level": 81,
+      "family": "dragon",
+      "hp": 2303,
+      "attack": 464,
+      "defense": 23,
+      "expReward": 524,
+      "goldReward": 152,
+      "aggressive": true,
+      "respawnSeconds": 249,
+      "description": "레벨 81의 폭풍 드래곤이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1405
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l081_2",
+      "name": "대지 드래곤",
+      "level": 81,
+      "family": "dragon",
+      "hp": 2303,
+      "attack": 464,
+      "defense": 23,
+      "expReward": 524,
+      "goldReward": 152,
+      "aggressive": true,
+      "respawnSeconds": 249,
+      "description": "레벨 81의 대지 드래곤이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1405
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l082_1",
+      "name": "어둠 드래곤",
+      "level": 82,
+      "family": "dragon",
+      "hp": 2355,
+      "attack": 466,
+      "defense": 23,
+      "expReward": 535,
+      "goldReward": 155,
+      "aggressive": true,
+      "respawnSeconds": 251,
+      "description": "레벨 82의 어둠 드래곤이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.141
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l082_2",
+      "name": "빛 드래곤",
+      "level": 82,
+      "family": "dragon",
+      "hp": 2355,
+      "attack": 466,
+      "defense": 23,
+      "expReward": 535,
+      "goldReward": 155,
+      "aggressive": true,
+      "respawnSeconds": 251,
+      "description": "레벨 82의 빛 드래곤이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.141
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l083_1",
+      "name": "파괴의 화신",
+      "level": 83,
+      "family": "spirit",
+      "hp": 1926,
+      "attack": 464,
+      "defense": 23,
+      "expReward": 546,
+      "goldReward": 158,
+      "aggressive": true,
+      "respawnSeconds": 254,
+      "description": "레벨 83의 파괴의 화신이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1415
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l083_2",
+      "name": "종말의 사제",
+      "level": 83,
+      "family": "human",
+      "hp": 1926,
+      "attack": 464,
+      "defense": 23,
+      "expReward": 546,
+      "goldReward": 158,
+      "aggressive": true,
+      "respawnSeconds": 254,
+      "description": "레벨 83의 종말의 사제이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1415
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l084_1",
+      "name": "심연 군주",
+      "level": 84,
+      "family": "human",
+      "hp": 1968,
+      "attack": 466,
+      "defense": 23,
+      "expReward": 556,
+      "goldReward": 161,
+      "aggressive": true,
+      "respawnSeconds": 257,
+      "description": "레벨 84의 심연 군주이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.142
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l084_2",
+      "name": "공허 사냥꾼",
+      "level": 84,
+      "family": "human",
+      "hp": 1968,
+      "attack": 466,
+      "defense": 23,
+      "expReward": 556,
+      "goldReward": 161,
+      "aggressive": true,
+      "respawnSeconds": 257,
+      "description": "레벨 84의 공허 사냥꾼이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.142
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l085_1",
+      "name": "별의 수호자",
+      "level": 85,
+      "family": "spirit",
+      "hp": 2011,
+      "attack": 468,
+      "defense": 23,
+      "expReward": 567,
+      "goldReward": 164,
+      "aggressive": true,
+      "respawnSeconds": 260,
+      "description": "레벨 85의 별의 수호자이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1425
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l085_2",
+      "name": "시간의 파수꾼",
+      "level": 85,
+      "family": "human",
+      "hp": 2011,
+      "attack": 468,
+      "defense": 23,
+      "expReward": 567,
+      "goldReward": 164,
+      "aggressive": true,
+      "respawnSeconds": 260,
+      "description": "레벨 85의 시간의 파수꾼이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1425
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l086_1",
+      "name": "운명의 마녀",
+      "level": 86,
+      "family": "human",
+      "hp": 2054,
+      "attack": 470,
+      "defense": 23,
+      "expReward": 578,
+      "goldReward": 167,
+      "aggressive": true,
+      "respawnSeconds": 263,
+      "description": "레벨 86의 운명의 마녀이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.143
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l086_2",
+      "name": "재앙의 화신",
+      "level": 86,
+      "family": "spirit",
+      "hp": 2054,
+      "attack": 470,
+      "defense": 23,
+      "expReward": 578,
+      "goldReward": 167,
+      "aggressive": true,
+      "respawnSeconds": 263,
+      "description": "레벨 86의 재앙의 화신이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.143
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l087_1",
+      "name": "절망의 기사",
+      "level": 87,
+      "family": "human",
+      "hp": 2058,
+      "attack": 471,
+      "defense": 24,
+      "expReward": 589,
+      "goldReward": 170,
+      "aggressive": true,
+      "respawnSeconds": 266,
+      "description": "레벨 87의 절망의 기사이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1435
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l087_2",
+      "name": "광기의 군주",
+      "level": 87,
+      "family": "human",
+      "hp": 2058,
+      "attack": 471,
+      "defense": 24,
+      "expReward": 589,
+      "goldReward": 170,
+      "aggressive": true,
+      "respawnSeconds": 266,
+      "description": "레벨 87의 광기의 군주이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1435
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l088_1",
+      "name": "혼돈 마수",
+      "level": 88,
+      "family": "spirit",
+      "hp": 2102,
+      "attack": 473,
+      "defense": 24,
+      "expReward": 600,
+      "goldReward": 173,
+      "aggressive": true,
+      "respawnSeconds": 269,
+      "description": "레벨 88의 혼돈 마수이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.144
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l088_2",
+      "name": "나락의 감시자",
+      "level": 88,
+      "family": "undead",
+      "hp": 2312,
+      "attack": 473,
+      "defense": 24,
+      "expReward": 600,
+      "goldReward": 173,
+      "aggressive": true,
+      "respawnSeconds": 269,
+      "description": "레벨 88의 나락의 감시자이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.144
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l089_1",
+      "name": "심판의 천사",
+      "level": 89,
+      "family": "spirit",
+      "hp": 2146,
+      "attack": 475,
+      "defense": 24,
+      "expReward": 612,
+      "goldReward": 176,
+      "aggressive": true,
+      "respawnSeconds": 271,
+      "description": "레벨 89의 심판의 천사이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1445
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l089_2",
+      "name": "흑철 거인",
+      "level": 89,
+      "family": "mineral",
+      "hp": 2730,
+      "attack": 471,
+      "defense": 27,
+      "expReward": 612,
+      "goldReward": 176,
+      "aggressive": true,
+      "respawnSeconds": 271,
+      "description": "레벨 89의 흑철 거인이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1445
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l090_1",
+      "name": "고룡",
+      "level": 90,
+      "family": "dragon",
+      "hp": 2738,
+      "attack": 481,
+      "defense": 24,
+      "expReward": 623,
+      "goldReward": 179,
+      "aggressive": true,
+      "respawnSeconds": 274,
+      "description": "레벨 90의 고룡이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.145
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l090_2",
+      "name": "흑룡왕",
+      "level": 90,
+      "family": "dragon",
+      "hp": 2738,
+      "attack": 481,
+      "defense": 24,
+      "expReward": 623,
+      "goldReward": 179,
+      "aggressive": true,
+      "respawnSeconds": 274,
+      "description": "레벨 90의 흑룡왕이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.145
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.025
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.005
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.005
+        }
+      ]
+    },
+    {
+      "id": "mob_l091_1",
+      "name": "백룡왕",
+      "level": 91,
+      "family": "dragon",
+      "hp": 2795,
+      "attack": 483,
+      "defense": 24,
+      "expReward": 634,
+      "goldReward": 182,
+      "aggressive": true,
+      "respawnSeconds": 277,
+      "description": "레벨 91의 백룡왕이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1455
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l091_2",
+      "name": "적룡왕",
+      "level": 91,
+      "family": "dragon",
+      "hp": 2795,
+      "attack": 483,
+      "defense": 24,
+      "expReward": 634,
+      "goldReward": 182,
+      "aggressive": true,
+      "respawnSeconds": 277,
+      "description": "레벨 91의 적룡왕이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1455
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l092_1",
+      "name": "청룡왕",
+      "level": 92,
+      "family": "dragon",
+      "hp": 2852,
+      "attack": 485,
+      "defense": 24,
+      "expReward": 646,
+      "goldReward": 185,
+      "aggressive": true,
+      "respawnSeconds": 280,
+      "description": "레벨 92의 청룡왕이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.146
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l092_2",
+      "name": "심연의 용왕",
+      "level": 92,
+      "family": "human",
+      "hp": 2281,
+      "attack": 481,
+      "defense": 24,
+      "expReward": 646,
+      "goldReward": 185,
+      "aggressive": true,
+      "respawnSeconds": 280,
+      "description": "레벨 92의 심연의 용왕이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.146
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l093_1",
+      "name": "공허의 지배자",
+      "level": 93,
+      "family": "human",
+      "hp": 2328,
+      "attack": 483,
+      "defense": 24,
+      "expReward": 658,
+      "goldReward": 188,
+      "aggressive": true,
+      "respawnSeconds": 283,
+      "description": "레벨 93의 공허의 지배자이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1465
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l093_2",
+      "name": "종말의 화신",
+      "level": 93,
+      "family": "spirit",
+      "hp": 2328,
+      "attack": 483,
+      "defense": 24,
+      "expReward": 658,
+      "goldReward": 188,
+      "aggressive": true,
+      "respawnSeconds": 283,
+      "description": "레벨 93의 종말의 화신이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1465
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l094_1",
+      "name": "창세의 거인",
+      "level": 94,
+      "family": "mineral",
+      "hp": 3023,
+      "attack": 480,
+      "defense": 27,
+      "expReward": 669,
+      "goldReward": 191,
+      "aggressive": true,
+      "respawnSeconds": 286,
+      "description": "레벨 94의 창세의 거인이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.147
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l094_2",
+      "name": "파멸의 군주",
+      "level": 94,
+      "family": "human",
+      "hp": 2374,
+      "attack": 485,
+      "defense": 24,
+      "expReward": 669,
+      "goldReward": 191,
+      "aggressive": true,
+      "respawnSeconds": 286,
+      "description": "레벨 94의 파멸의 군주이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.147
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l095_1",
+      "name": "태초의 용",
+      "level": 95,
+      "family": "dragon",
+      "hp": 2970,
+      "attack": 492,
+      "defense": 25,
+      "expReward": 681,
+      "goldReward": 195,
+      "aggressive": true,
+      "respawnSeconds": 289,
+      "description": "레벨 95의 태초의 용이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1475
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l095_2",
+      "name": "세계수의 수호자",
+      "level": 95,
+      "family": "spirit",
+      "hp": 2376,
+      "attack": 487,
+      "defense": 25,
+      "expReward": 681,
+      "goldReward": 195,
+      "aggressive": true,
+      "respawnSeconds": 289,
+      "description": "레벨 95의 세계수의 수호자이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1475
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l096_1",
+      "name": "무의 지배자",
+      "level": 96,
+      "family": "mineral",
+      "hp": 3145,
+      "attack": 484,
+      "defense": 27,
+      "expReward": 693,
+      "goldReward": 198,
+      "aggressive": true,
+      "respawnSeconds": 291,
+      "description": "레벨 96의 무의 지배자이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.148
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l096_2",
+      "name": "영겁의 감시자",
+      "level": 96,
+      "family": "undead",
+      "hp": 2665,
+      "attack": 489,
+      "defense": 25,
+      "expReward": 693,
+      "goldReward": 198,
+      "aggressive": true,
+      "respawnSeconds": 291,
+      "description": "레벨 96의 영겁의 감시자이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.148
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l097_1",
+      "name": "신의 대리인",
+      "level": 97,
+      "family": "undead",
+      "hp": 2717,
+      "attack": 491,
+      "defense": 25,
+      "expReward": 705,
+      "goldReward": 201,
+      "aggressive": true,
+      "respawnSeconds": 294,
+      "description": "레벨 97의 신의 대리인이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1485
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l097_2",
+      "name": "멸망의 사자",
+      "level": 97,
+      "family": "beast",
+      "hp": 2470,
+      "attack": 491,
+      "defense": 25,
+      "expReward": 705,
+      "goldReward": 201,
+      "aggressive": true,
+      "respawnSeconds": 294,
+      "description": "레벨 97의 멸망의 사자이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1485
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l098_1",
+      "name": "혼돈의 근원",
+      "level": 98,
+      "family": "human",
+      "hp": 2518,
+      "attack": 493,
+      "defense": 25,
+      "expReward": 717,
+      "goldReward": 204,
+      "aggressive": true,
+      "respawnSeconds": 297,
+      "description": "레벨 98의 혼돈의 근원이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.149
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l098_2",
+      "name": "심연의 왕",
+      "level": 98,
+      "family": "human",
+      "hp": 2518,
+      "attack": 493,
+      "defense": 25,
+      "expReward": 717,
+      "goldReward": 204,
+      "aggressive": true,
+      "respawnSeconds": 297,
+      "description": "레벨 98의 심연의 왕이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.149
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l099_1",
+      "name": "종말의 용",
+      "level": 99,
+      "family": "beast",
+      "hp": 2567,
+      "attack": 496,
+      "defense": 25,
+      "expReward": 730,
+      "goldReward": 208,
+      "aggressive": true,
+      "respawnSeconds": 300,
+      "description": "레벨 99의 종말의 용이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1495
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l099_2",
+      "name": "최후의 수호자",
+      "level": 99,
+      "family": "spirit",
+      "hp": 2567,
+      "attack": 496,
+      "defense": 25,
+      "expReward": 730,
+      "goldReward": 208,
+      "aggressive": true,
+      "respawnSeconds": 300,
+      "description": "레벨 99의 최후의 수호자이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.1495
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l100_1",
+      "name": "무한의 지배자",
+      "level": 100,
+      "family": "dragon",
+      "hp": 3269,
+      "attack": 503,
+      "defense": 25,
+      "expReward": 742,
+      "goldReward": 211,
+      "aggressive": true,
+      "respawnSeconds": 3600,
+      "description": "레벨 100의 무한의 지배자이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.15
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "mob_l100_2",
+      "name": "창조주의 그림자",
+      "level": 100,
+      "family": "mineral",
+      "hp": 3397,
+      "attack": 492,
+      "defense": 27,
+      "expReward": 742,
+      "goldReward": 211,
+      "aggressive": true,
+      "respawnSeconds": 3600,
+      "description": "레벨 100의 창조주의 그림자이(가) 앞을 가로막는다.",
+      "drops": [
+        {
+          "kind": "consumable",
+          "chance": 0.15
+        },
+        {
+          "kind": "gear",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "accessory",
+          "grade": "legendary",
+          "chance": 0.05
+        },
+        {
+          "kind": "gear",
+          "grade": "mythic",
+          "chance": 0.01
+        },
+        {
+          "kind": "accessory",
+          "grade": "mythic",
+          "chance": 0.01
+        }
+      ]
+    }
+  ]
+}

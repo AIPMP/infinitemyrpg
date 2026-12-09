@@ -1,0 +1,1921 @@
+{
+  "_설명": [
+    "마을 이장이 주는 이벤트(의뢰)와 인사말을 여기서 고친다.",
+    "고치고 나면 반드시 다시 빌드해야 게임에 반영된다.",
+    "",
+    "greetings: 마을 슬러그 -> 인사말 목록. 말을 걸 때마다 하나를 무작위로 고른다.",
+    "  마을 슬러그: sunset(해질녘) dadohae(다도해) meadow(평온한 들녘)",
+    "               sunrise(찬란한 해돋이) snowfield(설원) northland(강인한 북녘)",
+    "",
+    "quests[]: 의뢰 하나. 항목 뜻은 아래와 같다.",
+    "  id            : 겹치지 않는 이름표. 세이브에 이 값이 저장된다(바꾸면 진행이 초기화된다).",
+    "  village       : 어느 마을 이장이 주는가(위 슬러그).",
+    "  order         : 그 마을 안에서 몇 번째인가(1부터). 앞 순번을 끝내야 다음이 나온다.",
+    "  title         : 팝업과 이벤트 창에 뜨는 제목.",
+    "  story         : 처음 건넬 때의 사연. \\n 으로 줄을 바꾼다.",
+    "  inProgress    : 아직 다 못 채우고 다시 찾아왔을 때 하는 말.",
+    "  complete      : 다 채워 왔을 때 하는 말.",
+    "  targets[]     : 잡을 몹. mob 에는 한글 이름을 그대로 적으면 된다(예: \"들닭\", \"초원 토끼\").",
+    "                  count 는 목표 마리수. 한 종류 또는 두 종류까지 넣는다.",
+    "  rewardItem    : 보상 아이템. 역시 한글 이름 그대로 적는다(예: \"무딘 장검\", \"녹슨 투구\").",
+    "                  쓸 수 있는 이름은 프로젝트 맨 위 \"이벤트_이름표.md\" 에 전부 있다.",
+    "                  (python tool/gen_name_list.py 로 다시 뽑을 수 있다)",
+    "  rewardCount   : 그 아이템을 몇 개 줄지(물약·음식일 때 의미가 있다).",
+    "  rewardBonus   : 보상 아이템에 붙일 보너스(%). 무기·방어구일 때만 붙는다.",
+    "  rewardLevel   : 이 의뢰를 끝내면 레벨을 몇 올려 줄지. 1이면 한 단계,",
+    "                  2면 두 단계 오른다. 0이면 안 오른다.",
+    "",
+    "다 고친 뒤에는 python tool/check_quests.py 로 확인한다 — 이름 오타나",
+    "겹치는 id, 순번 충돌을 잡아 준다."
+  ],
+  "greetings": {
+    "sunset": [
+      "어서 오게. 이 마을엔 별일 없나 둘러보고 있었네.",
+      "해가 기우는군. 이맘때 노을이 제일 곱지.",
+      "낯선 얼굴이구먼. 여기 사람들은 다 순하니 편히 지내게.",
+      "먼 길 왔나 보군. 우물물이라도 한 잔 하고 가게.",
+      "조용한 마을이야. 그래서 나는 여기가 좋네."
+    ],
+    "dadohae": [
+      "바람이 좋군. 오늘은 배가 잘 나갔겠어.",
+      "어서 오게. 물때가 맞으면 저 섬까지 걸어갈 수도 있다네.",
+      "짠내가 좀 나지? 여기선 그게 사는 냄새일세.",
+      "갈매기 소리 시끄럽지. 그래도 며칠 있으면 정든다네.",
+      "그물 손질하다 왔네. 무슨 일로 왔는가?"
+    ],
+    "meadow": [
+      "올해는 밀이 잘 여물었네. 자네도 한 다발 가져가려나?",
+      "어서 오게. 들판 바람이 사람 마음을 편하게 하지.",
+      "허수아비가 자꾸 쓰러져서 아침부터 세우고 왔다네.",
+      "이 근방은 땅이 좋아. 뿌리면 뿌린 만큼 나오지.",
+      "수확철이 코앞이라 다들 바쁘다네. 자네는 좀 쉬었다 가게."
+    ],
+    "sunrise": [
+      "해 뜨는 걸 보고 왔나? 우리 마을 자랑일세.",
+      "장이 섰네. 사람 구경만 해도 하루가 금방 가지.",
+      "어서 오게! 오늘은 아침부터 흥정 소리가 요란하구먼.",
+      "동쪽 끝이라 아침이 제일 먼저 오는 곳이지.",
+      "무얼 찾나? 이 마을에 없는 물건은 별로 없다네."
+    ],
+    "snowfield": [
+      "춥지? 안으로 들어와 불이라도 쬐게.",
+      "눈이 또 쌓였군. 지붕 무너지기 전에 치워야 하는데.",
+      "이 계절엔 길이 험하니 조심해서 다니게.",
+      "어서 오게. 여기선 발이 젖으면 큰일이야.",
+      "얼음 밑에도 물은 흐른다네. 사람 사는 것도 그렇고."
+    ],
+    "northland": [
+      "성벽 위에서 자네가 오는 걸 봤네. 어서 오게.",
+      "이 마을 사람들은 다 한가락 하지. 안 그러면 못 버티거든.",
+      "북쪽 산에서 내려오는 것들이 요즘 사납다네.",
+      "무기는 챙겼나? 여기부턴 맨몸으로 다닐 곳이 아닐세.",
+      "어서 오게. 여기까지 왔다면 어지간히 다져진 모양이군."
+    ]
+  },
+  "quests": [
+    {
+      "id": "quest_sunset_1",
+      "village": "sunset",
+      "order": 1,
+      "title": "들닭 정리",
+      "story": "해질녘 바깥에 들닭이(가) 부쩍 늘었네. 밭이며 우물이며 성한 데가 없어.\n자네가 20마리만 정리해 주면 다들 두 다리 뻗고 자겠어.",
+      "inProgress": "아직 다 못 잡았구먼. 서두를 건 없네만 사람들이 자꾸 물어보네.",
+      "complete": "벌써 다 잡았는가! 역시 자네야. 약속한 건 챙겨 뒀네.",
+      "targets": [
+        {
+          "mob": "들닭",
+          "count": 20
+        }
+      ],
+      "rewardItem": "녹슨 갑옷",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_sunset_2",
+      "village": "sunset",
+      "order": 2,
+      "title": "들쥐 소탕",
+      "story": "요 며칠 들쥐 때문에 장사꾼들이 길을 못 나서고 있네.\n20마리쯤 줄여 놓으면 다시 수레가 다닐 걸세.",
+      "inProgress": "길이 아직 험한 모양이야. 무리해서 다칠 것 없네.",
+      "complete": "길이 다시 트였다는구먼! 이건 약소하지만 받아 두게.",
+      "targets": [
+        {
+          "mob": "들쥐",
+          "count": 20
+        }
+      ],
+      "rewardItem": "빛바랜 후드",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_sunset_3",
+      "village": "sunset",
+      "order": 3,
+      "title": "염소 사냥",
+      "story": "해질녘 사람들이 염소에게 가축을 여럿 잃었네.\n이대로 두면 겨울을 못 나. 20마리만 잡아다 주게.",
+      "inProgress": "가축이 또 없어졌다는 소식이야. 마음이 급하네.",
+      "complete": "이만하면 가축도 한숨 돌리겠어. 자네 덕에 마을이 살았네.",
+      "targets": [
+        {
+          "mob": "염소",
+          "count": 20
+        }
+      ],
+      "rewardItem": "해진 바지",
+      "rewardCount": 1,
+      "rewardBonus": 8,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_sunset_4",
+      "village": "sunset",
+      "order": 6,
+      "title": "들돼지 토벌",
+      "story": "들돼지이(가) 아예 자리를 잡고 눌러앉았어.\n쫓아내는 걸로는 안 되겠네. 20마리를 쳐 주게.",
+      "inProgress": "아직인가. 그놈들 만만치 않지? 몸부터 챙기게.",
+      "complete": "해냈군! 이제 그쪽 길로도 다닐 만하겠어.",
+      "targets": [
+        {
+          "mob": "들돼지",
+          "count": 20
+        }
+      ],
+      "rewardItem": "녹슨 군화",
+      "rewardCount": 1,
+      "rewardBonus": 41,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_sunset_5",
+      "village": "sunset",
+      "order": 10,
+      "title": "이끼 낀 지하실의 말 탄 도적",
+      "story": "이끼 낀 지하실 안쪽에 말 탄 도적이(가) 자리를 잡았다는 소문일세.\n거기서 나온 사람이 없어. 자네라면 해볼 만하지 않겠나.\n물약은 넉넉히 챙기게. 정말로 넉넉히.",
+      "inProgress": "아직 살아 있구먼. 다행일세.\n이끼 낀 지하실 가장 깊은 곳이네. 물약은 남았는가?",
+      "complete": "정말로 잡아 왔는가! 이 마을에서 자네 이름을 모르는 사람이 없겠네.",
+      "targets": [
+        {
+          "mob": "말 탄 도적",
+          "count": 1,
+          "dungeon": "이끼 낀 지하실"
+        }
+      ],
+      "rewardItem": "낡은 단궁",
+      "rewardCount": 1,
+      "rewardBonus": 40,
+      "rewardLevel": 5
+    },
+    {
+      "id": "quest_sunset_6",
+      "village": "sunset",
+      "order": 4,
+      "title": "갈매기떼 근절",
+      "story": "갈매기떼의 씨를 말려 주게. 20마리면 다시는 얼씬도 못 할 걸세.",
+      "inProgress": "거의 다 왔네. 조금만 더 힘내 주게.",
+      "complete": "이제 그 근처는 조용하겠구먼. 자네는 이 마을의 은인일세.",
+      "targets": [
+        {
+          "mob": "갈매기떼",
+          "count": 20
+        }
+      ],
+      "rewardItem": "빛바랜 보호부적",
+      "rewardCount": 1,
+      "rewardBonus": 8,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_sunset_7",
+      "village": "sunset",
+      "order": 5,
+      "title": "소라게 퇴치",
+      "story": "소라게이(가) 우물가까지 내려온다는군. 아이들이 물을 못 길어.\n20마리만 손봐 주게.",
+      "inProgress": "아이들이 아직도 우물가를 무서워하네.",
+      "complete": "이제 아이들이 물을 길으러 가겠어. 고맙네.",
+      "targets": [
+        {
+          "mob": "소라게",
+          "count": 20
+        }
+      ],
+      "rewardItem": "해진 흉갑",
+      "rewardCount": 1,
+      "rewardBonus": 19,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_sunset_8",
+      "village": "sunset",
+      "order": 7,
+      "title": "집게게 전사 가죽",
+      "story": "집게게 전사 가죽이 이맘때 값이 좋다네. 마을 살림에 보태야겠어.\n20마리분만 구해다 주게.",
+      "inProgress": "가죽이 아직 모자라네. 부탁하이.",
+      "complete": "이 정도 가죽이면 겨울 날 준비는 되겠어.",
+      "targets": [
+        {
+          "mob": "집게게 전사",
+          "count": 20
+        }
+      ],
+      "rewardItem": "녹슨 투구",
+      "rewardCount": 1,
+      "rewardBonus": 51,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_sunset_9",
+      "village": "sunset",
+      "order": 11,
+      "title": "유령 해적 골칫거리",
+      "story": "유령 해적 울음소리에 밤에 잠을 못 자겠다는 사람이 여럿일세.\n20마리만 조용히 시켜 주게.",
+      "inProgress": "어젯밤에도 울어 댔다는군.",
+      "complete": "어젯밤엔 조용했다네. 다들 자네 이야기뿐이야.",
+      "targets": [
+        {
+          "mob": "유령 해적",
+          "count": 20
+        }
+      ],
+      "rewardItem": "빛바랜 치마",
+      "rewardCount": 1,
+      "rewardBonus": 84,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_sunset_10",
+      "village": "sunset",
+      "order": 14,
+      "title": "낡은 어살 터 토벌",
+      "story": "낡은 어살 터에서 트롤을(를) 봤다는 사람이 있네.\n그 뒤로 그 근처엔 아무도 안 가. 자네가 끝을 봐 주게.\n한 번에 될 싸움이 아닐세. 물약을 잔뜩 지고 가게.",
+      "inProgress": "트롤은(는) 아직 거기 있는가. 무리하지 말게.",
+      "complete": "해치웠는가! 이건 자네가 가져야 할 물건일세.",
+      "targets": [
+        {
+          "mob": "트롤",
+          "count": 1,
+          "dungeon": "낡은 어살 터"
+        }
+      ],
+      "rewardItem": "녹슨 표창",
+      "rewardCount": 1,
+      "rewardBonus": 76,
+      "rewardLevel": 5
+    },
+    {
+      "id": "quest_sunset_11",
+      "village": "sunset",
+      "order": 8,
+      "title": "독거미 경계",
+      "story": "독거미이(가) 무리를 불리고 있어. 지금 손보지 않으면 늦네.\n20마리를 줄여 두게.",
+      "inProgress": "무리가 더 커지기 전에 서둘러 주게.",
+      "complete": "무리가 흩어졌다는군. 제때 손을 썼어.",
+      "targets": [
+        {
+          "mob": "독거미",
+          "count": 20
+        }
+      ],
+      "rewardItem": "해진 부츠",
+      "rewardCount": 1,
+      "rewardBonus": 62,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_sunset_12",
+      "village": "sunset",
+      "order": 9,
+      "title": "숲도적 부탁",
+      "story": "해질녘에서 숲도적 때문에 골머리를 앓은 지 오래일세.\n20마리만 맡아 주겠나?",
+      "inProgress": "아직 진행 중인가. 천천히 하게.",
+      "complete": "드디어 끝났구먼. 자네가 아니면 누가 하겠나.",
+      "targets": [
+        {
+          "mob": "숲도적",
+          "count": 20
+        }
+      ],
+      "rewardItem": "녹슨 방패",
+      "rewardCount": 1,
+      "rewardBonus": 73,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_sunset_13",
+      "village": "sunset",
+      "order": 12,
+      "title": "가시나무 정령 정리",
+      "story": "해질녘 바깥에 가시나무 정령이(가) 부쩍 늘었네. 밭이며 우물이며 성한 데가 없어.\n자네가 15마리만 정리해 주면 다들 두 다리 뻗고 자겠어.",
+      "inProgress": "아직 다 못 잡았구먼. 서두를 건 없네만 사람들이 자꾸 물어보네.",
+      "complete": "벌써 다 잡았는가! 역시 자네야. 약속한 건 챙겨 뒀네.",
+      "targets": [
+        {
+          "mob": "가시나무 정령",
+          "count": 15
+        }
+      ],
+      "rewardItem": "빛바랜 로브",
+      "rewardCount": 1,
+      "rewardBonus": 95,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_sunset_14",
+      "village": "sunset",
+      "order": 13,
+      "title": "그림자 표범 소탕",
+      "story": "요 며칠 그림자 표범 때문에 장사꾼들이 길을 못 나서고 있네.\n15마리쯤 줄여 놓으면 다시 수레가 다닐 걸세.",
+      "inProgress": "길이 아직 험한 모양이야. 무리해서 다칠 것 없네.",
+      "complete": "길이 다시 트였다는구먼! 이건 약소하지만 받아 두게.",
+      "targets": [
+        {
+          "mob": "그림자 표범",
+          "count": 15
+        }
+      ],
+      "rewardItem": "해진 두건",
+      "rewardCount": 1,
+      "rewardBonus": 128,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_sunset_15",
+      "village": "sunset",
+      "order": 15,
+      "title": "덤불 속 오두막의 주인",
+      "story": "덤불 속 오두막은(는) 원래 사람이 드나들던 곳이었네.\n해골 궁수이(가) 들어앉은 뒤로 아무도 못 가지. 되찾아 주게.\n체력이 반이 되기 전에 물약을 마시게. 그게 요령일세.",
+      "inProgress": "아직 못 되찾았구먼. 급할 것 없네, 살아만 오게.",
+      "complete": "되찾았구먼! 마을 사람들이 다시 그 길을 쓰겠어.",
+      "targets": [
+        {
+          "mob": "해골 궁수",
+          "count": 1,
+          "dungeon": "덤불 속 오두막"
+        }
+      ],
+      "rewardItem": "닳은 마법서",
+      "rewardCount": 1,
+      "rewardBonus": 109,
+      "rewardLevel": 5
+    },
+    {
+      "id": "quest_dadohae_1",
+      "village": "dadohae",
+      "order": 1,
+      "title": "말 탄 도적 사냥",
+      "story": "다도해 사람들이 말 탄 도적에게 가축을 여럿 잃었네.\n이대로 두면 겨울을 못 나. 20마리만 잡아다 주게.",
+      "inProgress": "가축이 또 없어졌다는 소식이야. 마음이 급하네.",
+      "complete": "이만하면 가축도 한숨 돌리겠어. 자네 덕에 마을이 살았네.",
+      "targets": [
+        {
+          "mob": "말 탄 도적",
+          "count": 20
+        }
+      ],
+      "rewardItem": "강철 각반",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_dadohae_2",
+      "village": "dadohae",
+      "order": 2,
+      "title": "어둠의 궁수 토벌",
+      "story": "어둠의 궁수이(가) 아예 자리를 잡고 눌러앉았어.\n쫓아내는 걸로는 안 되겠네. 15마리를 쳐 주게.",
+      "inProgress": "아직인가. 그놈들 만만치 않지? 몸부터 챙기게.",
+      "complete": "해냈군! 이제 그쪽 길로도 다닐 만하겠어.",
+      "targets": [
+        {
+          "mob": "어둠의 궁수",
+          "count": 15
+        }
+      ],
+      "rewardItem": "무두질한 부츠",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_dadohae_3",
+      "village": "dadohae",
+      "order": 3,
+      "title": "전투 마법사 근절",
+      "story": "전투 마법사의 씨를 말려 주게. 15마리면 다시는 얼씬도 못 할 걸세.",
+      "inProgress": "거의 다 왔네. 조금만 더 힘내 주게.",
+      "complete": "이제 그 근처는 조용하겠구먼. 자네는 이 마을의 은인일세.",
+      "targets": [
+        {
+          "mob": "전투 마법사",
+          "count": 15
+        }
+      ],
+      "rewardItem": "정련된 보호부적",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_dadohae_4",
+      "village": "dadohae",
+      "order": 6,
+      "title": "야생 멧돼지 퇴치",
+      "story": "야생 멧돼지이(가) 우물가까지 내려온다는군. 아이들이 물을 못 길어.\n15마리만 손봐 주게.",
+      "inProgress": "아이들이 아직도 우물가를 무서워하네.",
+      "complete": "이제 아이들이 물을 길으러 가겠어. 고맙네.",
+      "targets": [
+        {
+          "mob": "야생 멧돼지",
+          "count": 15
+        }
+      ],
+      "rewardItem": "강철 갑옷",
+      "rewardCount": 1,
+      "rewardBonus": 9,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_dadohae_5",
+      "village": "dadohae",
+      "order": 11,
+      "title": "옛 봉화대 터의 이끼 골렘",
+      "story": "옛 봉화대 터 안쪽에 이끼 골렘이(가) 자리를 잡았다는 소문일세.\n거기서 나온 사람이 없어. 자네라면 해볼 만하지 않겠나.\n물약은 넉넉히 챙기게. 정말로 넉넉히.",
+      "inProgress": "아직 살아 있구먼. 다행일세.\n옛 봉화대 터 가장 깊은 곳이네. 물약은 남았는가?",
+      "complete": "정말로 잡아 왔는가! 이 마을에서 자네 이름을 모르는 사람이 없겠네.",
+      "targets": [
+        {
+          "mob": "이끼 골렘",
+          "count": 1,
+          "dungeon": "옛 봉화대 터"
+        }
+      ],
+      "rewardItem": "강철 장검",
+      "rewardCount": 1,
+      "rewardBonus": 18,
+      "rewardLevel": 5
+    },
+    {
+      "id": "quest_dadohae_6",
+      "village": "dadohae",
+      "order": 4,
+      "title": "크라켄의 새끼 가죽",
+      "story": "크라켄의 새끼 가죽이 이맘때 값이 좋다네. 마을 살림에 보태야겠어.\n15마리분만 구해다 주게.",
+      "inProgress": "가죽이 아직 모자라네. 부탁하이.",
+      "complete": "이 정도 가죽이면 겨울 날 준비는 되겠어.",
+      "targets": [
+        {
+          "mob": "크라켄의 새끼",
+          "count": 15
+        }
+      ],
+      "rewardItem": "무두질한 두건",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_dadohae_7",
+      "village": "dadohae",
+      "order": 7,
+      "title": "모래 전갈 골칫거리",
+      "story": "모래 전갈 울음소리에 밤에 잠을 못 자겠다는 사람이 여럿일세.\n15마리만 조용히 시켜 주게.",
+      "inProgress": "어젯밤에도 울어 댔다는군.",
+      "complete": "어젯밤엔 조용했다네. 다들 자네 이야기뿐이야.",
+      "targets": [
+        {
+          "mob": "모래 전갈",
+          "count": 15
+        }
+      ],
+      "rewardItem": "정련된 치마",
+      "rewardCount": 1,
+      "rewardBonus": 16,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_dadohae_8",
+      "village": "dadohae",
+      "order": 8,
+      "title": "습지 악어 경계",
+      "story": "습지 악어이(가) 무리를 불리고 있어. 지금 손보지 않으면 늦네.\n15마리를 줄여 두게.",
+      "inProgress": "무리가 더 커지기 전에 서둘러 주게.",
+      "complete": "무리가 흩어졌다는군. 제때 손을 썼어.",
+      "targets": [
+        {
+          "mob": "습지 악어",
+          "count": 15
+        }
+      ],
+      "rewardItem": "강철 군화",
+      "rewardCount": 1,
+      "rewardBonus": 16,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_dadohae_9",
+      "village": "dadohae",
+      "order": 13,
+      "title": "침몰선의 뼈대 토벌",
+      "story": "침몰선의 뼈대에서 폐허 망령을(를) 봤다는 사람이 있네.\n그 뒤로 그 근처엔 아무도 안 가. 자네가 끝을 봐 주게.\n한 번에 될 싸움이 아닐세. 물약을 잔뜩 지고 가게.",
+      "inProgress": "폐허 망령은(는) 아직 거기 있는가. 무리하지 말게.",
+      "complete": "해치웠는가! 이건 자네가 가져야 할 물건일세.",
+      "targets": [
+        {
+          "mob": "폐허 망령",
+          "count": 1,
+          "dungeon": "침몰선의 뼈대"
+        }
+      ],
+      "rewardItem": "강철 장궁",
+      "rewardCount": 1,
+      "rewardBonus": 30,
+      "rewardLevel": 5
+    },
+    {
+      "id": "quest_dadohae_10",
+      "village": "dadohae",
+      "order": 5,
+      "title": "갈색곰 부탁",
+      "story": "다도해에서 갈색곰 때문에 골머리를 앓은 지 오래일세.\n15마리만 맡아 주겠나?",
+      "inProgress": "아직 진행 중인가. 천천히 하게.",
+      "complete": "드디어 끝났구먼. 자네가 아니면 누가 하겠나.",
+      "targets": [
+        {
+          "mob": "갈색곰",
+          "count": 15
+        }
+      ],
+      "rewardItem": "무두질한 소형 방패",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_dadohae_11",
+      "village": "dadohae",
+      "order": 9,
+      "title": "방랑 검객 정리",
+      "story": "다도해 바깥에 방랑 검객이(가) 부쩍 늘었네. 밭이며 우물이며 성한 데가 없어.\n자네가 15마리만 정리해 주면 다들 두 다리 뻗고 자겠어.",
+      "inProgress": "아직 다 못 잡았구먼. 서두를 건 없네만 사람들이 자꾸 물어보네.",
+      "complete": "벌써 다 잡았는가! 역시 자네야. 약속한 건 챙겨 뒀네.",
+      "targets": [
+        {
+          "mob": "방랑 검객",
+          "count": 15
+        }
+      ],
+      "rewardItem": "정련된 로브",
+      "rewardCount": 1,
+      "rewardBonus": 19,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_dadohae_12",
+      "village": "dadohae",
+      "order": 10,
+      "title": "새끼 늑대인간 소탕",
+      "story": "요 며칠 새끼 늑대인간 때문에 장사꾼들이 길을 못 나서고 있네.\n15마리쯤 줄여 놓으면 다시 수레가 다닐 걸세.",
+      "inProgress": "길이 아직 험한 모양이야. 무리해서 다칠 것 없네.",
+      "complete": "길이 다시 트였다는구먼! 이건 약소하지만 받아 두게.",
+      "targets": [
+        {
+          "mob": "새끼 늑대인간",
+          "count": 15
+        }
+      ],
+      "rewardItem": "강철 투구",
+      "rewardCount": 1,
+      "rewardBonus": 23,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_dadohae_13",
+      "village": "dadohae",
+      "order": 12,
+      "title": "독두꺼비 사냥",
+      "story": "다도해 사람들이 독두꺼비에게 가축을 여럿 잃었네.\n이대로 두면 겨울을 못 나. 12마리만 잡아다 주게.",
+      "inProgress": "가축이 또 없어졌다는 소식이야. 마음이 급하네.",
+      "complete": "이만하면 가축도 한숨 돌리겠어. 자네 덕에 마을이 살았네.",
+      "targets": [
+        {
+          "mob": "독두꺼비",
+          "count": 12
+        }
+      ],
+      "rewardItem": "무두질한 바지",
+      "rewardCount": 1,
+      "rewardBonus": 40,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_dadohae_14",
+      "village": "dadohae",
+      "order": 14,
+      "title": "이끼 계곡의 주인",
+      "story": "이끼 계곡은(는) 원래 사람이 드나들던 곳이었네.\n미라 병사이(가) 들어앉은 뒤로 아무도 못 가지. 되찾아 주게.\n체력이 반이 되기 전에 물약을 마시게. 그게 요령일세.",
+      "inProgress": "아직 못 되찾았구먼. 급할 것 없네, 살아만 오게.",
+      "complete": "되찾았구먼! 마을 사람들이 다시 그 길을 쓰겠어.",
+      "targets": [
+        {
+          "mob": "미라 병사",
+          "count": 1,
+          "dungeon": "이끼 계곡"
+        }
+      ],
+      "rewardItem": "강철 전투도끼",
+      "rewardCount": 1,
+      "rewardBonus": 47,
+      "rewardLevel": 5
+    },
+    {
+      "id": "quest_meadow_1",
+      "village": "meadow",
+      "order": 1,
+      "title": "초원 사마귀 토벌",
+      "story": "초원 사마귀이(가) 아예 자리를 잡고 눌러앉았어.\n쫓아내는 걸로는 안 되겠네. 15마리를 쳐 주게.",
+      "inProgress": "아직인가. 그놈들 만만치 않지? 몸부터 챙기게.",
+      "complete": "해냈군! 이제 그쪽 길로도 다닐 만하겠어.",
+      "targets": [
+        {
+          "mob": "초원 사마귀",
+          "count": 15
+        }
+      ],
+      "rewardItem": "한랭 군화",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_meadow_2",
+      "village": "meadow",
+      "order": 2,
+      "title": "산적 두목 근절",
+      "story": "산적 두목의 씨를 말려 주게. 15마리면 다시는 얼씬도 못 할 걸세.",
+      "inProgress": "거의 다 왔네. 조금만 더 힘내 주게.",
+      "complete": "이제 그 근처는 조용하겠구먼. 자네는 이 마을의 은인일세.",
+      "targets": [
+        {
+          "mob": "산적 두목",
+          "count": 15
+        }
+      ],
+      "rewardItem": "서리 보호부적",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_meadow_3",
+      "village": "meadow",
+      "order": 5,
+      "title": "광신도 사제 퇴치",
+      "story": "광신도 사제이(가) 우물가까지 내려온다는군. 아이들이 물을 못 길어.\n12마리만 손봐 주게.",
+      "inProgress": "아이들이 아직도 우물가를 무서워하네.",
+      "complete": "이제 아이들이 물을 길으러 가겠어. 고맙네.",
+      "targets": [
+        {
+          "mob": "광신도 사제",
+          "count": 12
+        }
+      ],
+      "rewardItem": "서리 흉갑",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_meadow_4",
+      "village": "meadow",
+      "order": 8,
+      "title": "화살 궁병 가죽",
+      "story": "화살 궁병 가죽이 이맘때 값이 좋다네. 마을 살림에 보태야겠어.\n12마리분만 구해다 주게.",
+      "inProgress": "가죽이 아직 모자라네. 부탁하이.",
+      "complete": "이 정도 가죽이면 겨울 날 준비는 되겠어.",
+      "targets": [
+        {
+          "mob": "화살 궁병",
+          "count": 12
+        }
+      ],
+      "rewardItem": "한랭 투구",
+      "rewardCount": 1,
+      "rewardBonus": 8,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_meadow_5",
+      "village": "meadow",
+      "order": 13,
+      "title": "허물어진 곡창의 용암 슬라임",
+      "story": "허물어진 곡창 안쪽에 용암 슬라임이(가) 자리를 잡았다는 소문일세.\n거기서 나온 사람이 없어. 자네라면 해볼 만하지 않겠나.\n물약은 넉넉히 챙기게. 정말로 넉넉히.",
+      "inProgress": "아직 살아 있구먼. 다행일세.\n허물어진 곡창 가장 깊은 곳이네. 물약은 남았는가?",
+      "complete": "정말로 잡아 왔는가! 이 마을에서 자네 이름을 모르는 사람이 없겠네.",
+      "targets": [
+        {
+          "mob": "용암 슬라임",
+          "count": 1,
+          "dungeon": "허물어진 곡창"
+        }
+      ],
+      "rewardItem": "서리 지팡이",
+      "rewardCount": 1,
+      "rewardBonus": 13,
+      "rewardLevel": 5
+    },
+    {
+      "id": "quest_meadow_6",
+      "village": "meadow",
+      "order": 3,
+      "title": "물귀신 골칫거리",
+      "story": "물귀신 울음소리에 밤에 잠을 못 자겠다는 사람이 여럿일세.\n15마리만 조용히 시켜 주게.",
+      "inProgress": "어젯밤에도 울어 댔다는군.",
+      "complete": "어젯밤엔 조용했다네. 다들 자네 이야기뿐이야.",
+      "targets": [
+        {
+          "mob": "물귀신",
+          "count": 15
+        }
+      ],
+      "rewardItem": "서리 바지",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_meadow_7",
+      "village": "meadow",
+      "order": 4,
+      "title": "사막 전갈 경계",
+      "story": "사막 전갈이(가) 무리를 불리고 있어. 지금 손보지 않으면 늦네.\n12마리를 줄여 두게.",
+      "inProgress": "무리가 더 커지기 전에 서둘러 주게.",
+      "complete": "무리가 흩어졌다는군. 제때 손을 썼어.",
+      "targets": [
+        {
+          "mob": "사막 전갈",
+          "count": 12
+        }
+      ],
+      "rewardItem": "서리 신",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_meadow_8",
+      "village": "meadow",
+      "order": 6,
+      "title": "상어 인간 부탁",
+      "story": "들녘에서 상어 인간 때문에 골머리를 앓은 지 오래일세.\n12마리만 맡아 주겠나?",
+      "inProgress": "아직 진행 중인가. 천천히 하게.",
+      "complete": "드디어 끝났구먼. 자네가 아니면 누가 하겠나.",
+      "targets": [
+        {
+          "mob": "상어 인간",
+          "count": 12
+        }
+      ],
+      "rewardItem": "한랭 방패",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_meadow_9",
+      "village": "meadow",
+      "order": 10,
+      "title": "해적 선장 정리",
+      "story": "들녘 바깥에 해적 선장이(가) 부쩍 늘었네. 밭이며 우물이며 성한 데가 없어.\n자네가 12마리만 정리해 주면 다들 두 다리 뻗고 자겠어.",
+      "inProgress": "아직 다 못 잡았구먼. 서두를 건 없네만 사람들이 자꾸 물어보네.",
+      "complete": "벌써 다 잡았는가! 역시 자네야. 약속한 건 챙겨 뒀네.",
+      "targets": [
+        {
+          "mob": "해적 선장",
+          "count": 12
+        }
+      ],
+      "rewardItem": "서리 로브",
+      "rewardCount": 1,
+      "rewardBonus": 12,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_meadow_10",
+      "village": "meadow",
+      "order": 14,
+      "title": "갯벌 동굴 토벌",
+      "story": "갯벌 동굴에서 늪지 트롤을(를) 봤다는 사람이 있네.\n그 뒤로 그 근처엔 아무도 안 가. 자네가 끝을 봐 주게.\n한 번에 될 싸움이 아닐세. 물약을 잔뜩 지고 가게.",
+      "inProgress": "늪지 트롤은(는) 아직 거기 있는가. 무리하지 말게.",
+      "complete": "해치웠는가! 이건 자네가 가져야 할 물건일세.",
+      "targets": [
+        {
+          "mob": "늪지 트롤",
+          "count": 1,
+          "dungeon": "갯벌 동굴"
+        }
+      ],
+      "rewardItem": "서리 표창",
+      "rewardCount": 1,
+      "rewardBonus": 22,
+      "rewardLevel": 5
+    },
+    {
+      "id": "quest_meadow_11",
+      "village": "meadow",
+      "order": 7,
+      "title": "가시 트렌트 소탕",
+      "story": "요 며칠 가시 트렌트 때문에 장사꾼들이 길을 못 나서고 있네.\n12마리쯤 줄여 놓으면 다시 수레가 다닐 걸세.",
+      "inProgress": "길이 아직 험한 모양이야. 무리해서 다칠 것 없네.",
+      "complete": "길이 다시 트였다는구먼! 이건 약소하지만 받아 두게.",
+      "targets": [
+        {
+          "mob": "가시 트렌트",
+          "count": 12
+        }
+      ],
+      "rewardItem": "서리 후드",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_meadow_12",
+      "village": "meadow",
+      "order": 9,
+      "title": "얼음 늑대 사냥",
+      "story": "들녘 사람들이 얼음 늑대에게 가축을 여럿 잃었네.\n이대로 두면 겨울을 못 나. 12마리만 잡아다 주게.",
+      "inProgress": "가축이 또 없어졌다는 소식이야. 마음이 급하네.",
+      "complete": "이만하면 가축도 한숨 돌리겠어. 자네 덕에 마을이 살았네.",
+      "targets": [
+        {
+          "mob": "얼음 늑대",
+          "count": 12
+        }
+      ],
+      "rewardItem": "한랭 각반",
+      "rewardCount": 1,
+      "rewardBonus": 10,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_meadow_13",
+      "village": "meadow",
+      "order": 11,
+      "title": "지옥 사냥개 토벌",
+      "story": "지옥 사냥개이(가) 아예 자리를 잡고 눌러앉았어.\n쫓아내는 걸로는 안 되겠네. 12마리를 쳐 주게.",
+      "inProgress": "아직인가. 그놈들 만만치 않지? 몸부터 챙기게.",
+      "complete": "해냈군! 이제 그쪽 길로도 다닐 만하겠어.",
+      "targets": [
+        {
+          "mob": "지옥 사냥개",
+          "count": 12
+        }
+      ],
+      "rewardItem": "서리 부츠",
+      "rewardCount": 1,
+      "rewardBonus": 18,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_meadow_14",
+      "village": "meadow",
+      "order": 12,
+      "title": "마녀 근절",
+      "story": "마녀의 씨를 말려 주게. 12마리면 다시는 얼씬도 못 할 걸세.",
+      "inProgress": "거의 다 왔네. 조금만 더 힘내 주게.",
+      "complete": "이제 그 근처는 조용하겠구먼. 자네는 이 마을의 은인일세.",
+      "targets": [
+        {
+          "mob": "마녀",
+          "count": 12
+        }
+      ],
+      "rewardItem": "서리 소형 방패",
+      "rewardCount": 1,
+      "rewardBonus": 20,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_meadow_15",
+      "village": "meadow",
+      "order": 15,
+      "title": "거미 소굴의 주인",
+      "story": "거미 소굴은(는) 원래 사람이 드나들던 곳이었네.\n견습 리치이(가) 들어앉은 뒤로 아무도 못 가지. 되찾아 주게.\n체력이 반이 되기 전에 물약을 마시게. 그게 요령일세.",
+      "inProgress": "아직 못 되찾았구먼. 급할 것 없네, 살아만 오게.",
+      "complete": "되찾았구먼! 마을 사람들이 다시 그 길을 쓰겠어.",
+      "targets": [
+        {
+          "mob": "견습 리치",
+          "count": 1,
+          "dungeon": "거미 소굴"
+        }
+      ],
+      "rewardItem": "서릿날 장검",
+      "rewardCount": 1,
+      "rewardBonus": 31,
+      "rewardLevel": 5
+    },
+    {
+      "id": "quest_sunrise_1",
+      "village": "sunrise",
+      "order": 1,
+      "title": "폭풍 까마귀 퇴치",
+      "story": "폭풍 까마귀이(가) 우물가까지 내려온다는군. 아이들이 물을 못 길어.\n12마리만 손봐 주게.",
+      "inProgress": "아이들이 아직도 우물가를 무서워하네.",
+      "complete": "이제 아이들이 물을 길으러 가겠어. 고맙네.",
+      "targets": [
+        {
+          "mob": "폭풍 까마귀",
+          "count": 12
+        }
+      ],
+      "rewardItem": "현자의 로브",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_sunrise_2",
+      "village": "sunrise",
+      "order": 2,
+      "title": "철갑 멧돼지 가죽",
+      "story": "철갑 멧돼지 가죽이 이맘때 값이 좋다네. 마을 살림에 보태야겠어.\n12마리분만 구해다 주게.",
+      "inProgress": "가죽이 아직 모자라네. 부탁하이.",
+      "complete": "이 정도 가죽이면 겨울 날 준비는 되겠어.",
+      "targets": [
+        {
+          "mob": "철갑 멧돼지",
+          "count": 12
+        }
+      ],
+      "rewardItem": "그림자 두건",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_sunrise_3",
+      "village": "sunrise",
+      "order": 4,
+      "title": "유목 전사 골칫거리",
+      "story": "유목 전사 울음소리에 밤에 잠을 못 자겠다는 사람이 여럿일세.\n12마리만 조용히 시켜 주게.",
+      "inProgress": "어젯밤에도 울어 댔다는군.",
+      "complete": "어젯밤엔 조용했다네. 다들 자네 이야기뿐이야.",
+      "targets": [
+        {
+          "mob": "유목 전사",
+          "count": 12
+        }
+      ],
+      "rewardItem": "용사의 각반",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_sunrise_4",
+      "village": "sunrise",
+      "order": 5,
+      "title": "붉은 사마귀 경계",
+      "story": "붉은 사마귀이(가) 무리를 불리고 있어. 지금 손보지 않으면 늦네.\n12마리를 줄여 두게.",
+      "inProgress": "무리가 더 커지기 전에 서둘러 주게.",
+      "complete": "무리가 흩어졌다는군. 제때 손을 썼어.",
+      "targets": [
+        {
+          "mob": "붉은 사마귀",
+          "count": 12
+        }
+      ],
+      "rewardItem": "현자의 신",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_sunrise_5",
+      "village": "sunrise",
+      "order": 11,
+      "title": "들녘의 석실의 가고일",
+      "story": "들녘의 석실 안쪽에 가고일이(가) 자리를 잡았다는 소문일세.\n거기서 나온 사람이 없어. 자네라면 해볼 만하지 않겠나.\n물약은 넉넉히 챙기게. 정말로 넉넉히.",
+      "inProgress": "아직 살아 있구먼. 다행일세.\n들녘의 석실 가장 깊은 곳이네. 물약은 남았는가?",
+      "complete": "정말로 잡아 왔는가! 이 마을에서 자네 이름을 모르는 사람이 없겠네.",
+      "targets": [
+        {
+          "mob": "가고일",
+          "count": 1,
+          "dungeon": "들녘의 석실"
+        }
+      ],
+      "rewardItem": "그림자 단검",
+      "rewardCount": 1,
+      "rewardBonus": 10,
+      "rewardLevel": 5
+    },
+    {
+      "id": "quest_sunrise_6",
+      "village": "sunrise",
+      "order": 3,
+      "title": "촉수 괴물 부탁",
+      "story": "해돋이에서 촉수 괴물 때문에 골머리를 앓은 지 오래일세.\n12마리만 맡아 주겠나?",
+      "inProgress": "아직 진행 중인가. 천천히 하게.",
+      "complete": "드디어 끝났구먼. 자네가 아니면 누가 하겠나.",
+      "targets": [
+        {
+          "mob": "촉수 괴물",
+          "count": 12
+        }
+      ],
+      "rewardItem": "그림자 소형 방패",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_sunrise_7",
+      "village": "sunrise",
+      "order": 6,
+      "title": "심해 게 정리",
+      "story": "해돋이 바깥에 심해 게이(가) 부쩍 늘었네. 밭이며 우물이며 성한 데가 없어.\n자네가 12마리만 정리해 주면 다들 두 다리 뻗고 자겠어.",
+      "inProgress": "아직 다 못 잡았구먼. 서두를 건 없네만 사람들이 자꾸 물어보네.",
+      "complete": "벌써 다 잡았는가! 역시 자네야. 약속한 건 챙겨 뒀네.",
+      "targets": [
+        {
+          "mob": "심해 게",
+          "count": 12
+        }
+      ],
+      "rewardItem": "용사의 갑옷",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_sunrise_8",
+      "village": "sunrise",
+      "order": 7,
+      "title": "뿔 달린 오크 소탕",
+      "story": "요 며칠 뿔 달린 오크 때문에 장사꾼들이 길을 못 나서고 있네.\n12마리쯤 줄여 놓으면 다시 수레가 다닐 걸세.",
+      "inProgress": "길이 아직 험한 모양이야. 무리해서 다칠 것 없네.",
+      "complete": "길이 다시 트였다는구먼! 이건 약소하지만 받아 두게.",
+      "targets": [
+        {
+          "mob": "뿔 달린 오크",
+          "count": 12
+        }
+      ],
+      "rewardItem": "현자의 후드",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_sunrise_9",
+      "village": "sunrise",
+      "order": 13,
+      "title": "난파선 무덤 토벌",
+      "story": "난파선 무덤에서 강철 거인을(를) 봤다는 사람이 있네.\n그 뒤로 그 근처엔 아무도 안 가. 자네가 끝을 봐 주게.\n한 번에 될 싸움이 아닐세. 물약을 잔뜩 지고 가게.",
+      "inProgress": "강철 거인은(는) 아직 거기 있는가. 무리하지 말게.",
+      "complete": "해치웠는가! 이건 자네가 가져야 할 물건일세.",
+      "targets": [
+        {
+          "mob": "강철 거인",
+          "count": 1,
+          "dungeon": "난파선 무덤"
+        }
+      ],
+      "rewardItem": "대마법사의 마법서",
+      "rewardCount": 1,
+      "rewardBonus": 23,
+      "rewardLevel": 5
+    },
+    {
+      "id": "quest_sunrise_10",
+      "village": "sunrise",
+      "order": 8,
+      "title": "서리 거미 사냥",
+      "story": "해돋이 사람들이 서리 거미에게 가축을 여럿 잃었네.\n이대로 두면 겨울을 못 나. 12마리만 잡아다 주게.",
+      "inProgress": "가축이 또 없어졌다는 소식이야. 마음이 급하네.",
+      "complete": "이만하면 가축도 한숨 돌리겠어. 자네 덕에 마을이 살았네.",
+      "targets": [
+        {
+          "mob": "서리 거미",
+          "count": 12
+        }
+      ],
+      "rewardItem": "그림자 바지",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_sunrise_11",
+      "village": "sunrise",
+      "order": 9,
+      "title": "그리핀 토벌",
+      "story": "그리핀이(가) 아예 자리를 잡고 눌러앉았어.\n쫓아내는 걸로는 안 되겠네. 10마리를 쳐 주게.",
+      "inProgress": "아직인가. 그놈들 만만치 않지? 몸부터 챙기게.",
+      "complete": "해냈군! 이제 그쪽 길로도 다닐 만하겠어.",
+      "targets": [
+        {
+          "mob": "그리핀",
+          "count": 10
+        }
+      ],
+      "rewardItem": "용사의 군화",
+      "rewardCount": 1,
+      "rewardBonus": 8,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_sunrise_12",
+      "village": "sunrise",
+      "order": 10,
+      "title": "하피 여왕 근절",
+      "story": "하피 여왕의 씨를 말려 주게. 10마리면 다시는 얼씬도 못 할 걸세.",
+      "inProgress": "거의 다 왔네. 조금만 더 힘내 주게.",
+      "complete": "이제 그 근처는 조용하겠구먼. 자네는 이 마을의 은인일세.",
+      "targets": [
+        {
+          "mob": "하피 여왕",
+          "count": 10
+        }
+      ],
+      "rewardItem": "현자의 보호부적",
+      "rewardCount": 1,
+      "rewardBonus": 12,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_sunrise_13",
+      "village": "sunrise",
+      "order": 12,
+      "title": "만티코어 퇴치",
+      "story": "만티코어이(가) 우물가까지 내려온다는군. 아이들이 물을 못 길어.\n10마리만 손봐 주게.",
+      "inProgress": "아이들이 아직도 우물가를 무서워하네.",
+      "complete": "이제 아이들이 물을 길으러 가겠어. 고맙네.",
+      "targets": [
+        {
+          "mob": "만티코어",
+          "count": 10
+        }
+      ],
+      "rewardItem": "그림자 흉갑",
+      "rewardCount": 1,
+      "rewardBonus": 23,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_sunrise_14",
+      "village": "sunrise",
+      "order": 14,
+      "title": "서리 숲 동굴의 주인",
+      "story": "서리 숲 동굴은(는) 원래 사람이 드나들던 곳이었네.\n광기의 연금술사이(가) 들어앉은 뒤로 아무도 못 가지. 되찾아 주게.\n체력이 반이 되기 전에 물약을 마시게. 그게 요령일세.",
+      "inProgress": "아직 못 되찾았구먼. 급할 것 없네, 살아만 오게.",
+      "complete": "되찾았구먼! 마을 사람들이 다시 그 길을 쓰겠어.",
+      "targets": [
+        {
+          "mob": "광기의 연금술사",
+          "count": 1,
+          "dungeon": "서리 숲 동굴"
+        }
+      ],
+      "rewardItem": "매의 눈 장궁",
+      "rewardCount": 1,
+      "rewardBonus": 36,
+      "rewardLevel": 5
+    },
+    {
+      "id": "quest_snowfield_1",
+      "village": "snowfield",
+      "order": 1,
+      "title": "켄타우로스 가죽",
+      "story": "켄타우로스 가죽이 이맘때 값이 좋다네. 마을 살림에 보태야겠어.\n10마리분만 구해다 주게.",
+      "inProgress": "가죽이 아직 모자라네. 부탁하이.",
+      "complete": "이 정도 가죽이면 겨울 날 준비는 되겠어.",
+      "targets": [
+        {
+          "mob": "켄타우로스",
+          "count": 10
+        }
+      ],
+      "rewardItem": "여명의 투구",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_snowfield_2",
+      "village": "snowfield",
+      "order": 4,
+      "title": "드레이크 골칫거리",
+      "story": "드레이크 울음소리에 밤에 잠을 못 자겠다는 사람이 여럿일세.\n10마리만 조용히 시켜 주게.",
+      "inProgress": "어젯밤에도 울어 댔다는군.",
+      "complete": "어젯밤엔 조용했다네. 다들 자네 이야기뿐이야.",
+      "targets": [
+        {
+          "mob": "드레이크",
+          "count": 10
+        }
+      ],
+      "rewardItem": "폭풍의 바지",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_snowfield_3",
+      "village": "snowfield",
+      "order": 5,
+      "title": "와이번 전사 경계",
+      "story": "와이번 전사이(가) 무리를 불리고 있어. 지금 손보지 않으면 늦네.\n10마리를 줄여 두게.",
+      "inProgress": "무리가 더 커지기 전에 서둘러 주게.",
+      "complete": "무리가 흩어졌다는군. 제때 손을 썼어.",
+      "targets": [
+        {
+          "mob": "와이번 전사",
+          "count": 10
+        }
+      ],
+      "rewardItem": "세계수의 신",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_snowfield_4",
+      "village": "snowfield",
+      "order": 6,
+      "title": "지옥 기사 부탁",
+      "story": "설원에서 지옥 기사 때문에 골머리를 앓은 지 오래일세.\n10마리만 맡아 주겠나?",
+      "inProgress": "아직 진행 중인가. 천천히 하게.",
+      "complete": "드디어 끝났구먼. 자네가 아니면 누가 하겠나.",
+      "targets": [
+        {
+          "mob": "지옥 기사",
+          "count": 10
+        }
+      ],
+      "rewardItem": "여명의 방패",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_snowfield_5",
+      "village": "snowfield",
+      "order": 11,
+      "title": "순례자의 무덤의 심연 마법사",
+      "story": "순례자의 무덤 안쪽에 심연 마법사이(가) 자리를 잡았다는 소문일세.\n거기서 나온 사람이 없어. 자네라면 해볼 만하지 않겠나.\n물약은 넉넉히 챙기게. 정말로 넉넉히.",
+      "inProgress": "아직 살아 있구먼. 다행일세.\n순례자의 무덤 가장 깊은 곳이네. 물약은 남았는가?",
+      "complete": "정말로 잡아 왔는가! 이 마을에서 자네 이름을 모르는 사람이 없겠네.",
+      "targets": [
+        {
+          "mob": "심연 마법사",
+          "count": 1,
+          "dungeon": "순례자의 무덤"
+        }
+      ],
+      "rewardItem": "세계수의 지팡이",
+      "rewardCount": 1,
+      "rewardBonus": 13,
+      "rewardLevel": 5
+    },
+    {
+      "id": "quest_snowfield_6",
+      "village": "snowfield",
+      "order": 2,
+      "title": "오크 대장 정리",
+      "story": "설원 바깥에 오크 대장이(가) 부쩍 늘었네. 밭이며 우물이며 성한 데가 없어.\n자네가 10마리만 정리해 주면 다들 두 다리 뻗고 자겠어.",
+      "inProgress": "아직 다 못 잡았구먼. 서두를 건 없네만 사람들이 자꾸 물어보네.",
+      "complete": "벌써 다 잡았는가! 역시 자네야. 약속한 건 챙겨 뒀네.",
+      "targets": [
+        {
+          "mob": "오크 대장",
+          "count": 10
+        }
+      ],
+      "rewardItem": "폭풍의 흉갑",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_snowfield_7",
+      "village": "snowfield",
+      "order": 3,
+      "title": "고블린 왕 소탕",
+      "story": "요 며칠 고블린 왕 때문에 장사꾼들이 길을 못 나서고 있네.\n10마리쯤 줄여 놓으면 다시 수레가 다닐 걸세.",
+      "inProgress": "길이 아직 험한 모양이야. 무리해서 다칠 것 없네.",
+      "complete": "길이 다시 트였다는구먼! 이건 약소하지만 받아 두게.",
+      "targets": [
+        {
+          "mob": "고블린 왕",
+          "count": 10
+        }
+      ],
+      "rewardItem": "세계수의 후드",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_snowfield_8",
+      "village": "snowfield",
+      "order": 7,
+      "title": "심연 촉수 사냥",
+      "story": "설원 사람들이 심연 촉수에게 가축을 여럿 잃었네.\n이대로 두면 겨울을 못 나. 10마리만 잡아다 주게.",
+      "inProgress": "가축이 또 없어졌다는 소식이야. 마음이 급하네.",
+      "complete": "이만하면 가축도 한숨 돌리겠어. 자네 덕에 마을이 살았네.",
+      "targets": [
+        {
+          "mob": "심연 촉수",
+          "count": 10
+        }
+      ],
+      "rewardItem": "여명의 각반",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_snowfield_9",
+      "village": "snowfield",
+      "order": 8,
+      "title": "크라켄 병사 토벌",
+      "story": "크라켄 병사이(가) 아예 자리를 잡고 눌러앉았어.\n쫓아내는 걸로는 안 되겠네. 10마리를 쳐 주게.",
+      "inProgress": "아직인가. 그놈들 만만치 않지? 몸부터 챙기게.",
+      "complete": "해냈군! 이제 그쪽 길로도 다닐 만하겠어.",
+      "targets": [
+        {
+          "mob": "크라켄 병사",
+          "count": 10
+        }
+      ],
+      "rewardItem": "폭풍의 부츠",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_snowfield_10",
+      "village": "snowfield",
+      "order": 12,
+      "title": "얼음 해안굴 토벌",
+      "story": "얼음 해안굴에서 뼈 군주을(를) 봤다는 사람이 있네.\n그 뒤로 그 근처엔 아무도 안 가. 자네가 끝을 봐 주게.\n한 번에 될 싸움이 아닐세. 물약을 잔뜩 지고 가게.",
+      "inProgress": "뼈 군주은(는) 아직 거기 있는가. 무리하지 말게.",
+      "complete": "해치웠는가! 이건 자네가 가져야 할 물건일세.",
+      "targets": [
+        {
+          "mob": "뼈 군주",
+          "count": 1,
+          "dungeon": "얼음 해안굴"
+        }
+      ],
+      "rewardItem": "심연을 담은 오브",
+      "rewardCount": 1,
+      "rewardBonus": 23,
+      "rewardLevel": 5
+    },
+    {
+      "id": "quest_snowfield_11",
+      "village": "snowfield",
+      "order": 9,
+      "title": "마계 사냥꾼 근절",
+      "story": "마계 사냥꾼의 씨를 말려 주게. 10마리면 다시는 얼씬도 못 할 걸세.",
+      "inProgress": "거의 다 왔네. 조금만 더 힘내 주게.",
+      "complete": "이제 그 근처는 조용하겠구먼. 자네는 이 마을의 은인일세.",
+      "targets": [
+        {
+          "mob": "마계 사냥꾼",
+          "count": 10
+        }
+      ],
+      "rewardItem": "세계수의 보호부적",
+      "rewardCount": 1,
+      "rewardBonus": 8,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_snowfield_12",
+      "village": "snowfield",
+      "order": 10,
+      "title": "마수 조련사 퇴치",
+      "story": "마수 조련사이(가) 우물가까지 내려온다는군. 아이들이 물을 못 길어.\n10마리만 손봐 주게.",
+      "inProgress": "아이들이 아직도 우물가를 무서워하네.",
+      "complete": "이제 아이들이 물을 길으러 가겠어. 고맙네.",
+      "targets": [
+        {
+          "mob": "마수 조련사",
+          "count": 10
+        }
+      ],
+      "rewardItem": "여명의 갑옷",
+      "rewardCount": 1,
+      "rewardBonus": 14,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_snowfield_13",
+      "village": "snowfield",
+      "order": 13,
+      "title": "얼음나무 둥치의 주인",
+      "story": "얼음나무 둥치은(는) 원래 사람이 드나들던 곳이었네.\n얼음 드레이크이(가) 들어앉은 뒤로 아무도 못 가지. 되찾아 주게.\n체력이 반이 되기 전에 물약을 마시게. 그게 요령일세.",
+      "inProgress": "아직 못 되찾았구먼. 급할 것 없네, 살아만 오게.",
+      "complete": "되찾았구먼! 마을 사람들이 다시 그 길을 쓰겠어.",
+      "targets": [
+        {
+          "mob": "얼음 드레이크",
+          "count": 1,
+          "dungeon": "얼음나무 둥치"
+        }
+      ],
+      "rewardItem": "심장을 찾는 단검",
+      "rewardCount": 1,
+      "rewardBonus": 33,
+      "rewardLevel": 5
+    },
+    {
+      "id": "quest_northland_1",
+      "village": "northland",
+      "order": 1,
+      "title": "폭풍 정령 가죽",
+      "story": "폭풍 정령 가죽이 이맘때 값이 좋다네. 마을 살림에 보태야겠어.\n10마리분만 구해다 주게.",
+      "inProgress": "가죽이 아직 모자라네. 부탁하이.",
+      "complete": "이 정도 가죽이면 겨울 날 준비는 되겠어.",
+      "targets": [
+        {
+          "mob": "폭풍 정령",
+          "count": 10
+        }
+      ],
+      "rewardItem": "창세의 후드",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_northland_2",
+      "village": "northland",
+      "order": 2,
+      "title": "흑요석 전사 골칫거리",
+      "story": "흑요석 전사 울음소리에 밤에 잠을 못 자겠다는 사람이 여럿일세.\n10마리만 조용히 시켜 주게.",
+      "inProgress": "어젯밤에도 울어 댔다는군.",
+      "complete": "어젯밤엔 조용했다네. 다들 자네 이야기뿐이야.",
+      "targets": [
+        {
+          "mob": "흑요석 전사",
+          "count": 10
+        }
+      ],
+      "rewardItem": "신멸의 각반",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_northland_3",
+      "village": "northland",
+      "order": 3,
+      "title": "어둠 사제 경계",
+      "story": "어둠 사제이(가) 무리를 불리고 있어. 지금 손보지 않으면 늦네.\n10마리를 줄여 두게.",
+      "inProgress": "무리가 더 커지기 전에 서둘러 주게.",
+      "complete": "무리가 흩어졌다는군. 제때 손을 썼어.",
+      "targets": [
+        {
+          "mob": "어둠 사제",
+          "count": 10
+        }
+      ],
+      "rewardItem": "절명의 부츠",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_northland_4",
+      "village": "northland",
+      "order": 4,
+      "title": "피의 여왕 부탁",
+      "story": "북녘에서 피의 여왕 때문에 골머리를 앓은 지 오래일세.\n10마리만 맡아 주겠나?",
+      "inProgress": "아직 진행 중인가. 천천히 하게.",
+      "complete": "드디어 끝났구먼. 자네가 아니면 누가 하겠나.",
+      "targets": [
+        {
+          "mob": "피의 여왕",
+          "count": 10
+        }
+      ],
+      "rewardItem": "창세의 보호부적",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_northland_5",
+      "village": "northland",
+      "order": 17,
+      "title": "산기슭 갱도 입구의 별의 수호자",
+      "story": "산기슭 갱도 입구 안쪽에 별의 수호자이(가) 자리를 잡았다는 소문일세.\n거기서 나온 사람이 없어. 자네라면 해볼 만하지 않겠나.\n물약은 넉넉히 챙기게. 정말로 넉넉히.",
+      "inProgress": "아직 살아 있구먼. 다행일세.\n산기슭 갱도 입구 가장 깊은 곳이네. 물약은 남았는가?",
+      "complete": "정말로 잡아 왔는가! 이 마을에서 자네 이름을 모르는 사람이 없겠네.",
+      "targets": [
+        {
+          "mob": "별의 수호자",
+          "count": 1,
+          "dungeon": "산기슭 갱도 입구"
+        }
+      ],
+      "rewardItem": "창세의 지팡이",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 5
+    },
+    {
+      "id": "quest_northland_6",
+      "village": "northland",
+      "order": 5,
+      "title": "유령 함대장 정리",
+      "story": "북녘 바깥에 유령 함대장이(가) 부쩍 늘었네. 밭이며 우물이며 성한 데가 없어.\n자네가 10마리만 정리해 주면 다들 두 다리 뻗고 자겠어.",
+      "inProgress": "아직 다 못 잡았구먼. 서두를 건 없네만 사람들이 자꾸 물어보네.",
+      "complete": "벌써 다 잡았는가! 역시 자네야. 약속한 건 챙겨 뒀네.",
+      "targets": [
+        {
+          "mob": "유령 함대장",
+          "count": 10
+        }
+      ],
+      "rewardItem": "신멸의 갑옷",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_northland_7",
+      "village": "northland",
+      "order": 6,
+      "title": "심판자 소탕",
+      "story": "요 며칠 심판자 때문에 장사꾼들이 길을 못 나서고 있네.\n8마리쯤 줄여 놓으면 다시 수레가 다닐 걸세.",
+      "inProgress": "길이 아직 험한 모양이야. 무리해서 다칠 것 없네.",
+      "complete": "길이 다시 트였다는구먼! 이건 약소하지만 받아 두게.",
+      "targets": [
+        {
+          "mob": "심판자",
+          "count": 8
+        }
+      ],
+      "rewardItem": "절명의 두건",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_northland_8",
+      "village": "northland",
+      "order": 7,
+      "title": "파멸의 궁수 사냥",
+      "story": "북녘 사람들이 파멸의 궁수에게 가축을 여럿 잃었네.\n이대로 두면 겨울을 못 나. 8마리만 잡아다 주게.",
+      "inProgress": "가축이 또 없어졌다는 소식이야. 마음이 급하네.",
+      "complete": "이만하면 가축도 한숨 돌리겠어. 자네 덕에 마을이 살았네.",
+      "targets": [
+        {
+          "mob": "파멸의 궁수",
+          "count": 8
+        }
+      ],
+      "rewardItem": "창세의 치마",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_northland_9",
+      "village": "northland",
+      "order": 8,
+      "title": "흑마 기사 토벌",
+      "story": "흑마 기사이(가) 아예 자리를 잡고 눌러앉았어.\n쫓아내는 걸로는 안 되겠네. 8마리를 쳐 주게.",
+      "inProgress": "아직인가. 그놈들 만만치 않지? 몸부터 챙기게.",
+      "complete": "해냈군! 이제 그쪽 길로도 다닐 만하겠어.",
+      "targets": [
+        {
+          "mob": "흑마 기사",
+          "count": 8
+        }
+      ],
+      "rewardItem": "신멸의 군화",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_northland_10",
+      "village": "northland",
+      "order": 20,
+      "title": "조약돌 해식굴 토벌",
+      "story": "조약돌 해식굴에서 고룡을(를) 봤다는 사람이 있네.\n그 뒤로 그 근처엔 아무도 안 가. 자네가 끝을 봐 주게.\n한 번에 될 싸움이 아닐세. 물약을 잔뜩 지고 가게.",
+      "inProgress": "고룡은(는) 아직 거기 있는가. 무리하지 말게.",
+      "complete": "해치웠는가! 이건 자네가 가져야 할 물건일세.",
+      "targets": [
+        {
+          "mob": "고룡",
+          "count": 1,
+          "dungeon": "조약돌 해식굴"
+        }
+      ],
+      "rewardItem": "창조의 마법서",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 5
+    },
+    {
+      "id": "quest_northland_11",
+      "village": "northland",
+      "order": 9,
+      "title": "서리 여왕 근절",
+      "story": "서리 여왕의 씨를 말려 주게. 8마리면 다시는 얼씬도 못 할 걸세.",
+      "inProgress": "거의 다 왔네. 조금만 더 힘내 주게.",
+      "complete": "이제 그 근처는 조용하겠구먼. 자네는 이 마을의 은인일세.",
+      "targets": [
+        {
+          "mob": "서리 여왕",
+          "count": 8
+        }
+      ],
+      "rewardItem": "절명의 소형 방패",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_northland_12",
+      "village": "northland",
+      "order": 10,
+      "title": "재의 늑대 퇴치",
+      "story": "재의 늑대이(가) 우물가까지 내려온다는군. 아이들이 물을 못 길어.\n8마리만 손봐 주게.",
+      "inProgress": "아이들이 아직도 우물가를 무서워하네.",
+      "complete": "이제 아이들이 물을 길으러 가겠어. 고맙네.",
+      "targets": [
+        {
+          "mob": "재의 늑대",
+          "count": 8
+        }
+      ],
+      "rewardItem": "창세의 로브",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_northland_13",
+      "village": "northland",
+      "order": 11,
+      "title": "대지 군주 가죽",
+      "story": "대지 군주 가죽이 이맘때 값이 좋다네. 마을 살림에 보태야겠어.\n8마리분만 구해다 주게.",
+      "inProgress": "가죽이 아직 모자라네. 부탁하이.",
+      "complete": "이 정도 가죽이면 겨울 날 준비는 되겠어.",
+      "targets": [
+        {
+          "mob": "대지 군주",
+          "count": 8
+        }
+      ],
+      "rewardItem": "신멸의 투구",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_northland_14",
+      "village": "northland",
+      "order": 12,
+      "title": "화염 군주 골칫거리",
+      "story": "화염 군주 울음소리에 밤에 잠을 못 자겠다는 사람이 여럿일세.\n8마리만 조용히 시켜 주게.",
+      "inProgress": "어젯밤에도 울어 댔다는군.",
+      "complete": "어젯밤엔 조용했다네. 다들 자네 이야기뿐이야.",
+      "targets": [
+        {
+          "mob": "화염 군주",
+          "count": 8
+        }
+      ],
+      "rewardItem": "절명의 바지",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_northland_15",
+      "village": "northland",
+      "order": 23,
+      "title": "검은 숲 폐가의 주인",
+      "story": "검은 숲 폐가은(는) 원래 사람이 드나들던 곳이었네.\n세계수의 수호자이(가) 들어앉은 뒤로 아무도 못 가지. 되찾아 주게.\n체력이 반이 되기 전에 물약을 마시게. 그게 요령일세.",
+      "inProgress": "아직 못 되찾았구먼. 급할 것 없네, 살아만 오게.",
+      "complete": "되찾았구먼! 마을 사람들이 다시 그 길을 쓰겠어.",
+      "targets": [
+        {
+          "mob": "세계수의 수호자",
+          "count": 1,
+          "dungeon": "검은 숲 폐가"
+        }
+      ],
+      "rewardItem": "허공을 가르는 표창",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 5
+    },
+    {
+      "id": "quest_northland_16",
+      "village": "northland",
+      "order": 13,
+      "title": "발키리 경계",
+      "story": "발키리이(가) 무리를 불리고 있어. 지금 손보지 않으면 늦네.\n8마리를 줄여 두게.",
+      "inProgress": "무리가 더 커지기 전에 서둘러 주게.",
+      "complete": "무리가 흩어졌다는군. 제때 손을 썼어.",
+      "targets": [
+        {
+          "mob": "발키리",
+          "count": 8
+        }
+      ],
+      "rewardItem": "창세의 신",
+      "rewardCount": 1,
+      "rewardBonus": 7,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_northland_17",
+      "village": "northland",
+      "order": 14,
+      "title": "드래곤 나이트 부탁",
+      "story": "북녘에서 드래곤 나이트 때문에 골머리를 앓은 지 오래일세.\n8마리만 맡아 주겠나?",
+      "inProgress": "아직 진행 중인가. 천천히 하게.",
+      "complete": "드디어 끝났구먼. 자네가 아니면 누가 하겠나.",
+      "targets": [
+        {
+          "mob": "드래곤 나이트",
+          "count": 8
+        }
+      ],
+      "rewardItem": "신멸의 방패",
+      "rewardCount": 1,
+      "rewardBonus": 10,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_northland_18",
+      "village": "northland",
+      "order": 15,
+      "title": "빛 드래곤 정리",
+      "story": "북녘 바깥에 빛 드래곤이(가) 부쩍 늘었네. 밭이며 우물이며 성한 데가 없어.\n자네가 8마리만 정리해 주면 다들 두 다리 뻗고 자겠어.",
+      "inProgress": "아직 다 못 잡았구먼. 서두를 건 없네만 사람들이 자꾸 물어보네.",
+      "complete": "벌써 다 잡았는가! 역시 자네야. 약속한 건 챙겨 뒀네.",
+      "targets": [
+        {
+          "mob": "빛 드래곤",
+          "count": 8
+        }
+      ],
+      "rewardItem": "절명의 흉갑",
+      "rewardCount": 1,
+      "rewardBonus": 10,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_northland_19",
+      "village": "northland",
+      "order": 16,
+      "title": "공허 사냥꾼 소탕",
+      "story": "요 며칠 공허 사냥꾼 때문에 장사꾼들이 길을 못 나서고 있네.\n8마리쯤 줄여 놓으면 다시 수레가 다닐 걸세.",
+      "inProgress": "길이 아직 험한 모양이야. 무리해서 다칠 것 없네.",
+      "complete": "길이 다시 트였다는구먼! 이건 약소하지만 받아 두게.",
+      "targets": [
+        {
+          "mob": "공허 사냥꾼",
+          "count": 8
+        }
+      ],
+      "rewardItem": "창세의 후드",
+      "rewardCount": 1,
+      "rewardBonus": 10,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_northland_20",
+      "village": "northland",
+      "order": 24,
+      "title": "폐광 갱도의 무한의 지배자",
+      "story": "폐광 갱도 안쪽에 무한의 지배자이(가) 자리를 잡았다는 소문일세.\n거기서 나온 사람이 없어. 자네라면 해볼 만하지 않겠나.\n물약은 넉넉히 챙기게. 정말로 넉넉히.",
+      "inProgress": "아직 살아 있구먼. 다행일세.\n폐광 갱도 가장 깊은 곳이네. 물약은 남았는가?",
+      "complete": "정말로 잡아 왔는가! 이 마을에서 자네 이름을 모르는 사람이 없겠네.",
+      "targets": [
+        {
+          "mob": "무한의 지배자",
+          "count": 1,
+          "dungeon": "폐광 갱도"
+        }
+      ],
+      "rewardItem": "만물의 오브",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 4
+    },
+    {
+      "id": "quest_northland_21",
+      "village": "northland",
+      "order": 18,
+      "title": "운명의 마녀 사냥",
+      "story": "북녘 사람들이 운명의 마녀에게 가축을 여럿 잃었네.\n이대로 두면 겨울을 못 나. 8마리만 잡아다 주게.",
+      "inProgress": "가축이 또 없어졌다는 소식이야. 마음이 급하네.",
+      "complete": "이만하면 가축도 한숨 돌리겠어. 자네 덕에 마을이 살았네.",
+      "targets": [
+        {
+          "mob": "운명의 마녀",
+          "count": 8
+        }
+      ],
+      "rewardItem": "신멸의 각반",
+      "rewardCount": 1,
+      "rewardBonus": 10,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_northland_22",
+      "village": "northland",
+      "order": 19,
+      "title": "나락의 감시자 토벌",
+      "story": "나락의 감시자이(가) 아예 자리를 잡고 눌러앉았어.\n쫓아내는 걸로는 안 되겠네. 8마리를 쳐 주게.",
+      "inProgress": "아직인가. 그놈들 만만치 않지? 몸부터 챙기게.",
+      "complete": "해냈군! 이제 그쪽 길로도 다닐 만하겠어.",
+      "targets": [
+        {
+          "mob": "나락의 감시자",
+          "count": 8
+        }
+      ],
+      "rewardItem": "절명의 부츠",
+      "rewardCount": 1,
+      "rewardBonus": 10,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_northland_23",
+      "village": "northland",
+      "order": 21,
+      "title": "고룡 근절",
+      "story": "고룡의 씨를 말려 주게. 8마리면 다시는 얼씬도 못 할 걸세.",
+      "inProgress": "거의 다 왔네. 조금만 더 힘내 주게.",
+      "complete": "이제 그 근처는 조용하겠구먼. 자네는 이 마을의 은인일세.",
+      "targets": [
+        {
+          "mob": "고룡",
+          "count": 8
+        }
+      ],
+      "rewardItem": "창세의 보호부적",
+      "rewardCount": 1,
+      "rewardBonus": 10,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_northland_24",
+      "village": "northland",
+      "order": 22,
+      "title": "심연의 용왕 퇴치",
+      "story": "심연의 용왕이(가) 우물가까지 내려온다는군. 아이들이 물을 못 길어.\n8마리만 손봐 주게.",
+      "inProgress": "아이들이 아직도 우물가를 무서워하네.",
+      "complete": "이제 아이들이 물을 길으러 가겠어. 고맙네.",
+      "targets": [
+        {
+          "mob": "심연의 용왕",
+          "count": 8
+        }
+      ],
+      "rewardItem": "신멸의 갑옷",
+      "rewardCount": 1,
+      "rewardBonus": 10,
+      "rewardLevel": 0
+    },
+    {
+      "id": "quest_northland_25",
+      "village": "northland",
+      "order": 25,
+      "title": "용의 둥지 토벌",
+      "story": "용의 둥지에서 창조주의 그림자을(를) 봤다는 사람이 있네.\n그 뒤로 그 근처엔 아무도 안 가. 자네가 끝을 봐 주게.\n한 번에 될 싸움이 아닐세. 물약을 잔뜩 지고 가게.",
+      "inProgress": "창조주의 그림자은(는) 아직 거기 있는가. 무리하지 말게.",
+      "complete": "해치웠는가! 이건 자네가 가져야 할 물건일세.",
+      "targets": [
+        {
+          "mob": "창조주의 그림자",
+          "count": 1,
+          "dungeon": "용의 둥지"
+        }
+      ],
+      "rewardItem": "별을 꿰는 장궁",
+      "rewardCount": 1,
+      "rewardBonus": 5,
+      "rewardLevel": 4
+    }
+  ]
+}
